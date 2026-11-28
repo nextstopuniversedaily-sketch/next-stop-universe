@@ -423,22 +423,29 @@
     "id": "ep130",
     "kind": "episode",
     "publishAt": "2026-11-30T19:30:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "610e9f02-9340-452d-b2cf-cd9b097587a8",
+    "postUrl": "https://www.youtube.com/watch?v=74lku0Ghvm4"
   },
   {
     "id": "ep054",
     "kind": "episode",
     "publishAt": "2026-12-01T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "bc715bb6-c999-49ba-b010-d92989ba3a12",
+    "postUrl": "https://www.youtube.com/watch?v=NlerhtjF7ng"
   },
   {
     "id": "long-never-fall-into-jupiter",
     "kind": "long",
     "publishAt": "2026-12-01T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
     "thumbnail": "previews/thumb-never-fall-into-jupiter.jpg",
-    "note": "new series episode; set thumbnailImageId from the thumbnail file if possible"
+    "note": "new series episode; set thumbnailImageId from the thumbnail file if possible",
+    "postId": "c03981d2-458f-4ecf-b1e0-2814c115908b",
+    "postUrl": "https://www.youtube.com/watch?v=tcyTFJ8oCLU",
+    "thumbnailImageId": "951c604e-9c20-4b51-858e-0517c3c8a813"
   },
   {
     "id": "ep131",
