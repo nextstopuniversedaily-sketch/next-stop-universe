@@ -451,22 +451,29 @@
     "id": "ep131",
     "kind": "episode",
     "publishAt": "2026-12-01T19:30:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "35f10338-ebe6-4f5a-a6d2-925eafe85942",
+    "postUrl": "https://www.youtube.com/watch?v=0c7UZL3iH4Y"
   },
   {
     "id": "ep055",
     "kind": "episode",
     "publishAt": "2026-12-02T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "2bd98f35-5bda-4607-a049-e9dc9322f85e",
+    "postUrl": "https://www.youtube.com/watch?v=sHF9JMOwsyM"
   },
   {
     "id": "long-never-meet-neutron-star",
     "kind": "long",
     "publishAt": "2026-12-02T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
     "thumbnail": "previews/thumb-never-meet-neutron-star.jpg",
-    "note": "new series episode; set thumbnailImageId from the thumbnail file if possible"
+    "note": "new series episode; set thumbnailImageId from the thumbnail file if possible",
+    "postId": "18a6983f-ffaf-41da-8305-64579809944b",
+    "postUrl": "https://www.youtube.com/watch?v=YnDkdpdbEbI",
+    "thumbnailImageId": "423a843d-df2a-449c-9e22-d1d7e1f95657"
   },
   {
     "id": "ep132",
