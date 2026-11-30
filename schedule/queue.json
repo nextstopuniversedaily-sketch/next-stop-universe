@@ -479,22 +479,29 @@
     "id": "ep132",
     "kind": "episode",
     "publishAt": "2026-12-02T19:30:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "fee9775d-e590-4af1-bb51-00cbe87bbcea",
+    "postUrl": "https://www.youtube.com/watch?v=FA1tyRtVtp8"
   },
   {
     "id": "ep056",
     "kind": "episode",
     "publishAt": "2026-12-03T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "eda71140-3559-47dd-b230-d9e9a723feda",
+    "postUrl": "https://www.youtube.com/watch?v=8-b2aDiW8Wk"
   },
   {
     "id": "long-never-survive-night-on-moon",
     "kind": "long",
     "publishAt": "2026-12-03T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
     "thumbnail": "previews/thumb-never-survive-night-on-moon.jpg",
-    "note": "new series episode; set thumbnailImageId from the thumbnail file if possible"
+    "note": "new series episode; set thumbnailImageId from the thumbnail file if possible",
+    "postId": "6f1bb9b6-cdf7-4acb-b33a-cef714f09192",
+    "postUrl": "https://www.youtube.com/watch?v=ZPNz86SgEak",
+    "thumbnailImageId": "1478559a-b8d3-4f4f-9688-6d5bfe4cefc0"
   },
   {
     "id": "ep133",
