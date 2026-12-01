@@ -507,22 +507,29 @@
     "id": "ep133",
     "kind": "episode",
     "publishAt": "2026-12-03T19:30:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "cc06d966-870c-4863-9599-9d8284956bc6",
+    "postUrl": "https://www.youtube.com/watch?v=eijYJAMdh3w"
   },
   {
     "id": "ep057",
     "kind": "episode",
     "publishAt": "2026-12-04T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "96977c79-f550-437f-8d1a-4186452378ba",
+    "postUrl": "https://www.youtube.com/watch?v=VWTF7j93Zk4"
   },
   {
     "id": "long-never-survive-asteroid-impact",
     "kind": "long",
     "publishAt": "2026-12-04T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
     "thumbnail": "previews/thumb-never-survive-asteroid-impact.jpg",
-    "note": "new series episode; set thumbnailImageId from the thumbnail file if possible"
+    "note": "new series episode; set thumbnailImageId from the thumbnail file if possible",
+    "postId": "f0ad4391-a82c-4c12-b781-77b5b4b5fd73",
+    "postUrl": "https://www.youtube.com/watch?v=PtaQ8r8dN54",
+    "thumbnailImageId": "d6f35fd3-16dd-4223-9b14-b1246bf7f15c"
   },
   {
     "id": "ep134",
