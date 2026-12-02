@@ -1,0 +1,102 @@
+[0;93m2026-12-02 21:36:30.147676567 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Long-form: Why You'd Never Survive a Lava Planet
+  audio 593.8s (9.90 min)
+  WIKI File:Super-Earth Exoplanet 55 Cancri e (Artist’s Concept) (2024-102).png (Public domain)
+  segment 1/56 [title] 14.8s
+  WIKI File:Good Morning From the International Space Station.jpg (Public domain)
+  segment 2/56 [image] 20.0s
+  WIKI File:Basaltic lava (late March 2021 eruption in Geldingadalur Valley, Rekjanes Peninsula, Iceland) 2.jpg (CC BY 2.0)
+  segment 3/56 [image] 12.3s
+  WIKI File:Maat Mons on Venus.jpg (Public domain)
+  segment 4/56 [image] 12.1s
+  WIKI File:Artist's concept of collision at HD 172555.jpg (Public domain)
+  segment 5/56 [image] 11.6s
+  WIKI File:Planetesimal Collison Around Star HD 166191 (Illustration).jpg (Public domain)
+  segment 6/56 [image] 9.4s
+  segment 7/56 [card] 9.0s
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
+  segment 8/56 [image] 9.0s
+  WIKI File:Io highest resolution true color.jpg (Public domain)
+  segment 9/56 [image] 6.1s
+  segment 10/56 [card] 10.2s
+  WIKI File:Tvashtar volcano on Io from New Horizons.jpg (Public domain)
+  segment 11/56 [image] 10.2s
+  WIKI File:Jupiter and Io - NASA's Cassini in 2001 (51758670356).png (CC BY 2.0)
+  segment 12/56 [image] 13.7s
+  WIKI File:Io imaged by Juno.png (Public domain)
+  segment 13/56 [image] 9.1s
+  WIKI File:Super-Earth Exoplanet 55 Cancri e (Artist’s Concept) (2024-102).png (Public domain)
+  segment 14/56 [image] 15.1s
+  WIKI File:Artist's impression of an ultra-short-period planet.jpg (CC BY 4.0)
+  segment 15/56 [image] 6.6s
+  WIKI File:Full disk of the Sun (eso1703e-comparisona).jpg (CC BY 4.0)
+  segment 16/56 [image] 7.4s
+  segment 17/56 [card] 10.3s
+  segment 18/56 [card] 9.5s
+  WIKI File:The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg (Public domain)
+  segment 19/56 [image] 10.8s
+  segment 20/56 [card] 11.0s
+  WIKI File:Rocky exoplanet TRAPPIST-1 b (illustration) (weic2309a).jpg (CC BY 4.0)
+  segment 21/56 [image] 11.9s
+  WIKI File:Rocky Exoplanet TRAPPIST-1 c (Artist Concept).jpg (Public domain)
+  segment 22/56 [image] 8.2s
+  segment 23/56 [question] 9.6s
+  WIKI File:James Webb Space Telescope Artist Conception - 50489833002.jpg (CC BY 2.0)
+  segment 24/56 [image] 8.8s
+  segment 25/56 [card] 7.1s
+  WIKI File:James Webb Space Telescope Artist Conception - 50489833002.jpg (CC BY 2.0)
+  segment 26/56 [image] 11.5s
+  WIKI File:Artist’s impression of an exoplanet with a magnetic field (eso2606a).jpg (CC BY 4.0)
+  segment 27/56 [image] 16.4s
+  WIKI File:NASA astronaut Jessica Meir’s reflection is captured in a spacesuit helmet visor (iss074e0336282).jpg (Public domain)
+  segment 28/56 [image] 12.2s
+  segment 29/56 [card] 8.3s
+  WIKI File:Basaltic lava (late March 2021 eruption in Geldingadalur Valley, Rekjanes Peninsula, Iceland) 2.jpg (CC BY 2.0)
+  segment 30/56 [image] 12.3s
+  WIKI File:Kepler-452b artist concept.jpg (Public domain)
+  segment 31/56 [image] 9.8s
+  WIKI File:Kepler-452b artist concept.jpg (Public domain)
+  segment 32/56 [image] 17.6s
+  segment 33/56 [card] 12.8s
+  WIKI File:HD 85512 b (Artists's impression).jpg (CC BY 4.0)
+  segment 34/56 [image] 10.9s
+  segment 35/56 [card] 9.3s
+  WIKI File:Rocky Exoplanet TRAPPIST-1 c (Artist Concept).jpg (Public domain)
+  segment 36/56 [image] 10.4s
+  WIKI File:Artist Impression of the exoplanet WASP-76b (noirlab2318a).jpg (CC BY 4.0)
+  segment 37/56 [image] 9.4s
+  segment 38/56 [card] 4.9s
+  WIKI File:Artist Impression of the exoplanet WASP-76b (noirlab2318a).jpg (CC BY 4.0)
+  segment 39/56 [image] 8.8s
+  segment 40/56 [card] 7.9s
+  WIKI File:Artist’s impression of an ultra-hot Jupiter transiting its star.jpg (CC BY 4.0)
+  segment 41/56 [image] 11.9s
+  segment 42/56 [card] 9.5s
+  WIKI File:ISS-20 Thunderstorms on the Brazilian Horizon.jpg (Public domain)
+  segment 43/56 [image] 9.0s
+  WIKI File:Artist's concept of exoplanet with comet-like tail (opo1021a).jpg (CC BY 4.0)
+  segment 44/56 [image] 8.7s
+  WIKI File:Chaotic Clouds of Jupiter.jpg (Public domain)
+  segment 45/56 [image] 9.4s
+  segment 46/56 [question] 11.9s
+  WIKI File:Artist’s impression of an ultra-hot Jupiter transiting its star.jpg (CC BY 4.0)
+  segment 47/56 [image] 10.8s
+  WIKI File:Sirius A and B artwork.jpg (Public domain)
+  segment 48/56 [image] 11.6s
+  segment 49/56 [card] 10.1s
+  WIKI File:Flaring red dwarf star (artist's impression) (opo1102a).jpg (CC BY 4.0)
+  segment 50/56 [image] 9.0s
+  WIKI File:Artist's concept of exoplanet with comet-like tail (opo1021a).jpg (CC BY 4.0)
+  segment 51/56 [image] 8.6s
+  WIKI File:Artist's impression of an ultra-short-period planet.jpg (CC BY 4.0)
+  segment 52/56 [image] 10.6s
+  WIKI File:Debris Disk Around Star HD 181327 (Artist's Concept) (2025-119).png (Public domain)
+  segment 53/56 [image] 10.4s
+  WIKI File:Blue Marble Western Hemisphere.jpg (Public domain)
+  segment 54/56 [image] 8.6s
+  segment 55/56 [question] 9.0s
+  WIKI File:Milky Way over Big Prairie (16631110890).jpg (Public domain)
+  segment 56/56 [end] 18.5s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/long/never-survive-lava-planet.mp4 (46.9 MB, 9.90 min)
+  WIKI File:Super-Earth Exoplanet 55 Cancri e (Artist’s Concept) (2024-102).png (Public domain)
+thumbnail -> /home/runner/work/next-stop-universe/next-stop-universe/previews/thumb-never-survive-lava-planet.jpg
