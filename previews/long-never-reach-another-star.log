@@ -1,0 +1,107 @@
+[0;93m2026-12-02 21:17:22.475327453 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Long-form: Why You'd Never Reach Another Star
+  audio 649.2s (10.82 min)
+  WIKI File:Best image of Alpha Centauri A and B.jpg (CC BY 4.0)
+  segment 1/59 [title] 13.2s
+  WIKI File:Good Morning From the International Space Station.jpg (Public domain)
+  segment 2/59 [image] 20.6s
+  WIKI File:Best image of Alpha Centauri A and B.jpg (CC BY 4.0)
+  segment 3/59 [image] 12.6s
+  WIKI File:New shot of Proxima Centauri, our nearest neighbour.jpg (CC BY 4.0)
+  segment 4/59 [image] 11.5s
+  WIKI File:A Dark Sky Full of Light (horalek-vst-milky-way).jpg (CC BY 4.0)
+  segment 5/59 [image] 7.1s
+  WIKI File:Blue Marble Western Hemisphere.jpg (Public domain)
+  segment 6/59 [image] 9.8s
+  segment 7/59 [card] 8.0s
+  WIKI File:ESO - Milky Way.jpg (CC BY 4.0)
+  segment 8/59 [image] 11.5s
+  segment 9/59 [card] 10.3s
+  WIKI File:Pluto in True Color - High-Res.png (Public domain)
+  segment 10/59 [image] 11.4s
+  WIKI File:Milky Way over Avenue of Baobabs (ann22042n).jpg (CC BY 4.0)
+  segment 11/59 [image] 11.6s
+  WIKI File:Voyager spacecraft.jpg (Public domain)
+  segment 12/59 [image] 10.8s
+  segment 13/59 [card] 9.0s
+  WIKI File:Voyager spacecraft.jpg (Public domain)
+  segment 14/59 [image] 10.4s
+  segment 15/59 [card] 9.7s
+  WIKI File:The Sounds of Earth - GPN-2000-001976.jpg (Public domain)
+  segment 16/59 [image] 11.0s
+  WIKI File:Voyager spacecraft model.png (Public domain)
+  segment 17/59 [image] 12.5s
+  WIKI File:Parker Solar Probe.jpg (Public domain)
+  segment 18/59 [image] 10.8s
+  WIKI File:Parker Solar Probe.jpg (Public domain)
+  segment 19/59 [image] 7.2s
+  segment 20/59 [question] 9.6s
+  WIKI File:Apollo 11 Launch2.jpg (Public domain)
+  segment 21/59 [image] 7.5s
+  WIKI File:SpaceX Starship ignition during IFT-5.jpg (CC BY 2.0)
+  segment 22/59 [image] 12.6s
+  WIKI File:Apollo 11 Launch2.jpg (Public domain)
+  segment 23/59 [image] 8.9s
+  segment 24/59 [card] 15.4s
+  WIKI File:Guisard - Milky Way.jpg (CC BY 4.0)
+  segment 25/59 [image] 9.7s
+  WIKI File:ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola.jpg (Public domain)
+  segment 26/59 [image] 6.5s
+  WIKI File:STS-135 final flyaround of ISS 1.jpg (Public domain)
+  segment 27/59 [image] 13.1s
+  WIKI File:STS-135 final flyaround of ISS 1.jpg (Public domain)
+  segment 28/59 [image] 9.7s
+  segment 29/59 [card] 12.7s
+  WIKI File:Ergaki, Siberian pine forest, Spruce forest, Taiga wilderness, Sayan Mountains, Siberia, Russia.jpg (CC BY 4.0)
+  segment 30/59 [image] 12.2s
+  WIKI File:Astronaut Jessica Watkins is pictured eating a meal.jpg (Public domain)
+  segment 31/59 [image] 8.8s
+  WIKI File:Aurora Australis From ISS.JPG (Public domain)
+  segment 32/59 [image] 8.2s
+  WIKI File:Supernova Remnant SN 1006.jpg (CC BY 4.0)
+  segment 33/59 [image] 13.0s
+  segment 34/59 [card] 11.4s
+  WIKI File:Crab Nebula.jpg (Public domain)
+  segment 35/59 [image] 9.4s
+  WIKI File:Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg (Public domain)
+  segment 36/59 [image] 11.1s
+  WIKI File:Meteor Shower (NHQ202508030001).jpg (Public domain)
+  segment 37/59 [image] 7.8s
+  segment 38/59 [card] 9.9s
+  WIKI File:Fireball Flies Above Gemini North (iotw2602a).jpg (CC BY 4.0)
+  segment 39/59 [image] 11.6s
+  segment 40/59 [question] 10.2s
+  WIKI File:Pocket watch of William S. Haynes.jpg (CC0)
+  segment 41/59 [image] 9.1s
+  WIKI File:Hourglass with sand.jpg (CC BY 2.0)
+  segment 42/59 [image] 10.4s
+  segment 43/59 [card] 17.7s
+  segment 44/59 [card] 13.4s
+  WIKI File:Star Trails Above Gemini North (iotw2506a).jpg (CC BY 4.0)
+  segment 45/59 [image] 8.9s
+  WIKI File:Laser Sail (25259478171).png (CC BY 2.0)
+  segment 46/59 [image] 9.5s
+  WIKI File:Diffractive solar sail concept art.png (Public domain)
+  segment 47/59 [image] 14.2s
+  WIKI File:Laser Towards Milky Ways Centre.jpg (CC BY 4.0)
+  segment 48/59 [image] 9.6s
+  segment 49/59 [card] 7.6s
+  segment 50/59 [card] 9.2s
+  WIKI File:Advanced Composite Solar Sail System Artist’s Concept 4 (ACS3 SolarSailTurntable right).png (Public domain)
+  segment 51/59 [image] 10.1s
+  WIKI File:Bratislava New Year Fireworks.jpg (Public domain)
+  segment 52/59 [image] 15.8s
+  segment 53/59 [card] 10.4s
+  segment 54/59 [card] 16.8s
+  WIKI File:Earthset (art002e009288).jpg (Public domain)
+  segment 55/59 [image] 11.8s
+  WIKI File:Magellanic Clouds arch over ALMA (magellanic-clouds-cc).jpg (CC BY 4.0)
+  segment 56/59 [image] 12.0s
+  WIKI File:Sailing beneath a sea of stars (potw2530a).jpg (CC BY 4.0)
+  segment 57/59 [image] 6.8s
+  segment 58/59 [question] 9.5s
+  WIKI File:Milky Way over Big Prairie (16631110890).jpg (Public domain)
+  segment 59/59 [end] 18.2s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/long/never-reach-another-star.mp4 (60.7 MB, 10.82 min)
+  WIKI File:Best image of Alpha Centauri A and B.jpg (CC BY 4.0)
+thumbnail -> /home/runner/work/next-stop-universe/next-stop-universe/previews/thumb-never-reach-another-star.jpg
