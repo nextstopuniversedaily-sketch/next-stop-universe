@@ -1,0 +1,19 @@
+[0;93m2026-12-02 20:52:50.806882713 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 154: K2-18 b
+  audio 57.5s
+  WIKI File:Exoplanet_K2-18_b_(Illustration).jpg (Public domain)
+  segment 1/8 [title] 6.2s
+  WIKI File:Exoplanet K2-18 b (Illustration).jpg (Public domain)
+  segment 2/8 [image] 6.5s
+  - skip File:JWST_spacecraft_model_3.png: looks like a chart/blank
+  NASA 'James Webb Space Telescope' -> GSFC_20161102_2016-21507_012: James Webb Space Telescope Mirror Reveal
+  segment 3/8 [image] 6.7s
+  segment 4/8 [card] 9.2s
+  segment 5/8 [card] 6.9s
+  WIKI File:Artist’s impression of the newly-discovered rocky exoplanet, LHS 1140b (eso1712c).jpg (CC BY 4.0)
+  segment 6/8 [image] 7.1s
+  WIKI File:Milky Way over Big Prairie (16631110890).jpg (Public domain)
+  segment 7/8 [image] 4.5s
+  WIKI File:ESO-VLT-Laser-phot-33a-07.jpg (CC BY 4.0)
+  segment 8/8 [end] 10.5s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep154.mp4 (15.5 MB)
