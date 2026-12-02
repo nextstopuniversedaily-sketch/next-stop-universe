@@ -542,7 +542,9 @@
     "id": "ep134",
     "kind": "episode",
     "publishAt": "2026-12-04T19:30:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "28791847-9325-4aa2-b68b-56d3f4ddd631",
+    "postUrl": "https://www.youtube.com/watch?v=ZEWt0uXk6Zo"
   },
   {
     "id": "ep150",
@@ -555,15 +557,20 @@
     "id": "ep058",
     "kind": "episode",
     "publishAt": "2026-12-05T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "16d45f31-dde2-4ec6-a8af-6916ba27030f",
+    "postUrl": "https://www.youtube.com/watch?v=RQ-KlqJJ0hY"
   },
   {
     "id": "long-never-survive-on-venus",
     "kind": "long",
     "publishAt": "2026-12-05T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-survive-on-venus.jpg"
+    "thumbnail": "previews/thumb-never-survive-on-venus.jpg",
+    "postId": "64e66723-f262-4281-8d27-9ff4c6d991c2",
+    "postUrl": "https://www.youtube.com/watch?v=1ZfWr5sijzw",
+    "thumbnailImageId": "a118205b-5da3-45a5-8f94-06daca923423"
   },
   {
     "id": "ep135",
