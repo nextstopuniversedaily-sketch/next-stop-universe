@@ -1,0 +1,113 @@
+{
+ "number": 155,
+ "title": "TrES-2b",
+ "subtitle": "Why Is This Planet Blacker Than Coal?",
+ "next_stop": "Breakthrough Starshot",
+ "yt_title": "Why Is This Planet Blacker Than Coal? ⚫ #shorts",
+ "description": "Why Is This Planet Blacker Than Coal?\n\nTrES-2b, a giant planet about 750 light-years away, reflects less than 1% of the light that hits it. It's darker than coal and black paint, and it glows a faint red like an ember.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#exoplanet #space #astronomy #astronomy #shorts #science",
+ "tags": [
+  "tres-2b",
+  "darkest planet",
+  "exoplanet",
+  "kepler",
+  "hot jupiter",
+  "extreme planets",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "There's a planet out there darker than coal. It swallows almost all the light that hits it.",
+   "visual": {
+    "type": "title",
+    "query": "Artist’s impression of an ultra-hot Jupiter transiting its star.jpg",
+    "wiki": [
+     "TrES-2b"
+    ],
+    "commons": [
+     "Artist’s impression of an ultra-hot Jupiter transiting its star.jpg"
+    ]
+   }
+  },
+  {
+   "text": "It's called TrES-2b, and it reflects less than one percent of the light that hits it.",
+   "visual": {
+    "type": "card",
+    "big": "Less than 1%",
+    "label": "of light reflected"
+   }
+  },
+  {
+   "text": "That's darker than coal, darker than black paint, darker than any planet or moon in our solar system.",
+   "visual": {
+    "type": "image",
+    "query": "TrES-2b",
+    "wiki": [
+     "TrES-2b"
+    ]
+   },
+   "headline": "Blacker than coal"
+  },
+  {
+   "text": "And it's not small. It's a gas giant, about the size of Jupiter.",
+   "visual": {
+    "type": "image",
+    "query": "Artist Impression of the exoplanet WASP-76b (noirlab2318a).jpg",
+    "commons": [
+     "Artist Impression of the exoplanet WASP-76b (noirlab2318a).jpg"
+    ]
+   },
+   "headline": "Jupiter-sized"
+  },
+  {
+   "text": "It orbits just five million kilometers from its star, so it's scorching, over a thousand degrees.",
+   "visual": {
+    "type": "card",
+    "big": "1,000°C+",
+    "label": "on a black planet"
+   }
+  },
+  {
+   "text": "So hot that it glows a faint red, like an ember in a fire, or a stove top.",
+   "visual": {
+    "type": "image",
+    "query": "Artist's concept of exoplanet with comet-like tail (opo1021a).jpg",
+    "commons": [
+     "Artist's concept of exoplanet with comet-like tail (opo1021a).jpg"
+    ]
+   },
+   "headline": "Glowing like an ember"
+  },
+  {
+   "text": "Why so dark? Maybe light-eating gases, like vaporized sodium and potassium. Nobody knows for sure.",
+   "visual": {
+    "type": "image",
+    "query": "Exotic blue planet HD 189733b (artist’s impression).jpg",
+    "commons": [
+     "Exotic blue planet HD 189733b (artist’s impression).jpg"
+    ]
+   },
+   "headline": "Still a mystery"
+  },
+  {
+   "text": "Next stop: Breakthrough Starshot. Would you want to see a black planet up close? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Guisard - Milky Way.jpg",
+    "warm": false,
+    "wiki": [
+     "Milky Way"
+    ],
+    "commons": [
+     "Guisard - Milky Way.jpg"
+    ]
+   }
+  }
+ ]
+}

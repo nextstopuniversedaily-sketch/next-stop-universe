@@ -532,10 +532,24 @@
     "thumbnailImageId": "d6f35fd3-16dd-4223-9b14-b1246bf7f15c"
   },
   {
+    "id": "ep149",
+    "kind": "episode",
+    "publishAt": "2026-12-04T07:00:00-06:00",
+    "status": "pending",
+    "notBefore": "2026-12-03"
+  },
+  {
     "id": "ep134",
     "kind": "episode",
     "publishAt": "2026-12-04T19:30:00-06:00",
     "status": "pending"
+  },
+  {
+    "id": "ep150",
+    "kind": "episode",
+    "publishAt": "2026-12-05T07:00:00-06:00",
+    "status": "pending",
+    "notBefore": "2026-12-03"
   },
   {
     "id": "ep058",
@@ -558,6 +572,13 @@
     "status": "pending"
   },
   {
+    "id": "ep151",
+    "kind": "episode",
+    "publishAt": "2026-12-06T07:00:00-06:00",
+    "status": "pending",
+    "notBefore": "2026-12-03"
+  },
+  {
     "id": "ep059",
     "kind": "episode",
     "publishAt": "2026-12-06T13:00:00-06:00",
@@ -578,6 +599,13 @@
     "status": "pending"
   },
   {
+    "id": "ep152",
+    "kind": "episode",
+    "publishAt": "2026-12-07T07:00:00-06:00",
+    "status": "pending",
+    "notBefore": "2026-12-03"
+  },
+  {
     "id": "ep060",
     "kind": "episode",
     "publishAt": "2026-12-07T13:00:00-06:00",
@@ -596,6 +624,13 @@
     "kind": "episode",
     "publishAt": "2026-12-07T19:30:00-06:00",
     "status": "pending"
+  },
+  {
+    "id": "ep153",
+    "kind": "episode",
+    "publishAt": "2026-12-08T07:00:00-06:00",
+    "status": "pending",
+    "notBefore": "2026-12-03"
   },
   {
     "id": "ep061",
@@ -682,11 +717,26 @@
     "status": "pending"
   },
   {
+    "id": "ep154",
+    "kind": "episode",
+    "publishAt": "2026-12-12T07:00:00-06:00",
+    "status": "pending",
+    "notBefore": "2026-12-03"
+  },
+  {
     "id": "ep065",
     "kind": "episode",
     "publishAt": "2026-12-12T13:00:00-06:00",
     "status": "pending",
     "notBefore": "2026-11-27"
+  },
+  {
+    "id": "long-never-hear-from-aliens",
+    "kind": "long",
+    "publishAt": "2026-12-12T18:00:00-06:00",
+    "status": "pending",
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-hear-from-aliens.jpg"
   },
   {
     "id": "ep142",
@@ -702,6 +752,14 @@
     "notBefore": "2026-11-27"
   },
   {
+    "id": "long-never-survive-leaving-earth",
+    "kind": "long",
+    "publishAt": "2026-12-13T18:00:00-06:00",
+    "status": "pending",
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-survive-leaving-earth.jpg"
+  },
+  {
     "id": "ep143",
     "kind": "episode",
     "publishAt": "2026-12-13T19:30:00-06:00",
@@ -715,10 +773,25 @@
     "notBefore": "2026-11-27"
   },
   {
+    "id": "long-never-survive-lava-planet",
+    "kind": "long",
+    "publishAt": "2026-12-14T18:00:00-06:00",
+    "status": "pending",
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-survive-lava-planet.jpg"
+  },
+  {
     "id": "ep144",
     "kind": "episode",
     "publishAt": "2026-12-14T19:30:00-06:00",
     "status": "pending"
+  },
+  {
+    "id": "ep155",
+    "kind": "episode",
+    "publishAt": "2026-12-15T07:00:00-06:00",
+    "status": "pending",
+    "notBefore": "2026-12-03"
   },
   {
     "id": "ep068",
@@ -726,6 +799,14 @@
     "publishAt": "2026-12-15T13:00:00-06:00",
     "status": "pending",
     "notBefore": "2026-11-27"
+  },
+  {
+    "id": "long-never-reach-another-star",
+    "kind": "long",
+    "publishAt": "2026-12-15T18:00:00-06:00",
+    "status": "pending",
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-reach-another-star.jpg"
   },
   {
     "id": "ep145",
@@ -739,6 +820,14 @@
     "publishAt": "2026-12-16T13:00:00-06:00",
     "status": "pending",
     "notBefore": "2026-11-27"
+  },
+  {
+    "id": "long-never-survive-sun-dying",
+    "kind": "long",
+    "publishAt": "2026-12-16T18:00:00-06:00",
+    "status": "pending",
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-survive-sun-dying.jpg"
   },
   {
     "id": "ep146",

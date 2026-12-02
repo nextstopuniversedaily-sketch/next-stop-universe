@@ -1,0 +1,721 @@
+{
+ "slug": "never-survive-sun-dying",
+ "series": "Why You'd Never",
+ "kicker": "WHY YOU'D NEVER...",
+ "title": "Why You'd Never Survive the Death of the Sun",
+ "screen_title": "Why You'd Never Survive the Death of the Sun",
+ "subtitle": "From boiling oceans to a cold, dark star",
+ "yt_title": "Why You'd Never Survive the Death of the Sun",
+ "intro": "What would it be like to be on Earth as the Sun dies? We fast-forward billions of years: the slowly brightening Sun boils away the oceans, then swells into a red giant that swallows Mercury and Venus and probably Earth. We watch the invisible helium flash, the Sun's beautiful farewell as a planetary nebula like the Ring, Cat's Eye and Helix nebulae, and its cold end as a white dwarf. And we find out where humans could escape to: icy moons like Europa and Titan that may finally warm up.",
+ "questions": [
+  "Which moment of the Sun's future would you want to watch?",
+  "Which is most beautiful: the Ring, the Cat's Eye, or the Helix?",
+  "What should we never survive next?"
+ ],
+ "hashtags": "#sun #space #astronomy #redgiant #science",
+ "tags": [
+  "why you'd never survive",
+  "death of the sun",
+  "what happens when the sun dies",
+  "sun red giant",
+  "will the sun swallow earth",
+  "future of the earth",
+  "helium flash",
+  "planetary nebula",
+  "ring nebula",
+  "cat's eye nebula",
+  "helix nebula",
+  "white dwarf",
+  "titan",
+  "europa",
+  "end of the world",
+  "space documentary",
+  "space facts",
+  "astronomy for beginners",
+  "universe",
+  "next stop universe"
+ ],
+ "thumbnail": {
+  "files": [
+   "Hubble reveals the Ring Nebula’s true shape.jpg"
+  ],
+  "query": "Ring Nebula Hubble",
+  "white": "THE SUN",
+  "accent": "DIES..",
+  "astronaut": [
+   0.84,
+   0.78
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "astronaut_size": 64
+ },
+ "segments": [
+  {
+   "chapter": "The day the Sun turns on us",
+   "text": "Imagine standing on Earth as the Sun fills half your sky. The oceans are gone. The rocks under your feet are melting. Would you still be there to see it?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Artist’s impression of the red supergiant star Antares.jpg"
+    ],
+    "query": "red giant star"
+   }
+  },
+  {
+   "text": "Welcome to Next Stop: Universe. If you enjoy calm, easy-to-follow journeys through space, tap subscribe. Today we fast-forward billions of years and watch our Sun die. Stay to the end, because I'll show you the frozen world where your distant descendants might find a new home.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Good Morning From the International Space Station.jpg"
+    ],
+    "query": "Good Morning From the International Space Station"
+   },
+   "subscribe": true
+  },
+  {
+   "text": "Right now, the Sun is a calm, middle-aged star. It's about four and a half billion years old, and it shines steadily on a blue, living planet.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Blue Marble Western Hemisphere.jpg"
+    ],
+    "query": "Blue Marble Western Hemisphere"
+   },
+   "headline": "A middle-aged star"
+  },
+  {
+   "text": "But nothing lasts forever. Not even a star. So let's start the clock, and see what you'd live through if you could stay here for billions of years.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hourglass with sand.jpg"
+    ],
+    "query": "Hourglass with sand"
+   },
+   "headline": "Starting the clock"
+  },
+  {
+   "chapter": "A Sun that keeps getting brighter",
+   "text": "Here's the first surprise. The Sun is not getting weaker as it ages. It's getting stronger.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Full disk of the Sun (eso1703e-comparisona).jpg"
+    ],
+    "query": "Full disk of the Sun (eso1703e-comparisona)"
+   },
+   "headline": "Brighter every year"
+  },
+  {
+   "text": "Deep in its core, the Sun turns hydrogen into helium. Slowly, the core gets denser and hotter, and the whole star shines a little brighter.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg"
+    ],
+    "query": "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819"
+   },
+   "headline": "A hotter heart"
+  },
+  {
+   "text": "Too slowly for you to notice. About one percent brighter every hundred million years or so.",
+   "visual": {
+    "type": "card",
+    "big": "+1%",
+    "label": "brighter every ~110 million years"
+   }
+  },
+  {
+   "text": "When the dinosaurs lived, the Sun was a little dimmer than today. And a billion years from now, it will be about ten percent brighter.",
+   "visual": {
+    "type": "card",
+    "big": "+10%",
+    "label": "brighter in about 1 billion years",
+    "sub": "that's all it takes"
+   }
+  },
+  {
+   "text": "Ten percent doesn't sound like much. But for a planet like ours, balanced just right, it's enough to tip everything over.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-45 StoryOfWater, Great Barrier Reef, Australia.jpg"
+    ],
+    "query": "ISS-45 StoryOfWater, Great Barrier Reef, Australia"
+   },
+   "headline": "Just right, until it isn't"
+  },
+  {
+   "text": "Imagine you're there. The summers never end. The air gets hotter and wetter, year after year, century after century.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Desert Sky (Unsplash).jpg"
+    ],
+    "query": "Desert Sky (Unsplash)"
+   },
+   "headline": "Endless summer"
+  },
+  {
+   "text": "Warmer air holds more water. And water vapor traps heat. So the warming feeds itself, faster and faster.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-20 Thunderstorms on the Brazilian Horizon.jpg"
+    ],
+    "query": "ISS-20 Thunderstorms on the Brazilian Horizon"
+   },
+   "headline": "Heat traps heat"
+  },
+  {
+   "text": "High in the sky, sunlight splits the water apart. The light hydrogen leaks away into space, and it never comes back.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Top of Atmosphere.jpg"
+    ],
+    "query": "Top of Atmosphere"
+   },
+   "headline": "Water leaking into space"
+  },
+  {
+   "text": "In about one billion years, Earth's oceans begin to boil and drift away.",
+   "visual": {
+    "type": "card",
+    "big": "~1 billion years",
+    "label": "until the oceans start to vanish"
+   }
+  },
+  {
+   "text": "Earth slowly turns into a second Venus. A hot, dry world under a thick, choking sky. You'd never survive a single afternoon outside.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Venus-real color.jpg"
+    ],
+    "query": "Venus-real color"
+   },
+   "headline": "A second Venus"
+  },
+  {
+   "text": "And the Sun hasn't even started dying yet.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Maat Mons on Venus.jpg"
+    ],
+    "query": "Maat Mons on Venus"
+   }
+  },
+  {
+   "text": "So here's my first question. If you could watch just one moment of the Sun's future, which would you pick? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Which moment of the Sun's future would you want to watch?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "The red giant",
+   "text": "Fast-forward again, to about five billion years from now. The hydrogen in the Sun's core finally runs out.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist’s impression of the red supergiant star Antares.jpg"
+    ],
+    "query": "Artist’s impression of the red supergiant star Antares"
+   },
+   "headline": "Out of fuel"
+  },
+  {
+   "text": "The core shrinks and heats up. And the outer layers do the opposite. They puff up, cool down, and glow red. The Sun becomes a red giant.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Red hypergiant.jpg"
+    ],
+    "query": "Red hypergiant"
+   },
+   "headline": "A red giant"
+  },
+  {
+   "text": "At its biggest, the Sun could be more than two hundred fifty times wider than it is today.",
+   "visual": {
+    "type": "card",
+    "big": "256×",
+    "label": "wider than today's Sun",
+    "sub": "out past Earth's orbit today"
+   }
+  },
+  {
+   "text": "And it will shine about two thousand seven hundred times brighter.",
+   "visual": {
+    "type": "card",
+    "big": "2,700×",
+    "label": "brighter than today"
+   }
+  },
+  {
+   "text": "If you could stand on Earth as this happened, the Sun would fill more and more of your sky. A dull red wall of fire, rising from horizon to horizon.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "MarsSunset.jpg"
+    ],
+    "query": "MarsSunset"
+   },
+   "headline": "A sky full of Sun"
+  },
+  {
+   "text": "The ground would get hot enough to melt rock. The whole planet would glow, like an ocean of lava.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Basaltic lava (late March 2021 eruption in Geldingadalur Valley, Rekjanes Peninsula, Iceland) 2.jpg"
+    ],
+    "query": "Basaltic lava (late March 2021 eruption in Geldingadalur Valley, Rekjanes Peninsula, Iceland) 2"
+   },
+   "headline": "An ocean of lava"
+  },
+  {
+   "text": "Mercury goes first. The little planet is swallowed by the swelling Sun and vaporized.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Mercury in true color.jpg"
+    ],
+    "query": "Mercury in true color"
+   },
+   "headline": "Goodbye, Mercury"
+  },
+  {
+   "text": "Then Venus, the hot world that once looked like Earth's twin. Gone.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Venus Mariner 10 true color.png"
+    ],
+    "query": "Venus Mariner 10 true color"
+   },
+   "headline": "Goodbye, Venus"
+  },
+  {
+   "text": "And Earth? Here's a twist. As the Sun swells, it also blows away a lot of its gas, about a third of its mass. Its grip weakens, and Earth drifts outward.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Earth seen from Apollo 17.jpg"
+    ],
+    "query": "The Earth seen from Apollo 17"
+   },
+   "headline": "Earth tries to escape"
+  },
+  {
+   "text": "By then, the Sun will have lost about one third of its mass.",
+   "visual": {
+    "type": "card",
+    "big": "1/3",
+    "label": "of the Sun's mass, blown away"
+   }
+  },
+  {
+   "text": "But it's probably not enough. Many astronomers think the Sun's outer layers will drag Earth inward, and our planet will spiral into the Sun.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earthset (art002e009288).jpg"
+    ],
+    "query": "Earthset (art002e009288)"
+   },
+   "headline": "Swallowed?"
+  },
+  {
+   "text": "Everything you know, every mountain and every city, would end up as vapor inside a star.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "City Lights of the United States 2012.jpg"
+    ],
+    "query": "City Lights of the United States 2012"
+   }
+  },
+  {
+   "chapter": "The helium flash",
+   "text": "Meanwhile, deep inside the giant Sun, something is building up. The core is now pure helium ash, and it keeps getting hotter.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg"
+    ],
+    "query": "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819"
+   },
+   "headline": "A pressure cooker"
+  },
+  {
+   "text": "When it reaches about one hundred million degrees, the helium suddenly ignites.",
+   "visual": {
+    "type": "card",
+    "big": "100 million °C",
+    "label": "the core ignites",
+    "sub": "the helium flash"
+   }
+  },
+  {
+   "text": "For just a few minutes, the core pours out energy about as fast as the entire Milky Way galaxy.",
+   "visual": {
+    "type": "card",
+    "big": "a few minutes",
+    "label": "as powerful as a whole galaxy"
+   }
+  },
+  {
+   "text": "But here's the strange part. If you were watching from outside, you'd see nothing at all. The outer layers swallow the whole blast.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ESO - Milky Way.jpg"
+    ],
+    "query": "ESO - Milky Way"
+   },
+   "headline": "An invisible explosion"
+  },
+  {
+   "text": "After the flash, the Sun calms down. It shrinks and burns helium quietly, for around a hundred million years.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Full disk of the Sun (eso1703e-comparisona).jpg"
+    ],
+    "query": "Full disk of the Sun (eso1703e-comparisona)"
+   },
+   "headline": "A calm before the end"
+  },
+  {
+   "text": "Then the helium runs low too, and the Sun swells into a giant one last time.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Red hypergiant.jpg"
+    ],
+    "query": "Red hypergiant"
+   }
+  },
+  {
+   "chapter": "A beautiful goodbye",
+   "text": "Now comes the most beautiful moment in the Sun's whole life. Its final goodbye.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hubble reveals the Ring Nebula’s true shape.jpg"
+    ],
+    "query": "Hubble reveals the Ring Nebula’s true shape"
+   },
+   "headline": "The final goodbye"
+  },
+  {
+   "text": "Its outer layers drift gently away into space, and the hot core left behind lights them up. Astronomers call this a planetary nebula.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Boomerang nebula.jpg"
+    ],
+    "query": "Boomerang nebula"
+   },
+   "headline": "A planetary nebula"
+  },
+  {
+   "text": "This is the Ring Nebula, about two thousand five hundred light-years away. A star like our Sun once shone at its center.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hubble reveals the Ring Nebula’s true shape.jpg"
+    ],
+    "query": "Hubble reveals the Ring Nebula’s true shape"
+   },
+   "headline": "The Ring Nebula"
+  },
+  {
+   "text": "This is the Cat's Eye Nebula, about four thousand four hundred light-years away. Its shells of gas are like rings in a tree, a record of the star's last breaths.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Looking at the Cat’s Eye Nebula with Hubble (potm2602b).jpg"
+    ],
+    "query": "Looking at the Cat’s Eye Nebula with Hubble (potm2602b)"
+   },
+   "headline": "The Cat's Eye Nebula"
+  },
+  {
+   "text": "And the closest one of all, the Helix Nebula, is only about six hundred fifty light-years away. It's so big that, with a telescope, it looks about half as wide as the full Moon. Some people call it the Eye of God.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Night sky Crescent Moon.jpg"
+    ],
+    "query": "Night sky Crescent Moon"
+   },
+   "headline": "Hiding in our sky"
+  },
+  {
+   "text": "The Helix's glowing ring is nearly three light-years wide.",
+   "visual": {
+    "type": "card",
+    "big": "3 light-years",
+    "label": "across the Helix Nebula's ring"
+   }
+  },
+  {
+   "text": "These glowing clouds don't last long. In just tens of thousands of years, they fade into the darkness. A blink of an eye for a star.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Looking at the Cat’s Eye Nebula with Hubble (potm2602b).jpg"
+    ],
+    "query": "Looking at the Cat’s Eye Nebula with Hubble (potm2602b)"
+   },
+   "headline": "Gone in a blink"
+  },
+  {
+   "text": "But nothing is wasted. That gas will drift through the galaxy, and one day it may help build new stars and new planets.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg"
+    ],
+    "query": "Pillars of creation 2014 HST WFC3-UVIS full-res denoised"
+   },
+   "headline": "Recycled stardust"
+  },
+  {
+   "text": "Here's my second question. Which one is your favorite: the Ring, the Cat's Eye, or the Helix? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Which is most beautiful: the Ring, the Cat's Eye, or the Helix?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "The cold, dark end",
+   "text": "What's left of the Sun is its bare core: a white dwarf. About half the Sun's mass, squeezed into a ball about the size of Earth.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Sirius A and B artwork.jpg"
+    ],
+    "query": "Sirius A and B artwork"
+   },
+   "headline": "A white dwarf"
+  },
+  {
+   "text": "It's so dense that a single teaspoon of it would weigh about as much as an elephant.",
+   "visual": {
+    "type": "card",
+    "big": "5.5 tons",
+    "label": "for one teaspoon of white dwarf"
+   }
+  },
+  {
+   "text": "At first, it's incredibly hot, over one hundred thousand degrees. But there's no fusion anymore. No fuel. It can only cool down.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist’s impression of debris around a white dwarf star.jpg"
+    ],
+    "query": "Artist’s impression of debris around a white dwarf star"
+   },
+   "headline": "No more fuel"
+  },
+  {
+   "text": "Standing on whatever planets are left, the Sun would now look like a tiny, brilliant star. Bright, but far too small to warm you.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Pluto in True Color - High-Res.png"
+    ],
+    "query": "Pluto in True Color - High-Res"
+   },
+   "headline": "A tiny cold Sun"
+  },
+  {
+   "text": "Over billions and billions of years, it fades from white, to yellow, to red, and finally to black.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Barnard 68.jpg"
+    ],
+    "query": "Barnard 68"
+   },
+   "headline": "Fading out"
+  },
+  {
+   "text": "Cooling down completely takes far longer than the universe has existed so far.",
+   "visual": {
+    "type": "card",
+    "big": "13.8 billion years",
+    "label": "and the universe is still too young",
+    "sub": "for a single black dwarf to exist"
+   }
+  },
+  {
+   "text": "A cold, dark cinder, drifting through the galaxy. That's the end of our Sun.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Milky Way IR Spitzer.jpg"
+    ],
+    "query": "Milky Way IR Spitzer"
+   },
+   "headline": "A cold cinder"
+  },
+  {
+   "chapter": "Where we could escape",
+   "text": "So, would humans have to die with it? Not necessarily. And here's the payoff I promised you.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Jupiter Family of Moons by Juno.png"
+    ],
+    "query": "Jupiter Family of Moons by Juno"
+   },
+   "headline": "Is there a way out?"
+  },
+  {
+   "text": "As the Sun grows brighter and bigger, the warm zone around it, where water can stay liquid, moves outward. Past Mars. Toward the giant planets.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Portrait of Jupiter from Cassini.jpg"
+    ],
+    "query": "Portrait of Jupiter from Cassini"
+   },
+   "headline": "The warm zone moves out"
+  },
+  {
+   "text": "Jupiter's moon Europa already hides a salty ocean under its ice. Under the red giant Sun, that ice would start to vanish, and it might even get a thin, watery air.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "PIA19048 realistic color Europa mosaic edited.jpg"
+    ],
+    "query": "PIA19048 realistic color Europa mosaic edited"
+   },
+   "headline": "Europa wakes up"
+  },
+  {
+   "text": "A recent study found Europa could keep a thin water-vapor atmosphere for up to about two hundred million years.",
+   "visual": {
+    "type": "card",
+    "big": "~200 million years",
+    "label": "of watery air on Europa"
+   }
+  },
+  {
+   "text": "But the best lifeboat might be farther out, at Saturn. It's Titan, the frozen moon I promised to show you.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Titan in true color by Kevin M. Gill.jpg"
+    ],
+    "query": "Titan in true color by Kevin M. Gill"
+   },
+   "headline": "Titan"
+  },
+  {
+   "text": "Titan already has a thick atmosphere, clouds, rain, rivers, and lakes. But today they're made of liquid methane, at about minus one hundred eighty degrees Celsius.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Liquid lakes on titan.jpg"
+    ],
+    "query": "Liquid lakes on titan"
+   },
+   "headline": "Lakes of methane"
+  },
+  {
+   "text": "Under the red giant Sun, Titan could warm by about eighty degrees, to around minus one hundred degrees Celsius.",
+   "visual": {
+    "type": "card",
+    "big": "-180 → -100 °C",
+    "label": "Titan under a red giant Sun"
+   }
+  },
+  {
+   "text": "That's still freezing for you. But with ammonia mixed in, like antifreeze, water ice could melt, and lakes of water and ammonia could form on the surface, for hundreds of millions of years.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "PIA17655 Kraken Mare crop no labels.jpg"
+    ],
+    "query": "PIA17655 Kraken Mare crop no labels"
+   },
+   "headline": "Lakes of water"
+  },
+  {
+   "text": "And that thick air would protect you from radiation, and let you walk outside in a heated suit and an oxygen mask. No pressure suit needed.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Huygens on the Ground.jpg"
+    ],
+    "query": "Huygens on the Ground"
+   },
+   "headline": "A second chance"
+  },
+  {
+   "text": "So the world that's frozen solid today could become one of the best homes left in the solar system, billions of years from now.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Backlit Saturn from Cassini Orbiter 2007 May 9.jpg"
+    ],
+    "query": "Backlit Saturn from Cassini Orbiter 2007 May 9"
+   }
+  },
+  {
+   "chapter": "Enjoy the sunshine",
+   "text": "Of course, that's unimaginably far away. Humans have only existed for a few hundred thousand years. Five billion years is more than fifteen thousand times longer.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028.jpg"
+    ],
+    "query": "View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028"
+   },
+   "headline": "Plenty of time"
+  },
+  {
+   "text": "For now, the Sun is calm, steady, and just right. So the next time you feel it on your face, remember: you're living in the best part of its story.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earthset (art002e009288).jpg"
+    ],
+    "query": "Earthset (art002e009288)"
+   },
+   "headline": "The best part of the story"
+  },
+  {
+   "text": "Now my last question. What should we never survive next? The Earth stopping? A galaxy collision? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "What should we never survive next?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "text": "If you enjoyed this journey, please give it a like, and share it with someone who loves space, maybe a grandchild, or an old friend. Subscribe for more in this series. And tell us in the comments what we should never survive next. See you there.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Milky Way over Big Prairie (16631110890).jpg"
+    ],
+    "query": "Milky Way night sky",
+    "big": "THANKS FOR WATCHING"
+   }
+  }
+ ]
+}

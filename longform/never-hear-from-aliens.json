@@ -1,0 +1,707 @@
+{
+ "slug": "never-hear-from-aliens",
+ "series": "Why You'd Never",
+ "kicker": "WHY YOU'D NEVER...",
+ "title": "Why You'd Never Hear From Aliens",
+ "screen_title": "Why You'd Never Hear From Aliens",
+ "subtitle": "The Fermi paradox and the great silence",
+ "yt_title": "Why You'd Never Hear From Aliens (Even If They're Out There)",
+ "intro": "Our galaxy holds hundreds of billions of stars, hundreds of millions of possibly habitable worlds, and billions of years of head start. So why is the sky so quiet? We explore the Fermi paradox and the Drake equation, why radio signals fade into whispers, the mysterious Wow! signal, why a conversation with aliens could take longer than human history, the Great Filter, zoo and dark forest ideas, what Breakthrough Listen is hearing right now, and exactly what would happen on the day a real signal arrives.",
+ "questions": [
+  "How many civilizations do you think share our galaxy right now?",
+  "Great Filter, zoo, or dark forest: which do you believe?",
+  "What should we never go looking for next?"
+ ],
+ "hashtags": "#aliens #fermiparadox #seti #space #astronomy",
+ "tags": [
+  "why you'd never hear from aliens",
+  "aliens",
+  "fermi paradox",
+  "where is everybody",
+  "drake equation",
+  "are we alone",
+  "wow signal",
+  "seti",
+  "breakthrough listen",
+  "great filter",
+  "zoo hypothesis",
+  "dark forest theory",
+  "first contact",
+  "alien signal",
+  "extraterrestrial life",
+  "radio bubble",
+  "space documentary",
+  "space facts",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "thumbnail": {
+  "files": [
+   "Andromeda Galaxy (with h-alpha).jpg"
+  ],
+  "query": "Andromeda Galaxy",
+  "white": "TOTAL",
+  "accent": "SILENCE..",
+  "astronaut": [
+   0.14,
+   0.8
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "astronaut_size": 64
+ },
+ "segments": [
+  {
+   "chapter": "The great silence",
+   "text": "Have you ever wondered why the sky is so quiet? Here's the startling truth. An alien world could be shouting at us right now, and you'd never hear a thing.",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Milky Way over Avenue of Baobabs (ann22042n).jpg"
+    ],
+    "query": "Milky Way over Avenue of Baobabs"
+   }
+  },
+  {
+   "text": "Welcome to Next Stop: Universe. If you enjoy calm, easy-to-follow journeys through space, tap subscribe. Today we ask why we've never heard from aliens. And stay to the end, because I'll show you exactly what would happen on the day a real signal arrives.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ALMA and a Starry Night.jpg"
+    ],
+    "query": "ALMA and a Starry Night"
+   },
+   "subscribe": true
+  },
+  {
+   "text": "For more than sixty years, astronomers have pointed giant radio dishes at the sky, listening for a voice that isn't ours. Not one confirmed message.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Green Bank Telescope NRAO (cropped).jpg"
+    ],
+    "query": "Green Bank Telescope NRAO (cropped)"
+   },
+   "headline": "Listening for sixty years"
+  },
+  {
+   "text": "To see why, look at the haystack. This is our galaxy, the Milky Way. Our Sun is just one ordinary star inside it, about twenty-six thousand light-years from the center.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ESO - Milky Way.jpg"
+    ],
+    "query": "ESO - Milky Way"
+   },
+   "headline": "Our galaxy"
+  },
+  {
+   "text": "And how many stars share it with us? Somewhere between one hundred and four hundred billion.",
+   "visual": {
+    "type": "card",
+    "big": "100–400 billion",
+    "label": "stars in the Milky Way"
+   }
+  },
+  {
+   "text": "It's so wide that light, the fastest thing there is, needs about one hundred thousand years to cross it.",
+   "visual": {
+    "type": "card",
+    "big": "100,000 years",
+    "label": "for light to cross our galaxy"
+   }
+  },
+  {
+   "text": "Thirty years ago, we didn't know if other stars had planets at all. Today, astronomers have found thousands, and they think most stars have at least one.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Kepler-452b artist concept.jpg"
+    ],
+    "query": "Kepler-452b artist concept"
+   },
+   "headline": "Planets everywhere"
+  },
+  {
+   "text": "By one cautious estimate, the Milky Way may hold around three hundred million rocky planets at the right distance from a Sun-like star for liquid water.",
+   "visual": {
+    "type": "card",
+    "big": "300 million",
+    "label": "possibly habitable worlds",
+    "sub": "around Sun-like stars, by one cautious estimate"
+   }
+  },
+  {
+   "text": "And here's the part that really matters. The galaxy is about thirteen and a half billion years old. Earth is only four and a half billion.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hubble ultra deep field.jpg"
+    ],
+    "query": "Hubble ultra deep field"
+   },
+   "headline": "A very old galaxy"
+  },
+  {
+   "text": "So other worlds may have had a head start of billions of years. Imagine what a civilization could do with that much time.",
+   "visual": {
+    "type": "card",
+    "big": "9 billion years",
+    "label": "the galaxy's head start on Earth"
+   }
+  },
+  {
+   "chapter": "Where is everybody?",
+   "text": "In nineteen fifty, the physicist Enrico Fermi was having lunch with friends, chatting about flying saucers. Suddenly he asked a simple question. Where is everybody?",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Star Trails Above Gemini North (iotw2506a).jpg"
+    ],
+    "query": "Star Trails Above Gemini North (iotw2506a)"
+   },
+   "headline": "Fermi's question"
+  },
+  {
+   "text": "Here's what bothered him. Even a slow spaceship, flying at one percent of the speed of light, could cross the whole galaxy in about ten million years.",
+   "visual": {
+    "type": "card",
+    "big": "10 million years",
+    "label": "to cross the galaxy",
+    "sub": "at just 1% of light speed"
+   }
+  },
+  {
+   "text": "That sounds long. But it's less than one thousandth of the galaxy's age. One curious civilization, hopping from star to star, could have reached everywhere many times over. So where are they? That's the Fermi paradox.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Dyson Bubble.png"
+    ],
+    "query": "Dyson sphere artist concept"
+   }
+  },
+  {
+   "text": "A few years later, in nineteen sixty-one, astronomer Frank Drake wrote a famous recipe for guessing how many talking civilizations might be out there.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Green Bank Telescope NRAO (cropped).jpg"
+    ],
+    "query": "Green Bank Telescope NRAO (cropped)"
+   },
+   "headline": "The Drake equation"
+  },
+  {
+   "text": "In plain words, it goes like this. How many stars are born each year? How many have planets? How many of those planets could support life?",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Rocky Exoplanet TRAPPIST-1 c (Artist Concept).jpg"
+    ],
+    "query": "Rocky Exoplanet TRAPPIST-1 c (Artist Concept)"
+   }
+  },
+  {
+   "text": "Then, on how many does life actually start? How often does it become intelligent? How often does it build radios? And finally, how long does it keep broadcasting?",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist’s impression of the newly-discovered rocky exoplanet, LHS 1140b (eso1712c).jpg"
+    ],
+    "query": "Artist’s impression of the newly-discovered rocky exoplanet, LHS 1140b (eso1712c)"
+   }
+  },
+  {
+   "text": "We know the first few numbers pretty well now. The last ones are pure guesses. Depending on what you plug in, the answer is millions of civilizations, or just one. Us.",
+   "visual": {
+    "type": "card",
+    "big": "1 or millions?",
+    "label": "the Drake equation's answer",
+    "sub": "it depends on your guesses"
+   }
+  },
+  {
+   "text": "So here's my first question for you. If you had to guess, how many civilizations share our galaxy right now? Zero, a handful, or millions? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "How many civilizations share our galaxy right now?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "Why signals fade",
+   "text": "Now here's the reason you might never hear them, even if they're out there. Signals fade. Fast.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A radio telescope Un radiotélescope (46720461475).jpg"
+    ],
+    "query": "A radio telescope Un radiotélescope (46720461475)"
+   },
+   "headline": "Signals fade"
+  },
+  {
+   "text": "Think of a light bulb. Step twice as far away, and it looks four times dimmer. Ten times farther, and it's a hundred times dimmer.",
+   "visual": {
+    "type": "card",
+    "big": "10× farther",
+    "label": "= 100× fainter",
+    "sub": "signals spread out as they travel"
+   }
+  },
+  {
+   "text": "Radio works the same way. Across light-years, even a powerful broadcast thins out into a whisper, lost in the hiss of space.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Galactic Cntr full cropped.jpg"
+    ],
+    "query": "Galactic Cntr full cropped"
+   }
+  },
+  {
+   "text": "Now turn it around. Since the first radio broadcasts about a century ago, Earth has been leaking signals into space. Radio, TV, radar.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "North America from low orbiting satellite Suomi NPP.jpg"
+    ],
+    "query": "North America from low orbiting satellite Suomi NPP"
+   },
+   "headline": "Earth is leaking"
+  },
+  {
+   "text": "That leak forms a growing bubble around us, about a hundred light-years in every direction. Roughly ten thousand stars now sit inside it.",
+   "visual": {
+    "type": "card",
+    "big": "≈10,000 stars",
+    "label": "inside Earth's radio bubble"
+   }
+  },
+  {
+   "text": "Sounds like a lot. But if the whole galaxy were a dinner plate, our bubble would be smaller than a grain of sand on it.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "NASA's Chandra Examines Milky Way at Arms' Length (Illustration Based on Previous Data).jpg"
+    ],
+    "query": "NASA's Chandra Examines Milky Way at Arms' Length (Illustration Based on Previous Data)"
+   },
+   "headline": "A grain of sand"
+  },
+  {
+   "text": "And most of that leak is weak. A twenty twenty-three study found that our mobile phone towers could be picked up at nearby stars, like Barnard's star, six light-years away. But only by aliens with telescopes better than ours.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Earth seen from Apollo 17.jpg"
+    ],
+    "query": "The Earth seen from Apollo 17"
+   }
+  },
+  {
+   "text": "Turn it around once more. If an alien Earth sat just a few dozen light-years away, leaking exactly like us, our telescopes would most likely miss it.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Exotic blue planet HD 189733b (artist’s impression).jpg"
+    ],
+    "query": "Exotic blue planet HD 189733b (artist’s impression)"
+   },
+   "headline": "Would we notice?"
+  },
+  {
+   "text": "To be heard, someone would have to aim a powerful beam right at us, at the moment we happened to be listening. Once, maybe, that happened.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Arecibo Observatory Aerial View.jpg"
+    ],
+    "query": "Arecibo Observatory Aerial View"
+   }
+  },
+  {
+   "chapter": "The Wow! signal",
+   "text": "On August fifteenth, nineteen seventy-seven, a radio telescope in Ohio called Big Ear caught something that astronomers still talk about today.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Wow! signal.png"
+    ],
+    "query": "Wow! signal printout"
+   },
+   "headline": "August 15, 1977"
+  },
+  {
+   "text": "For about seventy-two seconds, a signal blazed out of the noise. It was around thirty times stronger than the background hiss of space.",
+   "visual": {
+    "type": "card",
+    "big": "72 seconds",
+    "label": "the Wow! signal",
+    "sub": "about 30× stronger than the background"
+   }
+  },
+  {
+   "text": "It sat almost exactly on the frequency of hydrogen, the most common element in the universe. A channel some scientists thought aliens might choose to say hello.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Center of the Milky Way Galaxy IV – Composite.jpg"
+    ],
+    "query": "Center of the Milky Way Galaxy IV – Composite"
+   },
+   "headline": "Toward Sagittarius"
+  },
+  {
+   "text": "In twenty twenty-five, a team re-read the old data with modern tools. The signal was even brighter than we thought, and its position is now much sharper.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A radio telescope Un radiotélescope (46720461475).jpg"
+    ],
+    "query": "radio telescope night"
+   }
+  },
+  {
+   "text": "Their best idea is natural. A burst from a dead star may have made a cold hydrogen cloud flash, just for a moment. But the signal has never repeated, so no one can be sure.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Magnetar (artist’s impression) (heic2504a).jpg"
+    ],
+    "query": "Magnetar (artist’s impression) (heic2504a)"
+   }
+  },
+  {
+   "text": "Now imagine the Wow! signal really was a hello. Could we have a conversation? Here's where it gets mind-bending.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Voyager spacecraft.jpg"
+    ],
+    "query": "Voyager spacecraft"
+   },
+   "headline": "A very slow conversation"
+  },
+  {
+   "text": "Last month, on November eighteenth, twenty twenty-six, Voyager 1 became the first spacecraft to reach one light-day from Earth. Every command takes a full day to get there.",
+   "visual": {
+    "type": "card",
+    "big": "1 light-day",
+    "label": "Voyager 1's distance",
+    "sub": "reached November 18, 2026"
+   }
+  },
+  {
+   "text": "That's inside our own solar system. The nearest star, Proxima Centauri, is over four light-years away. Say hello, and the earliest reply comes back in about eight and a half years.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "New shot of Proxima Centauri, our nearest neighbour.jpg"
+    ],
+    "query": "New shot of Proxima Centauri, our nearest neighbour"
+   },
+   "headline": "The nearest star"
+  },
+  {
+   "text": "In nineteen seventy-four, the Arecibo telescope beamed a short message to a star cluster called M13, about twenty-five thousand light-years away.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Heart of M13 Hercules Globular Cluster.jpg"
+    ],
+    "query": "Heart of M13 Hercules Globular Cluster"
+   },
+   "headline": "A message to M13"
+  },
+  {
+   "text": "If anyone there answers right away, the reply would reach Earth around the year fifty-two thousand.",
+   "visual": {
+    "type": "card",
+    "big": "Year 52,000",
+    "label": "earliest reply from M13"
+   }
+  },
+  {
+   "text": "And across the whole galaxy, one question and one answer would take two hundred thousand years. That's a conversation longer than most of human history.",
+   "visual": {
+    "type": "card",
+    "big": "200,000 years",
+    "label": "for one question and one answer",
+    "sub": "across the Milky Way"
+   }
+  },
+  {
+   "text": "So any message we catch would be a letter from the past. The people who sent it might have changed completely. They might even be gone.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Ultraviolet image of the Cygnus Loop Nebula crop.jpg"
+    ],
+    "query": "Ultraviolet image of the Cygnus Loop Nebula crop"
+   }
+  },
+  {
+   "chapter": "Why so quiet?",
+   "text": "Still, why does the galaxy seem so empty? Scientists have some unsettling ideas.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Barnard 68.jpg"
+    ],
+    "query": "Barnard 68"
+   },
+   "headline": "Three unsettling ideas"
+  },
+  {
+   "text": "The first is the Great Filter, named by economist Robin Hanson in the nineteen nineties. Somewhere between simple chemicals and starships, there may be a step almost nobody gets past.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Chicxulub impact - artist impression.jpg"
+    ],
+    "query": "Chicxulub impact - artist impression"
+   },
+   "headline": "The Great Filter"
+  },
+  {
+   "text": "Maybe life itself is incredibly rare. Then we're lucky, and the filter is behind us. Or maybe civilizations tend to destroy themselves. Then the filter is still ahead.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Exoplanet K2-18 b (Illustration).jpg"
+    ],
+    "query": "Exoplanet K2-18 b (Illustration)"
+   }
+  },
+  {
+   "text": "That's why some scientists say finding fossils on Mars would be bad news. If simple life is easy, the hard part may still be waiting for us.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Spanning the Delta of Jezero Crater on Mars (PIA25022).jpg"
+    ],
+    "query": "Spanning the Delta of Jezero Crater on Mars (PIA25022)"
+   }
+  },
+  {
+   "text": "The second idea is the zoo hypothesis. But let's push it further than usual. Maybe there's a galactic rule: don't disturb young worlds. Not until they're ready.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Andromeda Galaxy (with h-alpha).jpg"
+    ],
+    "query": "Andromeda Galaxy (with h-alpha)"
+   },
+   "headline": "The zoo"
+  },
+  {
+   "text": "If so, the silence isn't empty. It's polite. And it may last until we've earned an invitation.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Sailing beneath a sea of stars (potw2530a).jpg"
+    ],
+    "query": "Sailing beneath a sea of stars (potw2530a)"
+   }
+  },
+  {
+   "text": "The third idea is the darkest. It comes from a novel by Chinese writer Liu Cixin, called The Dark Forest.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Kitt Peak National Observatory Beneath Star Trails (noirlab2512ae).jpg"
+    ],
+    "query": "Kitt Peak National Observatory Beneath Star Trails (noirlab2512ae)"
+   },
+   "headline": "The dark forest"
+  },
+  {
+   "text": "Picture the galaxy as a forest at night, full of hunters. You can never be sure a stranger is friendly. So the safest thing is to stay silent, and never reveal where you live.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hiding in the night sky.jpg"
+    ],
+    "query": "Hiding in the night sky"
+   }
+  },
+  {
+   "text": "If that's true, the quietest civilizations survive. And the noisy ones? Well. We've been shouting for a hundred years.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earthset (art002e009288).jpg"
+    ],
+    "query": "Earthset (art002e009288)"
+   }
+  },
+  {
+   "text": "Here's my second question. Which idea do you believe? The Great Filter, the zoo, or the dark forest? Or are we simply alone? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Great Filter, zoo, or dark forest: which do you believe?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "Who's listening now",
+   "text": "So, who is listening right now? The biggest search ever is called Breakthrough Listen. It began in twenty fifteen, with one hundred million dollars for ten years.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "CSIRO ScienceImage 4350 CSIROs Parkes Radio Telescope with moon in the background.jpg"
+    ],
+    "query": "CSIRO ScienceImage 4350 CSIROs Parkes Radio Telescope with moon in the background"
+   },
+   "headline": "Breakthrough Listen"
+  },
+  {
+   "text": "It uses some of the biggest dishes on Earth, in West Virginia, Australia and South Africa. In South Africa alone, it has checked over a million spots in the sky since twenty twenty-two.",
+   "visual": {
+    "type": "card",
+    "big": "1.2 million",
+    "label": "sky pointings checked",
+    "sub": "by Breakthrough Listen at MeerKAT since 2022"
+   }
+  },
+  {
+   "text": "When the interstellar comet 3I ATLAS flew through our solar system, the Green Bank telescope listened in. It could have caught a transmitter weaker than your mobile phone. It heard nothing. Just a comet.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "3I-ATLAS noirlab2532b.jpg"
+    ],
+    "query": "3I-ATLAS noirlab2532b"
+   },
+   "headline": "Listening to a comet"
+  },
+  {
+   "text": "This year, telescopes also listened to K2-18 b, a world a hundred and twenty-four light-years away that some hoped might have life. Again, silence.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Exoplanet K2-18 b (Illustration).jpg"
+    ],
+    "query": "Exoplanet K2-18 b (Illustration)"
+   }
+  },
+  {
+   "text": "And once, they thought they had something. In twenty nineteen, a signal seemed to come from Proxima Centauri. It took two years of detective work to prove it was interference, from equipment here on Earth.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Best image of Alpha Centauri A and B.jpg"
+    ],
+    "query": "Best image of Alpha Centauri A and B"
+   },
+   "headline": "A false alarm"
+  },
+  {
+   "chapter": "The day a signal arrives",
+   "text": "So now, as promised. What would actually happen on the day a real signal arrives?",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Submillimeter Array Night.jpg"
+    ],
+    "query": "Submillimeter Array Night"
+   },
+   "headline": "The day it happens"
+  },
+  {
+   "text": "First, nobody celebrates. A computer flags a strange, narrow tone. And the scientists try as hard as they can to prove it's just a satellite, or a phone, or a microwave.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Magellanic Clouds arch over ALMA (magellanic-clouds-cc).jpg"
+    ],
+    "query": "Magellanic Clouds arch over ALMA (magellanic-clouds-cc)"
+   }
+  },
+  {
+   "text": "If it won't go away, they call telescopes on other continents. Only when different teams, with different instruments, hear the same thing would anyone say: this is real.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ALMA Antennas on Chajnantor.jpg"
+    ],
+    "query": "ALMA Antennas on Chajnantor"
+   }
+  },
+  {
+   "text": "And then? Just this June, the world's SETI experts adopted new rules. Tell everyone. The public, other scientists, and the Secretary-General of the United Nations. No secrets.",
+   "visual": {
+    "type": "card",
+    "big": "June 2026",
+    "label": "new rules for first contact",
+    "sub": "verify, tell the world, no secrets"
+   }
+  },
+  {
+   "text": "But one rule stands out. No reply should be sent until the whole world has been consulted. Nobody gets to speak for Earth alone.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "NASA-Apollo8-Dec24-Earthrise.jpg"
+    ],
+    "query": "NASA-Apollo8-Dec24-Earthrise"
+   },
+   "headline": "Who speaks for Earth?"
+  },
+  {
+   "text": "And here's the surprise. The message itself might be just a simple tone, with no words, no pictures. Decoding it could take decades. Or forever.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Sounds of Earth - GPN-2000-001976.jpg"
+    ],
+    "query": "The Sounds of Earth - GPN-2000-001976"
+   }
+  },
+  {
+   "text": "But the tone alone would change everything. Because we've only had radio for about a century, anyone we hear is almost certainly older than us. Maybe much older. And that would mean civilizations can survive.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Milky way in Elbrus.jpg"
+    ],
+    "query": "Milky way in Elbrus"
+   },
+   "headline": "They survived"
+  },
+  {
+   "text": "So the silence doesn't prove we're alone. The galaxy is huge, signals fade, and we've barely started listening. The answer may already be on its way.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Milky Way over Avenue of Baobabs (ann22042n).jpg"
+    ],
+    "query": "Milky Way over Avenue of Baobabs"
+   }
+  },
+  {
+   "text": "Now my last question. What should we never go looking for next? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "What should we never go looking for next?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "text": "If you enjoyed this journey, please give it a like, and share it with someone who loves space, maybe a grandchild, or an old friend. Subscribe for more in this series. And tell us in the comments what we should never go looking for next. See you there.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Milky Way over Big Prairie (16631110890).jpg"
+    ],
+    "query": "Milky Way night sky",
+    "big": "THANKS FOR WATCHING"
+   }
+  }
+ ]
+}

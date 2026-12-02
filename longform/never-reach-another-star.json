@@ -1,0 +1,645 @@
+{
+ "slug": "never-reach-another-star",
+ "series": "Why You'd Never",
+ "kicker": "WHY YOU'D NEVER...",
+ "title": "Why You'd Never Reach Another Star",
+ "screen_title": "Why You'd Never Reach Another Star",
+ "subtitle": "The impossible journey to Alpha Centauri",
+ "yt_title": "Why You'd Never Reach Another Star",
+ "intro": "Why can't you just fly to the nearest star? We set off for Alpha Centauri and Proxima Centauri, forty trillion kilometers away, and find out what stops you: a 75,000-year Voyager trip, a rocket that would need more fuel than the universe, generation ships, cosmic rays, dust that hits like bombs, and Einstein's time dilation. Then we reveal the fastest real way anyone could actually get there.",
+ "questions": [
+  "Did you know driving to the nearest star would take 46 million years?",
+  "Would you live your whole life on a ship to another star?",
+  "What should we never try next?"
+ ],
+ "hashtags": "#space #alphacentauri #interstellar #astronomy #science",
+ "tags": [
+  "why you'd never reach another star",
+  "interstellar travel",
+  "alpha centauri",
+  "proxima centauri",
+  "how far is the nearest star",
+  "voyager 1",
+  "rocket equation",
+  "generation ship",
+  "time dilation",
+  "breakthrough starshot",
+  "light sail",
+  "project orion",
+  "cosmic rays",
+  "space travel",
+  "space documentary",
+  "space facts",
+  "science explained",
+  "astronomy for beginners",
+  "universe",
+  "next stop universe"
+ ],
+ "thumbnail": {
+  "files": [
+   "Best image of Alpha Centauri A and B.jpg"
+  ],
+  "query": "Alpha Centauri A and B Hubble",
+  "white": "75,000",
+  "accent": "YEARS..",
+  "astronaut": [
+   0.18,
+   0.76
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "astronaut_size": 64
+ },
+ "segments": [
+  {
+   "chapter": "The star next door",
+   "text": "What if you left Earth today, heading for the nearest star? Here's the shock: on Voyager, our most distant spacecraft, you'd grow old and die before you'd gone even one percent of the way.",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Best image of Alpha Centauri A and B.jpg"
+    ],
+    "query": "Alpha Centauri A and B Hubble"
+   }
+  },
+  {
+   "text": "Welcome to Next Stop: Universe. If you enjoy calm, easy-to-follow journeys through space, tap subscribe. Today we try to cross the gap between the stars. And stay to the end, because I'll show you the fastest real way anyone could actually get there. It's wilder than science fiction.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Good Morning From the International Space Station.jpg"
+    ],
+    "query": "Good Morning From the International Space Station"
+   },
+   "subscribe": true
+  },
+  {
+   "text": "Our target is Alpha Centauri, the closest star system to the Sun. Its two bright stars, A and B, together shine as the third brightest star in Earth's night sky.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Best image of Alpha Centauri A and B.jpg"
+    ],
+    "query": "Best image of Alpha Centauri A and B"
+   },
+   "headline": "Our target"
+  },
+  {
+   "text": "And circling them, far out, is a faint red dwarf called Proxima Centauri. It's the single closest star to us. Too dim to see without a telescope.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "New shot of Proxima Centauri, our nearest neighbour.jpg"
+    ],
+    "query": "New shot of Proxima Centauri, our nearest neighbour"
+   },
+   "headline": "The closest star"
+  },
+  {
+   "text": "On a dark night, the stars look close enough to touch. But that's the biggest illusion in the sky.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way).jpg"
+    ],
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)"
+   }
+  },
+  {
+   "chapter": "How far is it really?",
+   "text": "So how far is it? Let's start at home. The Sun is about one hundred fifty million kilometers away. That already feels enormous.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Blue Marble Western Hemisphere.jpg"
+    ],
+    "query": "Blue Marble Western Hemisphere"
+   },
+   "headline": "How far, really?"
+  },
+  {
+   "text": "Proxima Centauri is about four point two four light years away. That's about forty trillion kilometers.",
+   "visual": {
+    "type": "card",
+    "big": "40 trillion km",
+    "label": "to Proxima Centauri",
+    "sub": "4.24 light years"
+   }
+  },
+  {
+   "text": "Picture this. If the distance from Earth to the Sun were shrunk to one centimeter, about the width of your fingernail, Proxima would be almost three kilometers away.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ESO - Milky Way.jpg"
+    ],
+    "query": "ESO - Milky Way"
+   }
+  },
+  {
+   "text": "Now imagine driving there. At one hundred kilometers an hour, without ever stopping, the trip would take about forty-six million years.",
+   "visual": {
+    "type": "card",
+    "big": "46 million years",
+    "label": "to drive to Proxima",
+    "sub": "at 100 km/h, nonstop"
+   }
+  },
+  {
+   "text": "Even our real spacecraft struggle. New Horizons took nine and a half years to fly to Pluto. Proxima is nearly seven thousand times farther away.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Pluto in True Color - High-Res.png"
+    ],
+    "query": "Pluto in True Color - High-Res"
+   },
+   "headline": "Pluto is next door"
+  },
+  {
+   "text": "Even light, the fastest thing in the universe, needs more than four years. Send a hello to Proxima by radio, and you'd wait over eight years for the reply.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Milky Way over Avenue of Baobabs (ann22042n).jpg"
+    ],
+    "query": "Milky Way over Avenue of Baobabs (ann22042n)"
+   }
+  },
+  {
+   "chapter": "The fastest ship we have",
+   "text": "So let's try with a real spacecraft. Voyager 1, launched in nineteen seventy-seven, is the most distant object humans have ever made.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Voyager spacecraft.jpg"
+    ],
+    "query": "Voyager spacecraft"
+   },
+   "headline": "Voyager 1"
+  },
+  {
+   "text": "It's flying at about sixty-one thousand kilometers an hour. Fast enough to cross the United States in under five minutes.",
+   "visual": {
+    "type": "card",
+    "big": "61,000 km/h",
+    "label": "Voyager 1's speed"
+   }
+  },
+  {
+   "text": "And just a few weeks ago, on November eighteenth, twenty twenty-six, it finally became one light-day from Earth. It took forty-nine years.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Voyager spacecraft.jpg"
+    ],
+    "query": "Voyager spacecraft"
+   },
+   "headline": "One light-day"
+  },
+  {
+   "text": "Proxima is more than fifteen hundred light-days away. At Voyager's speed, the trip would take about seventy-five thousand years.",
+   "visual": {
+    "type": "card",
+    "big": "75,000 years",
+    "label": "Voyager's trip to Proxima"
+   }
+  },
+  {
+   "text": "Seventy-five thousand years ago, there were no farms, no cities, and no writing. That's how long you'd sit in your seat. And Voyager isn't even heading there.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Sounds of Earth - GPN-2000-001976.jpg"
+    ],
+    "query": "The Sounds of Earth - GPN-2000-001976"
+   }
+  },
+  {
+   "text": "In about forty thousand years, it will drift past a different star, called Gliese four forty-five. Even then, it will miss it by about one point six light years.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Voyager spacecraft model.png"
+    ],
+    "query": "Voyager spacecraft model"
+   }
+  },
+  {
+   "text": "What about the fastest thing we've ever built? The Parker Solar Probe hits about six hundred ninety thousand kilometers an hour as it swings past the Sun.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Parker Solar Probe.jpg"
+    ],
+    "query": "Parker Solar Probe"
+   },
+   "headline": "The fastest ever"
+  },
+  {
+   "text": "Even if you could keep that speed all the way, the trip would still take around sixty-six hundred years.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Parker Solar Probe.jpg"
+    ],
+    "query": "Parker Solar Probe"
+   }
+  },
+  {
+   "text": "So here's my first question. Did you know a car trip to the nearest star would take forty-six million years? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Did you know driving to the nearest star would take 46 million years?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "The rocket problem",
+   "text": "So why not just build a bigger rocket? Here's the cruel problem. Rockets have to carry their own fuel.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Apollo 11 Launch2.jpg"
+    ],
+    "query": "Apollo 11 Launch2"
+   },
+   "headline": "Just add fuel?"
+  },
+  {
+   "text": "To go faster, you need more fuel. But that fuel is heavy, so you need more fuel to push the fuel. And more fuel to push that fuel. Scientists call it the rocket equation.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "SpaceX Starship ignition during IFT-5.jpg"
+    ],
+    "query": "SpaceX Starship ignition during IFT-5"
+   }
+  },
+  {
+   "text": "Even the giant Saturn V, which sent astronauts to the Moon, was mostly fuel. The part that came home was tiny.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Apollo 11 Launch2.jpg"
+    ],
+    "query": "Apollo 11 Launch2"
+   }
+  },
+  {
+   "text": "So imagine a chemical rocket that reaches Alpha Centauri in one hundred years. One calculation found it would need more fuel than the whole observable universe. Not just a little more. Unimaginably more.",
+   "visual": {
+    "type": "card",
+    "big": "More than the universe",
+    "label": "fuel for a 100-year chemical rocket trip"
+   }
+  },
+  {
+   "text": "Every star, every galaxy, every speck of matter there is, wouldn't be nearly enough. Normal rockets will never take you to the stars.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Guisard - Milky Way.jpg"
+    ],
+    "query": "Guisard - Milky Way"
+   }
+  },
+  {
+   "chapter": "Born on the way",
+   "text": "So if you can't go fast, you go slow. And you bring your whole family. For generations.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola.jpg"
+    ],
+    "query": "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola"
+   },
+   "headline": "A ship for a thousand years"
+  },
+  {
+   "text": "This idea is called a generation ship. A giant spacecraft, like a small town, where people are born, live, and die on the way. Only their distant descendants would arrive.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "STS-135 final flyaround of ISS 1.jpg"
+    ],
+    "query": "STS-135 final flyaround of ISS 1"
+   }
+  },
+  {
+   "text": "One study, from twenty eighteen, worked out that you'd need at least ninety-eight people on board, to stay healthy over many generations.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "STS-135 final flyaround of ISS 1.jpg"
+    ],
+    "query": "STS-135 final flyaround of ISS 1"
+   }
+  },
+  {
+   "text": "At speeds we could reach today, the same study assumed a trip of about sixty-three hundred years. That's more than two hundred generations, all born and buried in the dark.",
+   "visual": {
+    "type": "card",
+    "big": "6,300 years",
+    "label": "a generation ship's voyage",
+    "sub": "200+ generations"
+   }
+  },
+  {
+   "text": "Every bit of food, water, and air would have to be recycled, perfectly, for longer than writing has existed on Earth. One broken machine, and everyone is gone.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Ergaki, Siberian pine forest, Spruce forest, Taiga wilderness, Sayan Mountains, Siberia, Russia.jpg"
+    ],
+    "query": "Ergaki, Siberian pine forest, Spruce forest, Taiga wilderness, Sayan Mountains, Siberia, Russia"
+   }
+  },
+  {
+   "text": "And imagine being born halfway. You never saw Earth. You'll never see the new star. Would you still believe in the mission?",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Astronaut Jessica Watkins is pictured eating a meal.jpg"
+    ],
+    "query": "Astronaut Jessica Watkins is pictured eating a meal"
+   }
+  },
+  {
+   "chapter": "Radiation and dust",
+   "text": "But there's a quieter danger. On Earth, our magnetic field and our thick air protect you from space radiation.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Aurora Australis From ISS.JPG"
+    ],
+    "query": "Aurora Australis From ISS"
+   },
+   "headline": "The invisible rain"
+  },
+  {
+   "text": "Out between the stars, there's no shield. Cosmic rays, blasted out by exploding stars long ago, rain through everything. Including the walls of your ship, and your body.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Supernova Remnant SN 1006.jpg"
+    ],
+    "query": "Supernova Remnant SN 1006"
+   }
+  },
+  {
+   "text": "NASA lets an astronaut collect at most six hundred millisieverts in an entire career. In deep space, you could soak up that much in just one or two years.",
+   "visual": {
+    "type": "card",
+    "big": "600 mSv",
+    "label": "an astronaut's lifetime radiation limit",
+    "sub": "deep space: reached in 1–2 years"
+   }
+  },
+  {
+   "text": "Over a lifetime on a starship, that's dozens of times the limit. The radiation would slowly damage your cells and your DNA.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Crab Nebula.jpg"
+    ],
+    "query": "Crab Nebula"
+   }
+  },
+  {
+   "text": "And then there's the dust. Space between the stars isn't perfectly empty. There's thin gas, and tiny grains of dust, like the dust in these clouds.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg"
+    ],
+    "query": "Pillars of creation 2014 HST WFC3-UVIS full-res denoised"
+   },
+   "headline": "Dust like bombs"
+  },
+  {
+   "text": "At normal speeds, dust doesn't matter. But if you finally built a really fast ship, everything changes.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Meteor Shower (NHQ202508030001).jpg"
+    ],
+    "query": "Meteor Shower (NHQ202508030001)"
+   }
+  },
+  {
+   "text": "Hit a single grain of sand at one tenth the speed of light, and it releases about as much energy as a hundred kilograms of TNT.",
+   "visual": {
+    "type": "card",
+    "big": "100 kg of TNT",
+    "label": "one grain of sand at 10% light speed"
+   }
+  },
+  {
+   "text": "For a fast starship, every speck of dust becomes a bomb. Even the thin gas becomes a beam of radiation, sandblasting the front of your ship for years.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Fireball Flies Above Gemini North (iotw2602a).jpg"
+    ],
+    "query": "Fireball Flies Above Gemini North (iotw2602a)"
+   }
+  },
+  {
+   "text": "Here's my second question. Knowing all this, would you volunteer to be born on a ship that never lands? Yes or no? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Would you live your whole life on a ship to another star?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "Bending time",
+   "text": "Now, here's a strange gift from Einstein. The faster you travel, the slower your clock ticks, compared to people back home.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Pocket watch of William S. Haynes.jpg"
+    ],
+    "query": "Pocket watch of William S. Haynes"
+   },
+   "headline": "Time slows down"
+  },
+  {
+   "text": "It's called time dilation. It sounds like science fiction, but it's been measured many times, with atomic clocks on planes and satellites.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hourglass with sand.jpg"
+    ],
+    "query": "Hourglass with sand"
+   }
+  },
+  {
+   "text": "Fly to Proxima at ninety percent of the speed of light, and the trip takes about four years and eight months, as seen from Earth. But for you, on board, only about two years pass. Push to ninety-nine percent, and you'd feel only about seven months.",
+   "visual": {
+    "type": "card",
+    "big": "2 years",
+    "label": "for you, at 90% light speed",
+    "sub": "4.7 years pass on Earth"
+   }
+  },
+  {
+   "text": "The catch? Energy. Just to get one ton to ninety percent of light speed takes about a fifth of all the energy humanity uses in a year. With no fuel, no shield, and no people.",
+   "visual": {
+    "type": "card",
+    "big": "1/5 of a year",
+    "label": "of humanity's energy, for 1 ton at 90% light speed"
+   }
+  },
+  {
+   "text": "And at those speeds, remember the dust. Every grain would hit like a bomb. Time bends for you, but the universe still wins.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Star Trails Above Gemini North (iotw2506a).jpg"
+    ],
+    "query": "Star Trails Above Gemini North (iotw2506a)"
+   }
+  },
+  {
+   "chapter": "Riding a beam of light",
+   "text": "So what's the fastest real way anyone could get there? Here's the payoff. Leave the rocket on the ground. And leave the people behind.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Laser Sail (25259478171).png"
+    ],
+    "query": "Laser Sail (25259478171)"
+   },
+   "headline": "The fastest real way"
+  },
+  {
+   "text": "In twenty sixteen, a project called Breakthrough Starshot announced a bold plan. Build a fleet of tiny probes, each a chip weighing about a gram, attached to a sail thinner than a soap bubble.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Diffractive solar sail concept art.png"
+    ],
+    "query": "Diffractive solar sail concept art"
+   }
+  },
+  {
+   "text": "Then, from the ground, a huge field of lasers, together about one hundred gigawatts, would push on the sails for about ten minutes.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Laser Towards Milky Ways Centre.jpg"
+    ],
+    "query": "Laser Towards Milky Ways Centre"
+   }
+  },
+  {
+   "text": "The probes would feel about forty thousand times Earth's gravity, and reach one fifth of the speed of light.",
+   "visual": {
+    "type": "card",
+    "big": "20% of light speed",
+    "label": "Starshot's planned top speed",
+    "sub": "pushed at 40,000 g"
+   }
+  },
+  {
+   "text": "At that speed, they'd reach Proxima in about twenty years. Then their pictures would take about four more years to travel home.",
+   "visual": {
+    "type": "card",
+    "big": "20 years",
+    "label": "to reach Proxima by light sail"
+   }
+  },
+  {
+   "text": "But it's hard. The lasers are far too expensive today, and the sails and chips don't exist yet. For now, the project is on hold.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Advanced Composite Solar Sail System Artist’s Concept 4 (ACS3 SolarSailTurntable right).png"
+    ],
+    "query": "Advanced Composite Solar Sail System Artist’s Concept 4 (ACS3 SolarSailTurntable right)"
+   }
+  },
+  {
+   "text": "And for people? With physics we understand, the fastest real plan is even wilder. In the nineteen sixties, Freeman Dyson studied a ship pushed along by nuclear bombs. One after another, exploding behind it.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Bratislava New Year Fireworks.jpg"
+    ],
+    "query": "Bratislava New Year Fireworks"
+   }
+  },
+  {
+   "text": "It would need about three hundred thousand hydrogen bombs, weigh around four hundred thousand tons, and reach about three percent of light speed.",
+   "visual": {
+    "type": "card",
+    "big": "300,000 bombs",
+    "label": "to push one starship",
+    "sub": "about 3% of light speed"
+   }
+  },
+  {
+   "text": "Even then, it would take about one hundred thirty years just to fly past Alpha Centauri. So the fastest real way to get there is a paperclip-sized chip on a beam of light. For you, it's still a lifetime riding on bombs.",
+   "visual": {
+    "type": "card",
+    "big": "130 years",
+    "label": "by nuclear bomb-ship"
+   }
+  },
+  {
+   "text": "So that's why you'd never reach another star. Not because it's impossible, but because it's so far that our biggest rockets, and our longest lives, are tiny next to it.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earthset (art002e009288).jpg"
+    ],
+    "query": "Earthset (art002e009288)"
+   },
+   "headline": "The verdict"
+  },
+  {
+   "text": "But here's the beautiful part. Tonight, if you live far enough south, look up at Alpha Centauri. The light entering your eyes left that star more than four years ago.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Magellanic Clouds arch over ALMA (magellanic-clouds-cc).jpg"
+    ],
+    "query": "Magellanic Clouds arch over ALMA (magellanic-clouds-cc)"
+   }
+  },
+  {
+   "text": "So in a way, a piece of another star system already reaches you. Every clear night, for free.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Sailing beneath a sea of stars (potw2530a).jpg"
+    ],
+    "query": "Sailing beneath a sea of stars (potw2530a)"
+   }
+  },
+  {
+   "text": "Now my last question. What should we never try next? Travel to the center of the galaxy? Ride a comet? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "What should we never try next?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "text": "If you enjoyed this journey, please give it a like, and share it with someone who loves space, maybe a grandchild, or an old friend. Subscribe for more in this series. And tell us in the comments what we should never try next. See you there.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Milky Way over Big Prairie (16631110890).jpg"
+    ],
+    "query": "Milky Way night sky",
+    "big": "THANKS FOR WATCHING"
+   }
+  }
+ ]
+}

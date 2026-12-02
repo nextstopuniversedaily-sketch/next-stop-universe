@@ -1,0 +1,113 @@
+{
+ "number": 150,
+ "title": "Taller in Space",
+ "subtitle": "Why Do Astronauts Come Home Taller?",
+ "next_stop": "Gravitational Waves",
+ "yt_title": "Why Do Astronauts Come Home Taller? 📏 #shorts",
+ "description": "Why Do Astronauts Come Home Taller?\n\nIn space, your spine stretches out and you can grow up to 3% taller, about 5 cm for a tall person. Astronaut Scott Kelly came back about two inches taller after nearly a year in orbit.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#astronaut #space #iss #astronomy #shorts #science",
+ "tags": [
+  "astronauts",
+  "taller in space",
+  "spine",
+  "scott kelly",
+  "microgravity",
+  "body in space",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Go to space, and you'll come back taller. But not for long.",
+   "visual": {
+    "type": "title",
+    "query": "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola.jpg",
+    "wiki": [
+     "International Space Station"
+    ],
+    "commons": [
+     "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola.jpg"
+    ]
+   }
+  },
+  {
+   "text": "In orbit, astronauts can grow up to three percent taller. For a tall person, that's about five centimeters.",
+   "visual": {
+    "type": "card",
+    "big": "+3%",
+    "label": "taller in space"
+   }
+  },
+  {
+   "text": "On Earth, gravity squeezes your spine all day, pressing the soft discs between your bones flat.",
+   "visual": {
+    "type": "image",
+    "query": "Blue Marble Western Hemisphere.jpg",
+    "commons": [
+     "Blue Marble Western Hemisphere.jpg"
+    ]
+   },
+   "headline": "Gravity squeezes you"
+  },
+  {
+   "text": "In space, there's nothing pushing down. The discs relax and swell, and your spine stretches out.",
+   "visual": {
+    "type": "image",
+    "query": "STS-116 spacewalk 1.jpg",
+    "commons": [
+     "STS-116 spacewalk 1.jpg"
+    ]
+   },
+   "headline": "Your spine stretches"
+  },
+  {
+   "text": "Scott Kelly spent almost a year in orbit, and came home about two inches taller than his identical twin, Mark.",
+   "visual": {
+    "type": "card",
+    "big": "2 inches",
+    "label": "taller than his twin"
+   }
+  },
+  {
+   "text": "But it doesn't last. Back on Earth, gravity squeezes you down again, and the extra height disappears.",
+   "visual": {
+    "type": "image",
+    "query": "ISS-46 Soyuz TMA-17M reentry.jpg",
+    "commons": [
+     "ISS-46 Soyuz TMA-17M reentry.jpg"
+    ]
+   },
+   "headline": "Gravity wins"
+  },
+  {
+   "text": "And it comes at a price. Many astronauts get back pain while their spine stretches.",
+   "visual": {
+    "type": "image",
+    "query": "Volkov during Russian EVA28.jpg",
+    "commons": [
+     "Volkov during Russian EVA28.jpg"
+    ]
+   },
+   "headline": "Growing pains"
+  },
+  {
+   "text": "Next stop: Gravitational Waves. Would you go to space for a few extra centimeters? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "ISS043-E-143486 - View of Earth.jpg",
+    "warm": false,
+    "wiki": [
+     "Earth"
+    ],
+    "commons": [
+     "ISS043-E-143486 - View of Earth.jpg"
+    ]
+   }
+  }
+ ]
+}

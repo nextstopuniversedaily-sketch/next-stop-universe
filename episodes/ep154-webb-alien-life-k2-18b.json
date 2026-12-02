@@ -1,0 +1,114 @@
+{
+ "number": 154,
+ "title": "K2-18 b",
+ "subtitle": "Did Webb Just Find a Sign of Alien Life?",
+ "next_stop": "51 Pegasi b",
+ "yt_title": "Did Webb Just Find a Sign of Alien Life? 👽 #shorts",
+ "description": "Did Webb Just Find a Sign of Alien Life?\n\nIn 2025, scientists using the James Webb Space Telescope reported a possible hint of a gas that, on Earth, only living things make, on the planet K2-18 b, 124 light-years away. Other teams now doubt it.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#aliens #jwst #space #astronomy #shorts #science",
+ "tags": [
+  "k2-18b",
+  "alien life",
+  "james webb",
+  "dms",
+  "biosignature",
+  "aliens",
+  "exoplanet",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Scientists may have smelled alien life on a planet one hundred twenty-four light-years away.",
+   "visual": {
+    "type": "title",
+    "query": "Exoplanet K2-18 b (Illustration).jpg",
+    "wiki": [
+     "K2-18b"
+    ],
+    "commons": [
+     "Exoplanet K2-18 b (Illustration).jpg"
+    ]
+   }
+  },
+  {
+   "text": "The planet is called K2-18 b. It's bigger than Earth, and might hide a deep ocean.",
+   "visual": {
+    "type": "image",
+    "query": "Exoplanet K2-18 b (Illustration).jpg",
+    "commons": [
+     "Exoplanet K2-18 b (Illustration).jpg"
+    ]
+   },
+   "headline": "A possible ocean world"
+  },
+  {
+   "text": "The James Webb Space Telescope watched starlight pass through its air, and read which gases are there.",
+   "visual": {
+    "type": "image",
+    "query": "James Webb Space Telescope",
+    "wiki": [
+     "James Webb Space Telescope"
+    ]
+   },
+   "headline": "Webb sniffs the air"
+  },
+  {
+   "text": "In 2025, a Cambridge team reported hints of a gas called DMS. On Earth, only living things make it.",
+   "visual": {
+    "type": "card",
+    "big": "DMS",
+    "label": "on Earth, made by life"
+   }
+  },
+  {
+   "text": "But the signal was weak. Scientists want five sigma before calling it real. This was about three.",
+   "visual": {
+    "type": "card",
+    "big": "3 of 5",
+    "label": "sigma: not proof yet"
+   }
+  },
+  {
+   "text": "Other teams checked the same data and found only faint hints, which ordinary chemistry could explain.",
+   "visual": {
+    "type": "image",
+    "query": "Artist’s impression of the newly-discovered rocky exoplanet, LHS 1140b (eso1712c).jpg",
+    "commons": [
+     "Artist’s impression of the newly-discovered rocky exoplanet, LHS 1140b (eso1712c).jpg"
+    ]
+   },
+   "headline": "Other teams doubt it"
+  },
+  {
+   "text": "So, no proof. But we can finally sniff the air of other worlds.",
+   "visual": {
+    "type": "image",
+    "query": "Milky Way over Big Prairie (16631110890).jpg",
+    "commons": [
+     "Milky Way over Big Prairie (16631110890).jpg"
+    ]
+   },
+   "headline": "The search is on"
+  },
+  {
+   "text": "Next stop: 51 Pegasi b. Do you think we'll find alien life in your lifetime? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "ESO - Milky Way.jpg",
+    "warm": false,
+    "wiki": [
+     "Milky Way"
+    ],
+    "commons": [
+     "ESO - Milky Way.jpg"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,686 @@
+{
+ "slug": "never-survive-leaving-earth",
+ "series": "Why You'd Never",
+ "kicker": "WHY YOU'D NEVER...",
+ "title": "Why You'd Never Survive Leaving Earth",
+ "screen_title": "Why You'd Never Survive Leaving Earth",
+ "subtitle": "From the launch pad to the edge of space and back",
+ "yt_title": "Why You'd Never Survive Leaving Earth (Without a Rocket Full of Tricks)",
+ "intro": "What is it really like to leave Earth? We ride a rocket from the launch pad into orbit: the crushing g-forces, the thin air where your tears would boil, the edge of space, orbit as endless falling, the invisible radiation of the Van Allen belts, what weightlessness does to your body, and the fiery trip home. Then we find out what it would really take to leave Earth for good.",
+ "questions": [
+  "Would you ride a rocket into space? Yes or no?",
+  "Which scares you more: the launch, or the radiation?",
+  "What should we never try next?"
+ ],
+ "hashtags": "#space #rocket #astronaut #nasa #science",
+ "tags": [
+  "why you'd never survive",
+  "leaving earth",
+  "what does a rocket launch feel like",
+  "g-force launch",
+  "escape velocity",
+  "armstrong limit",
+  "karman line",
+  "edge of space",
+  "how orbits work",
+  "van allen belts",
+  "space radiation",
+  "reentry",
+  "what space does to your body",
+  "artemis ii",
+  "saturn v",
+  "space documentary",
+  "space facts",
+  "science explained",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "thumbnail": {
+  "files": [
+   "SpaceX Starship ignition during IFT-5.jpg"
+  ],
+  "query": "Starship launch fire",
+  "white": "IT CRUSHES",
+  "accent": "YOU..",
+  "astronaut": [
+   0.82,
+   0.74
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "astronaut_size": 64
+ },
+ "segments": [
+  {
+   "chapter": "Sitting on a bomb",
+   "text": "Would you climb into a seat on top of three thousand tons of explosive fuel, and let someone light it? Because that's the only way off this planet. And in the first two minutes, it will try to crush you.",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Apollo 11 Launch2.jpg"
+    ],
+    "query": "Apollo 11 Saturn V launch"
+   }
+  },
+  {
+   "text": "Welcome to Next Stop: Universe. If you enjoy calm, easy-to-follow journeys through space, tap subscribe. Today we leave Earth, step by step, and find out everything that would try to stop you. Stay to the end, because I'll tell you what it would really take to leave Earth for good, and why the hardest part isn't the rocket.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Good Morning From the International Space Station.jpg"
+    ],
+    "query": "Good Morning From the International Space Station"
+   },
+   "subscribe": true
+  },
+  {
+   "text": "Here's the problem. Earth's gravity holds on to everything. Every rock you throw, every bird, every airplane, it always pulls them back down.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Blue Marble Western Hemisphere.jpg"
+    ],
+    "query": "Blue Marble Western Hemisphere"
+   },
+   "headline": "Earth won't let go"
+  },
+  {
+   "text": "To break free, you need speed. A lot of speed. And the only machine that can give it to you is a rocket.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "NASA's SpaceX Europa Clipper Launch (KSC-20241014-PH-SPX01 0003).jpg"
+    ],
+    "query": "NASA's SpaceX Europa Clipper Launch (KSC-20241014-PH-SPX01 0003)"
+   },
+   "headline": "Only a rocket will do"
+  },
+  {
+   "text": "And a rocket is really just a controlled explosion, pointed at the ground. You're the passenger sitting on top of it.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "SpaceX Starship ignition during IFT-5.jpg"
+    ],
+    "query": "SpaceX Starship ignition during IFT-5"
+   },
+   "headline": "A controlled explosion"
+  },
+  {
+   "chapter": "Liftoff",
+   "text": "Let's go. Picture the Saturn V, the rocket that carried astronauts to the Moon. It stood one hundred eleven meters tall, taller than the Statue of Liberty.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Apollo 11 Launch2.jpg"
+    ],
+    "query": "Apollo 11 Launch2"
+   },
+   "headline": "The Saturn V"
+  },
+  {
+   "text": "Fully fueled, it weighed around two thousand nine hundred tons. And most of that weight was fuel.",
+   "visual": {
+    "type": "card",
+    "big": "2,900 tons",
+    "label": "the Saturn V at liftoff",
+    "sub": "most of it fuel"
+   }
+  },
+  {
+   "text": "Its first stage burned through about fourteen tons of fuel every second. In about two and a half minutes, that whole stage was empty.",
+   "visual": {
+    "type": "card",
+    "big": "14 tons",
+    "label": "of fuel burned every second",
+    "sub": "first stage of the Saturn V"
+   }
+  },
+  {
+   "text": "For you, strapped in on top, it starts with a deep rumble and a shake. Then the push begins, and it keeps getting stronger.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Space Shuttle Discovery under a full moon, 03-11-09.jpg"
+    ],
+    "query": "Space Shuttle Discovery under a full moon, 03-11-09"
+   },
+   "headline": "The push begins"
+  },
+  {
+   "text": "Why stronger? Because the rocket gets lighter every second as it burns its fuel. The same engines are pushing less and less weight.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Ariane 5ECA on its way to launch pad ELA-3.jpg"
+    ],
+    "query": "Ariane 5ECA on its way to launch pad ELA-3"
+   },
+   "headline": "Lighter every second"
+  },
+  {
+   "text": "On the Saturn V, the push reached four g. Four times your normal weight, pressing you into your seat.",
+   "visual": {
+    "type": "card",
+    "big": "4 g",
+    "label": "peak force on Apollo astronauts",
+    "sub": "you'd feel four times heavier"
+   }
+  },
+  {
+   "text": "Your arms feel like lead. Breathing takes effort. That's why astronauts lie on their backs for launch, so the force pushes through their chest, not down from head to feet.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Soyuz MS.jpg"
+    ],
+    "query": "Soyuz MS"
+   },
+   "headline": "Lying on your back"
+  },
+  {
+   "text": "And if something goes wrong, it gets worse. In October twenty eighteen, a Soyuz rocket failed two minutes after launch, with two men on board.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Expedition 64 Soyuz Landing (NHQ202104170149).jpg"
+    ],
+    "query": "Expedition 64 Soyuz Landing (NHQ202104170149)"
+   },
+   "headline": "When things go wrong"
+  },
+  {
+   "text": "Their capsule broke away and fell back to Earth on a steep path. They felt six to seven g. And both of them walked away unhurt.",
+   "visual": {
+    "type": "card",
+    "big": "6–7 g",
+    "label": "Soyuz MS-10 emergency, 2018",
+    "sub": "both astronauts survived"
+   }
+  },
+  {
+   "text": "So here's my first question for you. Knowing all this, would you climb on top of a rocket and let them light it? Yes or no? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Would you ride a rocket into space? Yes or no?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "The air runs out",
+   "text": "While you're being pressed into your seat, the world outside is changing fast. The sky turns from blue to dark.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Zhuque-2E propellant dump over Wisconsin.jpg"
+    ],
+    "query": "Zhuque-2E propellant dump over Wisconsin"
+   },
+   "headline": "The sky goes dark"
+  },
+  {
+   "text": "Above about eight thousand meters, mountain climbers call it the death zone. On top of Mount Everest, there's less than a third of the oxygen you'd breathe at sea level.",
+   "visual": {
+    "type": "card",
+    "big": "8,849 m",
+    "label": "the top of Mount Everest",
+    "sub": "less than a third of the oxygen"
+   }
+  },
+  {
+   "text": "Airliners cruise a little higher. That's why their cabins are pressurized. Out there, without help, you'd pass out within minutes.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hot Air Balloon Ride by Sky Waltz.jpg"
+    ],
+    "query": "Hot Air Balloon Ride by Sky Waltz"
+   },
+   "headline": "Thinner and thinner"
+  },
+  {
+   "text": "Then, around nineteen kilometers up, you reach the Armstrong limit. Here the air is so thin that water boils at thirty-seven degrees Celsius. The temperature of your own body.",
+   "visual": {
+    "type": "card",
+    "big": "19 km",
+    "label": "the Armstrong limit",
+    "sub": "water boils at body temperature"
+   }
+  },
+  {
+   "text": "Your blood stays safe inside your veins, under pressure. But the saliva on your tongue and the tears in your eyes would start to boil. Without a pressure suit, you'd have less than two minutes.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Noctilucent (mesospheric) clouds.jpg"
+    ],
+    "query": "Noctilucent (mesospheric) clouds"
+   },
+   "headline": "Where your tears boil"
+  },
+  {
+   "text": "Keep climbing. The thin blue layer of air drops away beneath you. It looks impossibly fragile from up here.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Top of Atmosphere.jpg"
+    ],
+    "query": "Top of Atmosphere"
+   },
+   "headline": "Our thin blue shield"
+  },
+  {
+   "text": "At one hundred kilometers, you cross the Kármán line, the edge of space that most scientists use. It's closer than you think. About an hour's drive, if you could drive straight up.",
+   "visual": {
+    "type": "card",
+    "big": "100 km",
+    "label": "the edge of space",
+    "sub": "the Kármán line"
+   }
+  },
+  {
+   "text": "And a rocket gets you there astonishingly fast. The Space Shuttle's main engines shut down only about eight and a half minutes after liftoff. Eight and a half minutes, from the launch pad to orbit.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "North America from low orbiting satellite Suomi NPP.jpg"
+    ],
+    "query": "North America from low orbiting satellite Suomi NPP"
+   },
+   "headline": "Eight and a half minutes"
+  },
+  {
+   "chapter": "Falling forever",
+   "text": "Then, suddenly, the engines stop. The pressure is gone. Your pencil drifts up from your lap. You're floating.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola.jpg"
+    ],
+    "query": "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola"
+   },
+   "headline": "Suddenly, silence"
+  },
+  {
+   "text": "Most people think there's no gravity up here. But that's not true. At the height of the Space Station, about four hundred kilometers up, gravity is still about ninety percent as strong as on the ground.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The station pictured from the SpaceX Crew Dragon 5.jpg"
+    ],
+    "query": "The station pictured from the SpaceX Crew Dragon 5"
+   },
+   "headline": "Gravity is still here"
+  },
+  {
+   "text": "So why do you float? Because you're falling. The station, the astronauts, everything inside, all falling together.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "STS-135 final flyaround of ISS 1.jpg"
+    ],
+    "query": "STS-135 final flyaround of ISS 1"
+   },
+   "headline": "You're falling"
+  },
+  {
+   "text": "But you're also moving sideways so fast that, as you fall, the Earth's surface curves away beneath you. You fall, and fall, and keep missing the ground. That's what an orbit is.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS043-E-143486 - View of Earth.jpg"
+    ],
+    "query": "ISS043-E-143486 - View of Earth"
+   },
+   "headline": "Always missing the ground"
+  },
+  {
+   "text": "To do that, you need about twenty-eight thousand kilometers an hour. That's about eight kilometers every second.",
+   "visual": {
+    "type": "card",
+    "big": "28,000 km/h",
+    "label": "speed to stay in orbit",
+    "sub": "about 8 km every second"
+   }
+  },
+  {
+   "text": "At that speed, the Space Station circles the whole planet in about ninety minutes. Astronauts see sixteen sunrises and sixteen sunsets every day.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-20 Thunderstorms on the Brazilian Horizon.jpg"
+    ],
+    "query": "ISS-20 Thunderstorms on the Brazilian Horizon"
+   },
+   "headline": "Sixteen sunrises a day"
+  },
+  {
+   "text": "And to leave Earth's gravity behind completely, to head for the Moon or beyond, you need even more. About forty thousand kilometers an hour. It's called escape velocity.",
+   "visual": {
+    "type": "card",
+    "big": "40,000 km/h",
+    "label": "Earth's escape velocity",
+    "sub": "about 11 km every second"
+   }
+  },
+  {
+   "chapter": "Invisible danger",
+   "text": "Now you're truly leaving. But between you and the Moon, there's a danger you can't see, hear or feel.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Aurora Australis From ISS.JPG"
+    ],
+    "query": "Aurora Australis From ISS"
+   },
+   "headline": "An invisible danger"
+  },
+  {
+   "text": "Earth's magnetic field traps fast, charged particles from space in two huge rings around the planet. They're called the Van Allen belts, and they were discovered in nineteen fifty-eight.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Gigantic jet photographed by Nichole Ayers on the International Space Station, some edits.jpg"
+    ],
+    "query": "Gigantic jet photographed by Nichole Ayers on the International Space Station, some edits"
+   },
+   "headline": "The Van Allen belts"
+  },
+  {
+   "text": "The inner belt starts about a thousand kilometers up. The outer belt stretches out to around sixty thousand kilometers. The Space Station flies safely below them both.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Good Morning From the International Space Station.jpg"
+    ],
+    "query": "Good Morning From the International Space Station"
+   },
+   "headline": "Two rings of radiation"
+  },
+  {
+   "text": "The Apollo astronauts flew straight through them on their way to the Moon. They crossed the thinner parts quickly, and got only a small, harmless dose.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "NASA-Apollo8-Dec24-Earthrise.jpg"
+    ],
+    "query": "NASA-Apollo8-Dec24-Earthrise"
+   },
+   "headline": "Racing through"
+  },
+  {
+   "text": "Even below the belts, space radiation is everywhere. On the Space Station, in less than a week, astronauts get about as much radiation as a whole year of natural radiation on the ground.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Moon over Horizon - ISS - August 30 2026 (55502157806).jpg"
+    ],
+    "query": "Moon over Horizon - ISS - August 30 2026 (55502157806)"
+   },
+   "headline": "Radiation everywhere"
+  },
+  {
+   "text": "Here's my second question. Which would scare you more: the launch, or the radiation you can't even feel? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Which scares you more: the launch, or the radiation?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "What space does to you",
+   "text": "Now let's say you stay up there for a while. Your body starts to change almost at once.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Astronaut Jessica Watkins is pictured eating a meal.jpg"
+    ],
+    "query": "Astronaut Jessica Watkins is pictured eating a meal"
+   },
+   "headline": "Your body changes"
+  },
+  {
+   "text": "On Earth, gravity pulls your blood and body fluids down toward your feet. In space, about two liters of fluid move up into your chest and head.",
+   "visual": {
+    "type": "card",
+    "big": "2 liters",
+    "label": "of fluid shift toward your head"
+   }
+  },
+  {
+   "text": "Your face gets puffy, your legs get thin. Astronauts call it puffy face, bird legs. You may feel like you have a cold that never ends.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "NASA astronaut Jessica Meir’s reflection is captured in a spacesuit helmet visor (iss074e0336282).jpg"
+    ],
+    "query": "NASA astronaut Jessica Meir’s reflection is captured in a spacesuit helmet visor (iss074e0336282)"
+   },
+   "headline": "Puffy face, bird legs"
+  },
+  {
+   "text": "That fluid can even press on your eyes. About seventy percent of astronauts on six-month missions show changes at the back of the eye. Some come home needing new glasses.",
+   "visual": {
+    "type": "card",
+    "big": "70%",
+    "label": "of long-stay astronauts",
+    "sub": "show changes in their eyes"
+   }
+  },
+  {
+   "text": "Your bones notice that they don't have to hold you up anymore. In weightlessness, astronauts lose about one to one and a half percent of their bone density every month.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "STS-116 spacewalk 1.jpg"
+    ],
+    "query": "STS-116 spacewalk 1"
+   },
+   "headline": "Bones get weaker"
+  },
+  {
+   "text": "That's why astronauts exercise about two hours every day, running on treadmills and lifting with special machines. Even so, coming home is hard.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Temporary Sleep Station.jpg"
+    ],
+    "query": "Temporary Sleep Station"
+   },
+   "headline": "Two hours a day"
+  },
+  {
+   "chapter": "Coming home through fire",
+   "text": "But first, they have to survive the trip home. And that's the fiercest part of the whole journey.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-46 Soyuz TMA-17M reentry.jpg"
+    ],
+    "query": "ISS-46 Soyuz TMA-17M reentry"
+   },
+   "headline": "The fiery trip home"
+  },
+  {
+   "text": "To land, you have to lose all that speed. The capsule slams into the upper air, and the air in front of it is squeezed so hard that it glows.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-46 Soyuz TMA-17M reentry.jpg"
+    ],
+    "query": "ISS-46 Soyuz TMA-17M reentry"
+   },
+   "headline": "A shooting star"
+  },
+  {
+   "text": "A Soyuz heat shield faces about sixteen hundred degrees Celsius. Coming back from the Moon is even worse. Orion's shield faces around twenty-seven hundred degrees, about half as hot as the surface of the Sun.",
+   "visual": {
+    "type": "card",
+    "big": "2,700 °C",
+    "label": "Orion's heat shield coming home",
+    "sub": "about half the Sun's surface temperature"
+   }
+  },
+  {
+   "text": "Inside, you're pressed into your seat again, at four or five g. Outside the window, there's nothing but fire.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Falcon 9 Booster 1029.1 Landing.jpg"
+    ],
+    "query": "Falcon 9 Booster 1029.1 Landing"
+   },
+   "headline": "Pressed down again"
+  },
+  {
+   "text": "Then giant parachutes open with a jolt. And on a Soyuz, tiny rockets fire about one meter above the ground, to soften the bump.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "NASA's Orion Spacecraft Parachutes Tested at U.S. Army Yuma Proving Ground.jpg"
+    ],
+    "query": "NASA's Orion Spacecraft Parachutes Tested at U.S. Army Yuma Proving Ground"
+   },
+   "headline": "Parachutes"
+  },
+  {
+   "text": "Back on Earth, gravity feels brutal. Without countermeasures, more than sixty percent of astronauts can feel faint when they stand up. Many need help just to walk.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "NASA astronaut Chris Williams is all smiles in this July 26, 2026, photo taken shortly after he landed with Expedition 74 Roscosmos cosmonauts Sergey Kud-Sverchkov, and Sergei Mikaev in (nasa-astronaut-chris-williams-returns-to-earth).jpg"
+    ],
+    "query": "NASA astronaut Chris Williams is all smiles in this July 26, 2026, photo taken shortly after he landed with Expedition 74 Roscosmos cosmonauts Sergey Kud-Sverchkov, and Sergei Mikaev in (nasa-astronaut-chris-williams-returns-to-earth)"
+   },
+   "headline": "Heavy again"
+  },
+  {
+   "text": "And this is no longer history. In April twenty twenty-six, the four astronauts of Artemis Two flew around the Moon, farther from Earth than any humans before them.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artemis 2 Crew Portrait.jpg"
+    ],
+    "query": "Artemis 2 Crew Portrait"
+   },
+   "headline": "Artemis Two"
+  },
+  {
+   "text": "Then they came home at about forty thousand kilometers an hour, the fastest kind of return there is, and splashed down safely in the Pacific on April tenth.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earthset (art002e009288).jpg"
+    ],
+    "query": "Earthset (art002e009288)"
+   },
+   "headline": "Home from the Moon"
+  },
+  {
+   "chapter": "Leaving for good",
+   "text": "So, I promised to tell you what it would really take to leave Earth for good. Let's say, to Mars.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Mars - August 30 2021 - Flickr - Kevin M. Gill.png"
+    ],
+    "query": "Mars - August 30 2021 - Flickr - Kevin M. Gill"
+   },
+   "headline": "Leaving for good"
+  },
+  {
+   "text": "The rocket is the easy part. We already know how to build those. The hard part is you.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "SpaceX Starship ignition during IFT-5.jpg"
+    ],
+    "query": "SpaceX Starship ignition during IFT-5"
+   },
+   "headline": "The rocket is the easy part"
+  },
+  {
+   "text": "A trip to Mars takes six to nine months, each way. With a stay on the surface, a whole mission could last well over two years.",
+   "visual": {
+    "type": "card",
+    "big": "6–9 months",
+    "label": "to reach Mars, one way"
+   }
+  },
+  {
+   "text": "Far from Earth's shield, a full mission like that could give you about one sievert of radiation. That's roughly what you'd get from natural radiation on Earth over several hundred years.",
+   "visual": {
+    "type": "card",
+    "big": "1 sievert",
+    "label": "radiation for a full Mars mission",
+    "sub": "measured by the Curiosity rover on its way"
+   }
+  },
+  {
+   "text": "Your bones would thin, your eyes could change, and there would be no quick trip home if you got sick. So the real challenge isn't escaping Earth. It's keeping a human body alive without it.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "MarsSunset.jpg"
+    ],
+    "query": "MarsSunset"
+   },
+   "headline": "Keeping you alive"
+  },
+  {
+   "text": "Everything we need, air, water, the right gravity, a shield from radiation, Earth gives us for free. Every step away from it, we have to build ourselves.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Earth seen from Apollo 17.jpg"
+    ],
+    "query": "The Earth seen from Apollo 17"
+   },
+   "headline": "What Earth gives us"
+  },
+  {
+   "text": "Yuri Gagarin was the first person to leave Earth, on April twelfth, nineteen sixty-one. His whole trip around the world took about one hundred eight minutes.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Yuri Gagarin (1961) - Restoration.jpg"
+    ],
+    "query": "Yuri Gagarin (1961) - Restoration"
+   },
+   "headline": "The first to leave"
+  },
+  {
+   "text": "And looking down from orbit, he said, I see Earth. It is so beautiful. Nearly everyone who has left since says something similar.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "NASA-Apollo8-Dec24-Earthrise.jpg"
+    ],
+    "query": "NASA-Apollo8-Dec24-Earthrise"
+   },
+   "headline": "I see Earth"
+  },
+  {
+   "text": "Now my last question. What should we never try next? Landing on Venus? Diving into a black hole? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "What should we never try next?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "text": "If you enjoyed this journey, please give it a like, and share it with someone who loves space, maybe a grandchild, or an old friend. Subscribe for more in this series. And tell us in the comments what we should never try next. See you there.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Milky Way over Big Prairie (16631110890).jpg"
+    ],
+    "query": "Milky Way night sky",
+    "big": "THANKS FOR WATCHING"
+   }
+  }
+ ]
+}

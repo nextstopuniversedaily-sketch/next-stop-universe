@@ -1,0 +1,121 @@
+{
+ "number": 153,
+ "title": "The Corona Mystery",
+ "subtitle": "Why Is the Sun's Atmosphere Hotter Than Its Surface?",
+ "next_stop": "The Coldest Place",
+ "yt_title": "Why Is the Sun's Atmosphere Hotter Than Its Surface? ☀️ #shorts",
+ "description": "Why Is the Sun's Atmosphere Hotter Than Its Surface?\n\nThe Sun's surface is about 5,500°C, but its outer atmosphere, the corona, tops a million degrees. Nobody fully knows why. NASA's Parker Solar Probe is flying through it to find out.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#sun #nasa #space #astronomy #shorts #science",
+ "tags": [
+  "sun",
+  "corona",
+  "coronal heating problem",
+  "parker solar probe",
+  "solar mystery",
+  "unsolved mysteries",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "The farther you get from the Sun, the hotter it gets. Nobody fully knows why.",
+   "visual": {
+    "type": "title",
+    "query": "Total solar eclipse of March 20, 2015 by Damien Deltenre (licensed for free use). (32844461616).jpg",
+    "wiki": [
+     "Corona"
+    ],
+    "commons": [
+     "Total solar eclipse of March 20, 2015 by Damien Deltenre (licensed for free use). (32844461616).jpg"
+    ]
+   }
+  },
+  {
+   "text": "The Sun's glowing surface is about five thousand five hundred degrees Celsius.",
+   "visual": {
+    "type": "card",
+    "big": "5,500°C",
+    "label": "the Sun's surface"
+   }
+  },
+  {
+   "text": "But above it is a thin, ghostly atmosphere called the corona.",
+   "visual": {
+    "type": "image",
+    "query": "Total solar eclipse of March 20, 2015 by Damien Deltenre (licensed for free use). (32844461616).jpg",
+    "commons": [
+     "Total solar eclipse of March 20, 2015 by Damien Deltenre (licensed for free use). (32844461616).jpg"
+    ]
+   },
+   "headline": "The corona"
+  },
+  {
+   "text": "And the corona is over a million degrees. Hundreds of times hotter.",
+   "visual": {
+    "type": "card",
+    "big": "1,000,000°",
+    "label": "and hotter, in the corona"
+   }
+  },
+  {
+   "text": "That's like walking away from a campfire, and feeling it get hotter.",
+   "visual": {
+    "type": "image",
+    "query": "X Class Solar Flare Sends ‘Shockwaves’ on The Sun (6819094556).jpg",
+    "commons": [
+     "X Class Solar Flare Sends ‘Shockwaves’ on The Sun (6819094556).jpg"
+    ]
+   },
+   "headline": "Backwards heat"
+  },
+  {
+   "text": "To solve it, NASA sent the Parker Solar Probe straight into the corona. On Christmas Eve 2024, it passed just six million kilometers from the surface.",
+   "visual": {
+    "type": "image",
+    "query": "Parker Solar Probe.jpg",
+    "commons": [
+     "Parker Solar Probe.jpg"
+    ]
+   },
+   "headline": "Flying into the fire"
+  },
+  {
+   "text": "It was moving at almost seven hundred thousand kilometers an hour, faster than anything humans have ever built.",
+   "visual": {
+    "type": "card",
+    "big": "690,000 km/h",
+    "label": "Parker's top speed"
+   }
+  },
+  {
+   "text": "Scientists suspect tiny explosions and magnetic waves. But the mystery is still open.",
+   "visual": {
+    "type": "image",
+    "query": "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg",
+    "commons": [
+     "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg"
+    ]
+   },
+   "headline": "Still unsolved"
+  },
+  {
+   "text": "Next stop: The Coldest Place. Explosions or waves, what's your guess? Comment below, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Full disk of the Sun (eso1703e-comparisona).jpg",
+    "warm": true,
+    "wiki": [
+     "Sun"
+    ],
+    "commons": [
+     "Full disk of the Sun (eso1703e-comparisona).jpg"
+    ]
+   }
+  }
+ ]
+}

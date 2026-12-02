@@ -1,0 +1,640 @@
+{
+ "slug": "never-survive-lava-planet",
+ "series": "Why You'd Never",
+ "kicker": "WHY YOU'D NEVER...",
+ "title": "Why You'd Never Survive a Lava Planet",
+ "screen_title": "Why You'd Never Survive a Lava Planet",
+ "subtitle": "Oceans of magma, rock rain and supersonic winds",
+ "yt_title": "Why You'd Never Survive a Lava Planet",
+ "intro": "What would actually happen to you on a planet covered in lava? We start with Earth's own fiery past and Jupiter's volcanic moon Io, then land on 55 Cancri e, where a year lasts less than 18 hours and the James Webb Space Telescope found hints of an atmosphere in 2024. We visit CoRoT-7b and Kepler-10b, the first rocky planets ever found, ride the supersonic rock-vapor winds of K2-141b, where it rains stones, and end at KELT-9b, a planet hotter than most stars.",
+ "questions": [
+  "Endless day or endless night: which would you choose?",
+  "Lava ocean, rock rain or supersonic winds: which would you watch?",
+  "What should we never visit next?"
+ ],
+ "hashtags": "#exoplanets #space #astronomy #lavaplanet #science",
+ "tags": [
+  "why you'd never survive",
+  "lava planet",
+  "what if you landed on a lava planet",
+  "55 cancri e",
+  "k2-141b",
+  "corot-7b",
+  "kepler-10b",
+  "kelt-9b",
+  "rock rain",
+  "magma ocean",
+  "hottest planet",
+  "io volcanoes",
+  "james webb telescope",
+  "exoplanets",
+  "space documentary",
+  "space facts",
+  "astronomy for beginners",
+  "universe",
+  "astronomy",
+  "next stop universe"
+ ],
+ "thumbnail": {
+  "files": [
+   "Super-Earth Exoplanet 55 Cancri e (Artist’s Concept) (2024-102).png"
+  ],
+  "query": "55 Cancri e artist concept",
+  "white": "IT RAINS",
+  "accent": "ROCK..",
+  "astronaut": [
+   0.82,
+   0.76
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "astronaut_size": 64
+ },
+ "segments": [
+  {
+   "chapter": "A world on fire",
+   "text": "Could you stand on a planet where the ground is a glowing ocean of lava, a whole year lasts less than a day, and the rain is made of rock? You wouldn't last a second. But the way it gets you is stranger than you think.",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Super-Earth Exoplanet 55 Cancri e (Artist’s Concept) (2024-102).png"
+    ],
+    "query": "55 Cancri e lava planet"
+   }
+  },
+  {
+   "text": "Welcome to Next Stop: Universe. If you enjoy calm, easy-to-follow journeys through space, tap subscribe. Today we visit the lava planets. And stay to the end, because the last world we reach is so hot, it's hotter than most of the stars in our galaxy. So, let's go.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Good Morning From the International Space Station.jpg"
+    ],
+    "query": "Good Morning From the International Space Station"
+   },
+   "subscribe": true
+  },
+  {
+   "chapter": "Lava close to home",
+   "text": "Before we leave, let's look at lava here at home. When a volcano erupts in Iceland or Hawaii, the molten rock that pours out is around eleven hundred degrees Celsius.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Basaltic lava (late March 2021 eruption in Geldingadalur Valley, Rekjanes Peninsula, Iceland) 2.jpg"
+    ],
+    "query": "Basaltic lava (late March 2021 eruption in Geldingadalur Valley, Rekjanes Peninsula, Iceland) 2"
+   },
+   "headline": "Lava on Earth"
+  },
+  {
+   "text": "Even standing a few meters away, the heat on your face is hard to bear. Now imagine a whole planet covered in it. From pole to pole. With no shore, and no way out.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Maat Mons on Venus.jpg"
+    ],
+    "query": "Maat Mons on Venus"
+   },
+   "headline": "A world of lava"
+  },
+  {
+   "text": "Believe it or not, Earth once looked like that. About four and a half billion years ago, a planet roughly the size of Mars is thought to have crashed into the young Earth.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist's concept of collision at HD 172555.jpg"
+    ],
+    "query": "Artist's concept of collision at HD 172555"
+   },
+   "headline": "Earth's fiery birth"
+  },
+  {
+   "text": "The crash melted much of our planet, and threw out the material that became the Moon. Earth's surface turned into an ocean of magma.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Planetesimal Collison Around Star HD 166191 (Illustration).jpg"
+    ],
+    "query": "Planetesimal Collison Around Star HD 166191 (Illustration)"
+   }
+  },
+  {
+   "text": "Scientists estimate the surface was around two thousand degrees Celsius back then. Every rock you've ever touched would have been liquid.",
+   "visual": {
+    "type": "card",
+    "big": "~2,000 °C",
+    "label": "Earth's surface after the giant impact",
+    "sub": "about 4.5 billion years ago"
+   }
+  },
+  {
+   "text": "Over millions of years it cooled, grew a crust, and eventually made oceans of water. That's the world you live on today.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Earth seen from Apollo 17.jpg"
+    ],
+    "query": "The Earth seen from Apollo 17"
+   },
+   "headline": "It cooled down"
+  },
+  {
+   "text": "But one place in our solar system still feels a bit like that. Jupiter's moon Io.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Io highest resolution true color.jpg"
+    ],
+    "query": "Io highest resolution true color"
+   },
+   "headline": "Io, the fire moon"
+  },
+  {
+   "text": "Io has around four hundred active volcanoes, more than anywhere else we know. Some of its lava is over a thousand degrees Celsius.",
+   "visual": {
+    "type": "card",
+    "big": "~400",
+    "label": "active volcanoes on Io",
+    "sub": "the most volcanic world we know"
+   }
+  },
+  {
+   "text": "Some volcanoes blast plumes of gas and dust hundreds of kilometers up into space. This one was caught by the New Horizons spacecraft.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Tvashtar volcano on Io from New Horizons.jpg"
+    ],
+    "query": "Tvashtar volcano on Io from New Horizons"
+   },
+   "headline": "Plumes into space"
+  },
+  {
+   "text": "Why? Jupiter's huge gravity keeps squeezing and stretching Io. Its solid ground rises and falls by up to a hundred meters, like a tide. All that flexing heats its insides.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Jupiter and Io - NASA's Cassini in 2001 (51758670356).png"
+    ],
+    "query": "Jupiter and Io - NASA's Cassini in 2001 (51758670356)"
+   },
+   "headline": "Squeezed by Jupiter"
+  },
+  {
+   "text": "Io is a moon with lava. But out among the stars, astronomers have found whole planets where lava may cover the ground.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Io imaged by Juno.png"
+    ],
+    "query": "Io imaged by Juno"
+   }
+  },
+  {
+   "chapter": "A year that lasts hours",
+   "text": "Our first stop is a planet called fifty-five Cancri e. Its star sits in the constellation Cancer, about forty-one light-years away. On a very dark night, you can just see that star with your own eyes.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Super-Earth Exoplanet 55 Cancri e (Artist’s Concept) (2024-102).png"
+    ],
+    "query": "55 Cancri e artist concept"
+   },
+   "headline": "55 Cancri e"
+  },
+  {
+   "text": "The planet is a super-Earth. About twice as wide as our world, and about eight times heavier.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist's impression of an ultra-short-period planet.jpg"
+    ],
+    "query": "Artist's impression of an ultra-short-period planet"
+   },
+   "headline": "A super-Earth"
+  },
+  {
+   "text": "And it orbits incredibly close to its star. Twenty-five times closer than Mercury is to our Sun.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Full disk of the Sun (eso1703e-comparisona).jpg"
+    ],
+    "query": "Full disk of the Sun (eso1703e-comparisona)"
+   },
+   "headline": "Too close"
+  },
+  {
+   "text": "So close that a full year there, one trip around its star, takes less than eighteen hours. Your birthday would come around every single day.",
+   "visual": {
+    "type": "card",
+    "big": "< 18 hours",
+    "label": "one year on 55 Cancri e"
+   }
+  },
+  {
+   "text": "To make that trip so fast, the planet races along at over two hundred kilometers every second. Earth moves at about thirty.",
+   "visual": {
+    "type": "card",
+    "big": "200+ km/s",
+    "label": "the planet's speed around its star",
+    "sub": "Earth: about 30 km/s"
+   }
+  },
+  {
+   "text": "Now imagine stepping out of your spaceship. The first thing you'd notice is the sky. The star wouldn't be a small dot like our Sun. It would be enormous.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg"
+    ],
+    "query": "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819"
+   },
+   "headline": "A star that fills the sky"
+  },
+  {
+   "text": "From 55 Cancri e, the star would look about seventy times wider than our Sun looks from Earth. A blazing wall of fire across the sky.",
+   "visual": {
+    "type": "card",
+    "big": "70×",
+    "label": "wider than the Sun in our sky"
+   }
+  },
+  {
+   "text": "And it would never move. Planets this close are thought to be tidally locked. One side always faces the star, just like the Moon always shows us the same face.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Rocky exoplanet TRAPPIST-1 b (illustration) (weic2309a).jpg"
+    ],
+    "query": "Rocky exoplanet TRAPPIST-1 b (illustration) (weic2309a)"
+   },
+   "headline": "Tidally locked"
+  },
+  {
+   "text": "So there's no sunrise and no sunset. The day side has eternal noon. The night side has endless dark.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Rocky Exoplanet TRAPPIST-1 c (Artist Concept).jpg"
+    ],
+    "query": "Rocky Exoplanet TRAPPIST-1 c (Artist Concept)"
+   },
+   "headline": "Eternal day, eternal night"
+  },
+  {
+   "text": "So here's my first question for you. Would you rather live on a planet with endless daylight, or endless night? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Endless day or endless night: which would you choose?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "Standing on lava",
+   "text": "Let's land on the day side. In twenty twenty-four, the James Webb Space Telescope measured the heat coming from this planet.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "James Webb Space Telescope Artist Conception - 50489833002.jpg"
+    ],
+    "query": "James Webb Space Telescope Artist Conception - 50489833002"
+   },
+   "headline": "Webb takes a look"
+  },
+  {
+   "text": "The day side is about fifteen hundred degrees Celsius. Hot enough to melt rock into a glowing sea.",
+   "visual": {
+    "type": "card",
+    "big": "~1,500 °C",
+    "label": "day side of 55 Cancri e",
+    "sub": "measured by Webb, 2024"
+   }
+  },
+  {
+   "text": "But the scientists expected even more, around twenty-two hundred degrees. Something was carrying the heat around the planet. The best answer is an atmosphere.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "James Webb Space Telescope Artist Conception - 50489833002.jpg"
+    ],
+    "query": "James Webb Space Telescope Artist Conception - 50489833002"
+   },
+   "headline": "A surprise atmosphere"
+  },
+  {
+   "text": "It may be a thick blanket of gases like carbon dioxide or carbon monoxide, bubbling up out of the lava ocean itself. It's one of the strongest hints yet of an atmosphere on a rocky planet beyond our solar system.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist’s impression of an exoplanet with a magnetic field (eso2606a).jpg"
+    ],
+    "query": "Artist’s impression of an exoplanet with a magnetic field (eso2606a)"
+   },
+   "headline": "Bubbling out of the magma"
+  },
+  {
+   "text": "So what would happen to you? Your spacesuit would start to fail almost at once. In that heat, plastic melts, and aluminum melts. Even the glass in your visor would soften.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "NASA astronaut Jessica Meir’s reflection is captured in a spacesuit helmet visor (iss074e0336282).jpg"
+    ],
+    "query": "NASA astronaut Jessica Meir’s reflection is captured in a spacesuit helmet visor (iss074e0336282)"
+   },
+   "headline": "Your suit fails first"
+  },
+  {
+   "text": "And you'd feel heavy. With more than twice Earth's gravity, every step would feel like carrying another person on your back.",
+   "visual": {
+    "type": "card",
+    "big": "2×+",
+    "label": "Earth's gravity",
+    "sub": "every step like carrying a friend"
+   }
+  },
+  {
+   "text": "Here's a strange twist. You probably wouldn't sink. Molten rock is much denser than your body, so you'd float on the lava, like a cork on water, and burn on its surface.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Basaltic lava (late March 2021 eruption in Geldingadalur Valley, Rekjanes Peninsula, Iceland) 2.jpg"
+    ],
+    "query": "Basaltic lava (late March 2021 eruption in Geldingadalur Valley, Rekjanes Peninsula, Iceland) 2"
+   },
+   "headline": "You wouldn't even sink"
+  },
+  {
+   "chapter": "The first rocky worlds",
+   "text": "Fifty-five Cancri e isn't alone. Lava worlds were among the very first rocky planets we ever found around other stars.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Kepler-452b artist concept.jpg"
+    ],
+    "query": "Kepler-452b artist concept"
+   },
+   "headline": "Not alone"
+  },
+  {
+   "text": "In twenty oh nine, the European space telescope CoRoT found a planet called CoRoT-7b, about five hundred twenty light-years away. It was one of the first planets beyond our solar system that looked rocky, like Earth.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Kepler-452b artist concept.jpg"
+    ],
+    "query": "Kepler-452b artist concept"
+   },
+   "headline": "CoRoT-7b"
+  },
+  {
+   "text": "A year on CoRoT-7b lasts about twenty hours. Scientists think its day side may hold an ocean of lava, while its dark side is cold enough for a crust.",
+   "visual": {
+    "type": "card",
+    "big": "~20 hours",
+    "label": "one year on CoRoT-7b",
+    "sub": "found in 2009"
+   }
+  },
+  {
+   "text": "Then, in twenty eleven, NASA's Kepler telescope announced its first rocky planet: Kepler-10b, about five hundred sixty light-years away.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "HD 85512 b (Artists's impression).jpg"
+    ],
+    "query": "HD 85512 b (Artists's impression)"
+   },
+   "headline": "Kepler-10b"
+  },
+  {
+   "text": "Its day side is around fifteen hundred degrees Celsius. Hot enough to melt iron. Its year lasts about twenty hours too.",
+   "visual": {
+    "type": "card",
+    "big": "~1,500 °C",
+    "label": "day side of Kepler-10b",
+    "sub": "hot enough to melt iron"
+   }
+  },
+  {
+   "text": "And on its night side? Around minus two hundred twenty degrees. One planet, two worlds: a furnace on one side, a deep freeze on the other.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Rocky Exoplanet TRAPPIST-1 c (Artist Concept).jpg"
+    ],
+    "query": "Rocky Exoplanet TRAPPIST-1 c (Artist Concept)"
+   }
+  },
+  {
+   "chapter": "Where it rains rock",
+   "text": "But the wildest weather of all may be on a planet called K2-141b, about two hundred light-years away.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist Impression of the exoplanet WASP-76b (noirlab2318a).jpg"
+    ],
+    "query": "Artist Impression of the exoplanet WASP-76b (noirlab2318a)"
+   },
+   "headline": "K2-141b"
+  },
+  {
+   "text": "It's a bit bigger than Earth, and its year is shorter than a working day.",
+   "visual": {
+    "type": "card",
+    "big": "6.7 hours",
+    "label": "one year on K2-141b"
+   }
+  },
+  {
+   "text": "About two-thirds of the planet sits in endless daylight. There, the ground reaches around three thousand degrees Celsius.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist Impression of the exoplanet WASP-76b (noirlab2318a).jpg"
+    ],
+    "query": "Artist Impression of the exoplanet WASP-76b (noirlab2318a)"
+   },
+   "headline": "Two-thirds daylight"
+  },
+  {
+   "text": "At that heat, rock doesn't just melt. It boils. The lava ocean may be about a hundred kilometers deep.",
+   "visual": {
+    "type": "card",
+    "big": "100 km",
+    "label": "deep ocean of lava",
+    "sub": "on the day side"
+   }
+  },
+  {
+   "text": "The rock that boils away becomes a thin air made of rock vapor. Sodium, silicon monoxide, even silicon dioxide, the stuff of sand and glass.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist’s impression of an ultra-hot Jupiter transiting its star.jpg"
+    ],
+    "query": "Artist’s impression of an ultra-hot Jupiter transiting its star"
+   },
+   "headline": "Air made of rock"
+  },
+  {
+   "text": "And that air doesn't stay still. Models suggest winds of more than five thousand kilometers an hour, roaring toward the night side.",
+   "visual": {
+    "type": "card",
+    "big": "5,000+ km/h",
+    "label": "rock-vapor winds",
+    "sub": "about 4× the speed of sound on Earth"
+   }
+  },
+  {
+   "text": "Picture a storm on Earth. Now picture the wind four times faster than sound, carrying burning rock instead of rain.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-20 Thunderstorms on the Brazilian Horizon.jpg"
+    ],
+    "query": "ISS-20 Thunderstorms on the Brazilian Horizon"
+   },
+   "headline": "Supersonic storms"
+  },
+  {
+   "text": "When the vapor reaches the cold side, below minus two hundred degrees, it cools, and falls as rock. It rains stones.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist's concept of exoplanet with comet-like tail (opo1021a).jpg"
+    ],
+    "query": "Artist's concept of exoplanet with comet-like tail (opo1021a)"
+   },
+   "headline": "Rock rain"
+  },
+  {
+   "text": "Then the stones slide back into the lava ocean, melt, boil, and start again. Just like Earth's water cycle, but with rock.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Chaotic Clouds of Jupiter.jpg"
+    ],
+    "query": "Chaotic Clouds of Jupiter"
+   },
+   "headline": "A rock cycle in the sky"
+  },
+  {
+   "text": "Here's my second question. If you could watch one thing on these planets, from a safe distance, would it be the lava oceans, the rock rain, or the supersonic winds?",
+   "visual": {
+    "type": "question",
+    "q": "Lava ocean, rock rain or supersonic winds: which would you watch?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "Hotter than a star",
+   "text": "And now, the payoff I promised you at the start. The hottest planet we know. It's called KELT-9b, about six hundred seventy light-years away.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist’s impression of an ultra-hot Jupiter transiting its star.jpg"
+    ],
+    "query": "Artist’s impression of an ultra-hot Jupiter transiting its star"
+   },
+   "headline": "KELT-9b"
+  },
+  {
+   "text": "It's not rocky. It's a gas giant, more than twice as heavy as Jupiter, circling a blazing blue-white star, about ten thousand degrees on its surface.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Sirius A and B artwork.jpg"
+    ],
+    "query": "Sirius A and B artwork"
+   },
+   "headline": "A blazing blue star"
+  },
+  {
+   "text": "Its day side reaches about forty-three hundred degrees Celsius. That's hotter than most stars in our galaxy, which are cool red dwarfs.",
+   "visual": {
+    "type": "card",
+    "big": "~4,300 °C",
+    "label": "day side of KELT-9b",
+    "sub": "hotter than most stars"
+   }
+  },
+  {
+   "text": "It's so hot that molecules are torn apart into single atoms. Iron and titanium float in its sky as vapor.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Flaring red dwarf star (artist's impression) (opo1102a).jpg"
+    ],
+    "query": "Flaring red dwarf star (artist's impression) (opo1102a)"
+   },
+   "headline": "Iron in the sky"
+  },
+  {
+   "text": "And its star is slowly boiling the planet's air away into space. It may even trail a tail of gas, like a comet.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist's concept of exoplanet with comet-like tail (opo1021a).jpg"
+    ],
+    "query": "Artist's concept of exoplanet with comet-like tail (opo1021a)"
+   },
+   "headline": "Boiling away"
+  },
+  {
+   "chapter": "Why lava worlds matter",
+   "text": "So, would you survive a lava planet? Not for a moment. The heat, the light, the gravity and the rock-vapor winds would all get you, one after another.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist's impression of an ultra-short-period planet.jpg"
+    ],
+    "query": "Artist's impression of an ultra-short-period planet"
+   },
+   "headline": "The verdict"
+  },
+  {
+   "text": "But these worlds are more than horror stories. They show us what young rocky planets may go through, and how atmospheres are born from molten rock.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Debris Disk Around Star HD 181327 (Artist's Concept) (2025-119).png"
+    ],
+    "query": "Debris Disk Around Star HD 181327 (Artist's Concept) (2025-119)"
+   },
+   "headline": "Windows into the past"
+  },
+  {
+   "text": "Because once, a long time ago, Earth was a lava planet too. It just got lucky. It cooled down, and became home.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Blue Marble Western Hemisphere.jpg"
+    ],
+    "query": "Blue Marble Western Hemisphere"
+   },
+   "headline": "Earth got lucky"
+  },
+  {
+   "text": "Now my last question. What should we never visit next? A planet made of diamond? A world of ice? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "What should we never visit next?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "text": "If you enjoyed this journey, please give it a like, and share it with someone who loves space, maybe a grandchild, or an old friend. Subscribe for more in this series. And tell us in the comments what we should never visit next. See you there.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Milky Way over Big Prairie (16631110890).jpg"
+    ],
+    "query": "Milky Way night sky",
+    "big": "THANKS FOR WATCHING"
+   }
+  }
+ ]
+}

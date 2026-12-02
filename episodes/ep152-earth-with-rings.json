@@ -1,0 +1,101 @@
+{
+ "number": 152,
+ "title": "Earth's Lost Ring",
+ "subtitle": "What If Earth Had Rings Like Saturn?",
+ "next_stop": "The End of the Universe",
+ "yt_title": "What If Earth Had Rings Like Saturn? 🪐 #shorts",
+ "description": "What If Earth Had Rings Like Saturn?\n\nImagine a bright ring arching across the sky, day and night. And Earth may really have had one, about 466 million years ago, according to a 2024 study of ancient craters.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#saturn #earth #space #astronomy #shorts #science",
+ "tags": [
+  "earth rings",
+  "saturn rings",
+  "what if",
+  "ordovician",
+  "planetary rings",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "What if Earth had rings like Saturn? It turns out, it may have had them once.",
+   "visual": {
+    "type": "title",
+    "query": "Saturn global view from Cassini, rings open Better Colour.png",
+    "wiki": [
+     "Saturn"
+    ],
+    "commons": [
+     "Saturn global view from Cassini, rings open Better Colour.png"
+    ]
+   }
+  },
+  {
+   "text": "Picture it: a giant bright band arching across your sky, from one horizon to the other.",
+   "visual": {
+    "type": "image",
+    "query": "Top view of the rings of Saturn by Cassini - October 10, 2013.jpg",
+    "commons": [
+     "Top view of the rings of Saturn by Cassini - October 10, 2013.jpg"
+    ]
+   },
+   "headline": "A ring across the sky"
+  },
+  {
+   "text": "Near the equator, you'd see it as a thin line. Further north or south, it becomes a huge glowing arch.",
+   "visual": {
+    "type": "image",
+    "query": "Saturn's rings edge-on (opo9531a).jpg",
+    "commons": [
+     "Saturn's rings edge-on (opo9531a).jpg"
+    ]
+   },
+   "headline": "Where you live changes it"
+  },
+  {
+   "text": "And in 2024, scientists found a clue: twenty-one ancient craters, all close to the equator.",
+   "visual": {
+    "type": "card",
+    "big": "21 craters",
+    "label": "all near the equator"
+   }
+  },
+  {
+   "text": "Their idea: about four hundred and sixty-six million years ago, an asteroid broke apart near Earth and formed a ring.",
+   "visual": {
+    "type": "card",
+    "big": "466 million",
+    "label": "years ago"
+   }
+  },
+  {
+   "text": "Over millions of years, the ring slowly rained down, hitting near the equator. It may even have helped cool the planet.",
+   "visual": {
+    "type": "image",
+    "query": "Chicxulub impact - artist impression.jpg",
+    "commons": [
+     "Chicxulub impact - artist impression.jpg"
+    ]
+   },
+   "headline": "The ring fell"
+  },
+  {
+   "text": "Next stop: The End of the Universe. Would you want Earth to have rings? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Blue Marble Western Hemisphere.jpg",
+    "warm": false,
+    "wiki": [
+     "Earth"
+    ],
+    "commons": [
+     "Blue Marble Western Hemisphere.jpg"
+    ]
+   }
+  }
+ ]
+}

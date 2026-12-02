@@ -1,0 +1,109 @@
+{
+ "number": 149,
+ "title": "Light From the Past",
+ "subtitle": "Could Aliens See Dinosaurs on Earth Right Now?",
+ "next_stop": "The Biggest Stars",
+ "yt_title": "Could Aliens See Dinosaurs on Earth Right Now? 🦖 #shorts",
+ "description": "Could Aliens See Dinosaurs on Earth Right Now?\n\nLight takes time to travel. An alien 66 million light-years away looking at Earth today would see dinosaurs, and the asteroid that ended them.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#aliens #dinosaurs #space #astronomy #shorts #science",
+ "tags": [
+  "aliens",
+  "dinosaurs",
+  "speed of light",
+  "looking back in time",
+  "light years",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "If aliens looked at Earth right now, they might see dinosaurs.",
+   "visual": {
+    "type": "title",
+    "query": "Andromeda Galaxy (with h-alpha).jpg",
+    "wiki": [
+     "Andromeda Galaxy"
+    ],
+    "commons": [
+     "Andromeda Galaxy (with h-alpha).jpg"
+    ]
+   }
+  },
+  {
+   "text": "Here's why. Light is fast, but it isn't instant. It needs time to cross space.",
+   "visual": {
+    "type": "image",
+    "query": "Milky Way over Big Prairie (16631110890).jpg",
+    "commons": [
+     "Milky Way over Big Prairie (16631110890).jpg"
+    ]
+   },
+   "headline": "Light takes time"
+  },
+  {
+   "text": "When you look at a star, you see the light that left it long ago. You're looking into the past.",
+   "visual": {
+    "type": "card",
+    "big": "The past",
+    "label": "is all you ever see"
+   }
+  },
+  {
+   "text": "So imagine an alien, sixty-six million light-years away, with an impossibly powerful telescope, pointed at us.",
+   "visual": {
+    "type": "card",
+    "big": "66 million",
+    "label": "light-years away"
+   }
+  },
+  {
+   "text": "The light reaching them today left Earth sixty-six million years ago. They'd see dinosaurs walking around.",
+   "visual": {
+    "type": "image",
+    "query": "Tyrannosaurus",
+    "wiki": [
+     "Tyrannosaurus"
+    ]
+   },
+   "headline": "Dinosaurs, live"
+  },
+  {
+   "text": "And if they kept watching, they'd see the asteroid hit, and the dinosaurs disappear. Happening now, for them.",
+   "visual": {
+    "type": "image",
+    "query": "Chicxulub impact - artist impression.jpg",
+    "commons": [
+     "Chicxulub impact - artist impression.jpg"
+    ]
+   },
+   "headline": "The asteroid hits"
+  },
+  {
+   "text": "From the Andromeda galaxy, two and a half million light-years away, they'd see our early human ancestors.",
+   "visual": {
+    "type": "card",
+    "big": "2.5 million",
+    "label": "years into our past"
+   }
+  },
+  {
+   "text": "Next stop: The Biggest Stars. What would you want aliens to see first? Tell me in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Blue Marble Western Hemisphere.jpg",
+    "warm": false,
+    "wiki": [
+     "Earth"
+    ],
+    "commons": [
+     "Blue Marble Western Hemisphere.jpg"
+    ]
+   }
+  }
+ ]
+}
