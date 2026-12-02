@@ -65,9 +65,10 @@
    "text": "The light reaching them today left Earth sixty-six million years ago. They'd see dinosaurs walking around.",
    "visual": {
     "type": "image",
-    "query": "Tyrannosaurus",
-    "wiki": [
-     "Tyrannosaurus"
+    "query": "Tyrannosaurus rex skeleton",
+    "commons": [
+     "Tyrannosaurus rex skeleton",
+     "Tyrannosaurus rex"
     ]
    },
    "headline": "Dinosaurs, live"
