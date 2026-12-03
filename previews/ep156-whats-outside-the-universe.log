@@ -1,0 +1,16 @@
+[0;93m2026-12-03 01:53:25.217066647 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 156: Outside the Universe
+  audio 54.7s
+  WIKI File:ObservableUniverseDiagram.png (CC0)
+  segment 1/7 [title] 6.6s
+  WIKI File:Hubble ultra deep field high rez edit1.jpg (Public domain)
+  segment 2/7 [image] 8.5s
+  segment 3/7 [card] 6.8s
+  WIKI File:Laniakea Supercluster (Cropped).png (CC BY 4.0)
+  segment 4/7 [image] 8.6s
+  WIKI File:Cosmic Microwave Background (CMB).jpeg (CC BY 4.0)
+  segment 5/7 [image] 6.9s
+  segment 6/7 [card] 9.3s
+  WIKI File:A Dark Sky Full of Light (horalek-vst-milky-way).jpg (CC BY 4.0)
+  segment 7/7 [end] 8.1s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep156.mp4 (22.4 MB)
