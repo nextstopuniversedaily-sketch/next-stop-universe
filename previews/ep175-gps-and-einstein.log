@@ -1,0 +1,16 @@
+[0;93m2026-12-03 02:20:14.705210608 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 175: Einstein in Your Pocket
+  audio 55.6s
+  WIKI File:GPS_Block_IIIA.jpg (Public domain)
+  segment 1/7 [title] 5.6s
+  WIKI File:GPS Block IIIA (cropped).jpg (Public domain)
+  segment 2/7 [image] 7.1s
+  WIKI File:Abell 1689.jpg (CC BY 3.0)
+  segment 3/7 [image] 5.3s
+  segment 4/7 [card] 11.5s
+  segment 5/7 [card] 7.9s
+  WIKI File:GPS satellite constellation.jpg (Public domain)
+  segment 6/7 [image] 7.1s
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
+  segment 7/7 [end] 11.1s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep175.mp4 (8.0 MB)
