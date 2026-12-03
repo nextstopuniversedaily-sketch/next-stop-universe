@@ -1,0 +1,17 @@
+[0;93m2026-12-03 02:06:36.268957254 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 165: Walk to the Moon
+  audio 44.6s
+  - skip File:FullMoon2010.jpg: license 'CC BY-SA 3.0'
+  WIKI File:Earth-Moon-edit3.png (CC BY 2.5)
+  segment 1/8 [title] 4.5s
+  segment 2/8 [card] 4.9s
+  segment 3/8 [card] 8.2s
+  segment 4/8 [card] 4.3s
+  WIKI File:Earth, Moon and Lunar Module, AS11-44-6643.jpg (Public domain)
+  segment 5/8 [image] 3.4s
+  segment 6/8 [card] 2.9s
+  WIKI File:The Solar System Montage - GPN-2000-000454.jpg (Public domain)
+  segment 7/8 [image] 7.0s
+  WIKI File:Earth, Moon and Lunar Module, AS11-44-6643.jpg (Public domain)
+  segment 8/8 [end] 9.4s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep165.mp4 (3.9 MB)
