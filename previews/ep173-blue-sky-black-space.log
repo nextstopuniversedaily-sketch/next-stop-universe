@@ -1,0 +1,19 @@
+[0;93m2026-12-03 02:17:18.547312157 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 173: Blue Sky, Black Space
+  audio 46.0s
+  - skip File:Rayleigh_sunlight_scattering.png: license 'CC BY-SA 3.0'
+  WIKI File:ISS043-E-143486 - View of Earth.jpg (Public domain)
+  segment 1/7 [title] 5.5s
+  WIKI File:The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg (Public domain)
+  segment 2/7 [image] 4.1s
+  WIKI File:ISS-20 Thunderstorms on the Brazilian Horizon.jpg (Public domain)
+  segment 3/7 [image] 8.9s
+  WIKI File:Good Morning From the International Space Station.jpg (Public domain)
+  segment 4/7 [image] 6.1s
+  WIKI File:Earth, Moon and Lunar Module, AS11-44-6643.jpg (Public domain)
+  segment 5/7 [image] 3.5s
+  WIKI File:MarsSunset.jpg (Public domain)
+  segment 6/7 [image] 6.6s
+  WIKI File:MarsSunset.jpg (Public domain)
+  segment 7/7 [end] 11.3s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep173.mp4 (11.1 MB)
