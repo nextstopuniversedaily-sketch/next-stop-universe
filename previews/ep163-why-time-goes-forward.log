@@ -1,0 +1,16 @@
+[0;93m2026-12-03 02:03:41.183825385 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 163: Arrow of Time
+  audio 51.3s
+  WIKI File:Arthur_Stanley_Eddington.jpg (Public domain)
+  segment 1/7 [title] 5.2s
+  WIKI File:The Solar System Montage - GPN-2000-000454.jpg (Public domain)
+  segment 2/7 [image] 8.6s
+  segment 3/7 [card] 5.5s
+  segment 4/7 [card] 7.6s
+  WIKI File:Cosmic Microwave Background (CMB).jpeg (CC BY 4.0)
+  segment 5/7 [image] 8.3s
+  WIKI File:Hubble ultra deep field high rez edit1.jpg (Public domain)
+  segment 6/7 [image] 5.4s
+  WIKI File:A Dark Sky Full of Light (horalek-vst-milky-way).jpg (CC BY 4.0)
+  segment 7/7 [end] 10.6s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep163.mp4 (18.1 MB)
