@@ -1,7 +1,7 @@
-[0;93m2026-12-03 01:59:17.372836385 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-03 03:13:28.899780544 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 160: Nothing
   audio 50.6s
-  WIKI File:Kolbenluftpumpe_hg.jpg (CC BY 3.0)
+  WIKI File:Abell 1689.jpg (CC BY 3.0)
   segment 1/7 [title] 5.1s
   WIKI File:Hubble ultra deep field high rez edit1.jpg (Public domain)
   segment 2/7 [image] 6.0s
