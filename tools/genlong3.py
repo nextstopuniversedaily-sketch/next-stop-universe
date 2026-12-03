@@ -1,7 +1,7 @@
 """Three 'easy to ask, hard to digest' long videos (Dec 2026). Run from the repo root: python3 tools/genlong3.py"""
 import json, os, sys
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
-from genlong import img, card, question, title, end, SUB_LINE, COMMON_TAGS, MW, MW2, STARGAZE, ISSMORN, EARTH, SUN, CITY, THUNDER
+from genlong import img, card, question, title, end, SUB_LINE, COMMON_TAGS, MW, MW2, STARGAZE, ISSMORN, EARTH, SUN, CITY, THUNDER, AURORA
 
 HUDF = "Hubble ultra deep field high rez edit1.jpg"
 CMB = "Cosmic Microwave Background (CMB).jpeg"
@@ -221,7 +221,7 @@ VIDEOS.append(dict(
         img("That swirling metal ocean works like a giant electric generator. It creates Earth's magnetic field, the invisible shield "
             "that protects us from the solar wind, and makes compasses work.", [EXOMAG], headline="Earth's shield"),
         img("Without it, the solar wind could have slowly stripped away our air, like it may have done on Mars. You're falling through "
-            "the reason life survives on the surface.", [IRONMET], headline="Why we're alive"),
+            "the reason life survives on the surface.", [AURORA], headline="Why we're alive"),
 
         card("Finally, the inner core. A solid ball of iron almost as big as the Moon, at roughly five thousand degrees Celsius. About "
              "as hot as the surface of the Sun.", "~5,200°C", "the inner core", chapter="The heart of the Earth"),
@@ -253,7 +253,7 @@ VIDEOS.append(dict(
             "wall. The only fix: drill from the North Pole to the South Pole.", [APOLLO17], headline="Problem three: the spin"),
         img("And here's a strange one: gravity doesn't get weaker right away as you fall. Because the core is so dense, gravity "
             "actually gets a little stronger for the first part of the trip.", [CORE], headline="Gravity gets stronger"),
-        img("So, where would you actually come out? Here's the surprise. Most land on Earth sits opposite ocean.", [OCEANTIDE],
+        img("So, where would you actually come out? Here's the surprise. Most land on Earth sits opposite ocean.", [APOLLO17],
             chapter="Where you'd come out", headline="The surprise"),
         card("Only a small fraction of land has land directly on the other side of the planet. For most people, the opposite point is "
              "somewhere in the ocean.", "Splash", "most likely: the ocean"),
