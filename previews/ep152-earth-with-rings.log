@@ -1,16 +1,17 @@
+[0;93m2026-12-03 01:48:36.729497565 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 152: Earth's Lost Ring
-  audio 51.8s
+  audio 51.2s
   WIKI File:Saturn_global_view_from_Cassini,_rings_open_Better_Colour.png (Public domain)
   segment 1/7 [title] 5.2s
   WIKI File:Top view of the rings of Saturn by Cassini - October 10, 2013.jpg (Public domain)
-  segment 2/7 [image] 6.4s
+  segment 2/7 [image] 6.5s
   WIKI File:PIA17172 Saturn eclipse mosaic bright crop.jpg (Public domain)
-  segment 3/7 [image] 7.2s
-  segment 4/7 [card] 7.7s
-  segment 5/7 [card] 8.4s
+  segment 3/7 [image] 7.1s
+  segment 4/7 [card] 7.6s
+  segment 5/7 [card] 8.3s
   WIKI File:Chicxulub impact - artist impression.jpg (Public domain)
   segment 6/7 [image] 8.0s
   - skip File:Meteosat-12-fci-march-equinox-2025-noon.jpg: license 'Attribution'
   WIKI File:Blue Marble Western Hemisphere.jpg (Public domain)
-  segment 7/7 [end] 9.0s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep152.mp4 (7.5 MB)
+  segment 7/7 [end] 8.5s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep152.mp4 (7.3 MB)
