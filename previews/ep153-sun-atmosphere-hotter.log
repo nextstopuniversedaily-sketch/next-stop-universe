@@ -1,7 +1,8 @@
+[0;93m2026-12-03 01:50:04.966497746 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 153: The Corona Mystery
-  audio 58.2s
+  audio 58.3s
   WIKI File:The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg (Public domain)
-  segment 1/9 [title] 5.4s
+  segment 1/9 [title] 5.3s
   segment 2/9 [card] 5.4s
   WIKI File:Total solar eclipse of March 20, 2015 by Damien Deltenre (licensed for free use). (32844461616).jpg (CC BY 2.0)
   segment 3/9 [image] 4.1s
@@ -9,11 +10,11 @@
   WIKI File:X Class Solar Flare Sends ‘Shockwaves’ on The Sun (6819094556).jpg (Public domain)
   segment 5/9 [image] 4.2s
   WIKI File:Parker Solar Probe.jpg (Public domain)
-  segment 6/9 [image] 11.7s
+  segment 6/9 [image] 11.6s
   segment 7/9 [card] 7.5s
   WIKI File:Highest resolution photo of Sun (NSF) as of January 20, 2020.jpg (CC BY 4.0)
   segment 8/9 [image] 6.3s
   - skip File:The_Sun_in_white_light.jpg: license 'CC BY-SA 4.0'
   WIKI File:Full disk of the Sun (eso1703e-comparisona).jpg (CC BY 4.0)
-  segment 9/9 [end] 8.7s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep153.mp4 (10.7 MB)
+  segment 9/9 [end] 9.0s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep153.mp4 (10.6 MB)
