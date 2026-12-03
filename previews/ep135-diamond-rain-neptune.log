@@ -1,17 +1,18 @@
+[0;93m2026-12-03 01:31:56.734685159 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 135: Diamond Rain
-  audio 50.8s
+  audio 50.3s
   WIKI File:Neptune_Voyager2_color_calibrated.png (CC0)
   segment 1/8 [title] 3.9s
   WIKI File:Neptune_Voyager2_color_calibrated.png (CC0)
   segment 2/8 [image] 4.8s
   WIKI File:Neptune Full.jpg (Public domain)
   segment 3/8 [image] 4.7s
-  segment 4/8 [card] 5.5s
+  segment 4/8 [card] 5.6s
   WIKI File:Herkimer diamonds (GeoDIL number - 4).jpg (CC0)
   segment 5/8 [image] 5.9s
   segment 6/8 [card] 10.2s
   WIKI File:Uranus_Voyager2_color_calibrated.png (CC0)
   segment 7/8 [image] 5.6s
   WIKI File:Neptune_Voyager2_color_calibrated.png (CC0)
-  segment 8/8 [end] 10.3s
+  segment 8/8 [end] 9.6s
   -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep135.mp4 (4.5 MB)
