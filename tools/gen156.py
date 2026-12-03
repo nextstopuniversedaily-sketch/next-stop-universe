@@ -18,7 +18,7 @@ ANDRO = "Andromeda Galaxy (with h-alpha)"
 ep(156, "whats-outside-the-universe", "Outside the Universe", "What's Outside the Universe?", "🌌",
    "A simple question with a mind-bending answer: there may be no 'outside' at all. What we can see, what lies beyond it, and why the universe may have no edge.",
    ["outside the universe", "edge of the universe", "observable universe", "cosmology", "mind blowing space"], "#universe #space #mindblown",
-   [T("What's outside the universe? It's the simplest question in science, and the answer breaks your brain.", wiki="Observable universe", commons=[HUDF]),
+   [T("What's outside the universe? It's the simplest question in science, and the answer breaks your brain.", commons=[HUDF]),
     I("First, what we can see. Light has had thirteen point eight billion years to travel, so there's a limit to how far we can look.", "What we can see", commons=[HUDF]),
     C("Because space kept stretching, that visible bubble is now about ninety-three billion light-years wide.", "93 billion", "light-years across"),
     I("But that's only the part we can see. Beyond it, there's almost certainly more universe. Just more galaxies, forever out of sight.", "More beyond the edge", commons=[LANI]),
