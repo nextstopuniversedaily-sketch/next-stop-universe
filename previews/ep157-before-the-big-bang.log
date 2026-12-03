@@ -1,7 +1,7 @@
-[0;93m2026-12-03 01:55:02.074457911 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-03 03:10:42.222382264 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 157: Before the Big Bang
   audio 50.3s
-  WIKI File:CMB_Timeline300_no_WMAP.jpg (Public domain)
+  WIKI File:Cosmic Microwave Background (CMB).jpeg (CC BY 4.0)
   segment 1/7 [title] 5.6s
   WIKI File:Hubble ultra deep field high rez edit1.jpg (Public domain)
   segment 2/7 [image] 7.1s
@@ -13,4 +13,4 @@
   segment 6/7 [card] 5.4s
   WIKI File:A Dark Sky Full of Light (horalek-vst-milky-way).jpg (CC BY 4.0)
   segment 7/7 [end] 9.6s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep157.mp4 (13.3 MB)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep157.mp4 (16.2 MB)
