@@ -1,0 +1,16 @@
+[0;93m2026-12-03 02:18:49.782514218 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 174: Inside a Black Hole?
+  audio 51.4s
+  WIKI File:WMAP_2012.png (Public domain)
+  segment 1/7 [title] 3.7s
+  WIKI File:Artist's impression of a black hole and accretion disk (Black-Hole-5K).jpg (CC BY 4.0)
+  segment 2/7 [image] 4.1s
+  WIKI File:Hubble ultra deep field high rez edit1.jpg (Public domain)
+  segment 3/7 [image] 6.9s
+  segment 4/7 [card] 8.5s
+  segment 5/7 [card] 12.3s
+  WIKI File:James Webb Space Telescope Artist Conception - 50489833002.jpg (CC BY 2.0)
+  segment 6/7 [image] 7.6s
+  WIKI File:A Dark Sky Full of Light (horalek-vst-milky-way).jpg (CC BY 4.0)
+  segment 7/7 [end] 8.3s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep174.mp4 (11.6 MB)
