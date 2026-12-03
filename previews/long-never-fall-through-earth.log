@@ -1,4 +1,4 @@
-[0;93m2026-12-03 02:23:21.055200211 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-03 03:17:31.407323776 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Long-form: Why You'd Never Survive Falling Through the Earth
   audio 439.0s (7.32 min)
   WIKI File:Outer core convection rolls.jpg (Public domain)
@@ -31,7 +31,7 @@
   segment 18/40 [image] 12.3s
   WIKI File:Artist’s impression of an exoplanet with a magnetic field (eso2606a).jpg (CC BY 4.0)
   segment 19/40 [image] 13.6s
-  WIKI File:Iron meteorite (Museum für Natur und Umwelt Lübeck).jpg (CC BY 4.0)
+  WIKI File:Aurora Australis From ISS.JPG (Public domain)
   segment 20/40 [image] 11.1s
   segment 21/40 [card] 12.0s
   segment 22/40 [card] 8.5s
@@ -53,7 +53,7 @@
   segment 32/40 [image] 13.4s
   WIKI File:Outer core convection rolls.jpg (Public domain)
   segment 33/40 [image] 12.0s
-  WIKI File:Indian Ocean Tide.jpg (CC BY 4.0)
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
   segment 34/40 [image] 7.2s
   segment 35/40 [card] 10.3s
   WIKI File:Blue Marble Western Hemisphere.jpg (Public domain)
@@ -65,6 +65,6 @@
   segment 39/40 [question] 7.2s
   WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
   segment 40/40 [end] 16.9s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/long/never-fall-through-earth.mp4 (43.6 MB, 7.32 min)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/long/never-fall-through-earth.mp4 (42.6 MB, 7.32 min)
   WIKI File:Outer core convection rolls.jpg (Public domain)
 thumbnail -> /home/runner/work/next-stop-universe/next-stop-universe/previews/thumb-never-fall-through-earth.jpg
