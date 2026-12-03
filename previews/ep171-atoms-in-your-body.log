@@ -1,0 +1,15 @@
+[0;93m2026-12-03 02:14:40.050651584 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 171: You vs the Universe
+  audio 47.6s
+  WIKI File:ObservableUniverseDiagram.png (CC0)
+  segment 1/7 [title] 5.3s
+  segment 2/7 [card] 9.4s
+  segment 3/7 [card] 8.0s
+  segment 4/7 [card] 5.8s
+  WIKI File:Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg (Public domain)
+  segment 5/7 [image] 6.4s
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
+  segment 6/7 [image] 3.7s
+  WIKI File:A Dark Sky Full of Light (horalek-vst-milky-way).jpg (CC BY 4.0)
+  segment 7/7 [end] 9.1s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep171.mp4 (13.2 MB)
