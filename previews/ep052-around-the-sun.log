@@ -1,14 +1,15 @@
+[0;93m2026-12-03 00:59:52.012234798 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 52: One Trip Around the Sun
-  audio 79.9s
+  audio 78.6s
   WIKI File:North America from low orbiting satellite Suomi NPP.jpg (Public domain)
-  segment 1/11 [title] 6.7s
+  segment 1/11 [title] 6.6s
   WIKI File:Bratislava New Year Fireworks.jpg (Public domain)
-  segment 2/11 [image] 8.2s
+  segment 2/11 [image] 8.3s
   segment 3/11 [card] 4.9s
   segment 4/11 [card] 6.2s
   - skip File:Meteosat-12-fci-march-equinox-2025-noon.jpg: license 'Attribution'
   NASA 'Earth' -> PIA00342: The Earth & Moon
-  segment 5/11 [image] 6.2s
+  segment 5/11 [image] 6.1s
   WIKI File:The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg (Public domain)
   segment 6/11 [image] 9.5s
   segment 7/11 [card] 8.9s
@@ -23,11 +24,11 @@
   - skip File:Bavallen flying site (flystad flygested) by Hanguren mountain Panoramic view towards northeast Lønahorgi Lønavatnet etc Paragliders pilots November Snow Low sunlight Voss Norway 2019-11-20 0682.jpg: license 'CC BY-SA 4.0'
   - skip File:Bavallen flying site (flystad flygested) by Hanguren mountain Panoramic view towards mountains in the east Paragliders pilots November Snow Low sunlight etc Voss Norway 2019-11-20 0669.jpg: license 'CC BY-SA 4.0'
   ! no usable NASA image for 'snowy winter landscape low sun'
-  segment 8/11 [image] 6.9s
+  segment 8/11 [image] 6.8s
   WIKI File:Bondi Beach Aerial - panoramio.jpg (CC BY 3.0)
   segment 9/11 [image] 7.8s
-  segment 10/11 [card] 5.8s
+  segment 10/11 [card] 5.7s
   - skip File:In the photo there is one Perseid, Milky Way and Andromega galaxy and light pollution on the horizon - Luhasoo bog in Estonia.jpg: license 'CC BY-SA 4.0'
   WIKI File:Aurora and perseids.jpg (CC BY 4.0)
-  segment 11/11 [end] 8.9s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep052.mp4 (20.3 MB)
+  segment 11/11 [end] 7.8s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep052.mp4 (19.5 MB)
