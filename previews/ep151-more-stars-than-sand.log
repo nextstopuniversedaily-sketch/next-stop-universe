@@ -1,6 +1,6 @@
-[0;93m2026-12-02 20:48:08.386272358 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-03 01:47:10.144796718 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 151: Stars and Sand
-  audio 50.4s
+  audio 49.6s
   WIKI File:Hubble_ultra_deep_field_high_rez_edit1.jpg (Public domain)
   segment 1/8 [title] 5.3s
   WIKI File:Bondi Beach Aerial - panoramio.jpg (CC BY 3.0)
@@ -13,5 +13,5 @@
   segment 6/8 [card] 6.2s
   segment 7/8 [card] 4.8s
   WIKI File:ESO-VLT-Laser-phot-33a-07.jpg (CC BY 4.0)
-  segment 8/8 [end] 9.1s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep151.mp4 (13.8 MB)
+  segment 8/8 [end] 8.3s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep151.mp4 (13.2 MB)
