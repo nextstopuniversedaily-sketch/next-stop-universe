@@ -1,0 +1,100 @@
+{
+ "number": 174,
+ "title": "Inside a Black Hole?",
+ "subtitle": "Could Our Universe Be Inside a Black Hole?",
+ "next_stop": "Earthrise",
+ "yt_title": "Could Our Universe Be Inside a Black Hole? 🕳️ #shorts",
+ "description": "Could Our Universe Be Inside a Black Hole?\n\nSome physicists have suggested our universe could be the inside of a black hole in a bigger universe. In 2025 a disputed Webb study found more galaxies spinning one way than the other. It's an idea, not a fact.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#blackhole #universe #mindblown #astronomy #shorts #science",
+ "tags": [
+  "universe inside a black hole",
+  "black hole cosmology",
+  "james webb",
+  "galaxy rotation",
+  "multiverse",
+  "mind blowing space",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "What if our whole universe is inside a black hole?",
+   "visual": {
+    "type": "title",
+    "query": "Black hole - Messier 87 crop max res",
+    "wiki": [
+     "Black hole cosmology"
+    ],
+    "commons": [
+     "Black hole - Messier 87 crop max res"
+    ]
+   }
+  },
+  {
+   "text": "It sounds crazy. But some physicists take it seriously.",
+   "visual": {
+    "type": "image",
+    "query": "Artist's impression of a black hole and accretion disk (Black-Hole-5K)",
+    "commons": [
+     "Artist's impression of a black hole and accretion disk (Black-Hole-5K)"
+    ]
+   },
+   "headline": "Crazy, or not?"
+  },
+  {
+   "text": "A black hole is a region you can never leave. Our universe has an edge we can never see past, too.",
+   "visual": {
+    "type": "image",
+    "query": "Hubble ultra deep field high rez edit1",
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   },
+   "headline": "An edge we can't cross"
+  },
+  {
+   "text": "And if you squeeze all the matter of our visible universe into a black hole, it would be roughly as big as the visible universe itself.",
+   "visual": {
+    "type": "card",
+    "big": "Same size",
+    "label": "a strange coincidence"
+   }
+  },
+  {
+   "text": "In 2025, one study of Webb images claimed about two thirds of distant galaxies spin the same way. If true, our universe might be spinning, like a black hole.",
+   "visual": {
+    "type": "card",
+    "big": "2/3",
+    "label": "spin one way?"
+   }
+  },
+  {
+   "text": "But other scientists disagree, and it hasn't been confirmed. For now, it's a fascinating idea, not a fact.",
+   "visual": {
+    "type": "image",
+    "query": "James Webb Space Telescope Artist Conception - 50489833002",
+    "commons": [
+     "James Webb Space Telescope Artist Conception - 50489833002"
+    ]
+   },
+   "headline": "Not confirmed"
+  },
+  {
+   "text": "Next stop: Earthrise. Would it scare you if it were true? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}

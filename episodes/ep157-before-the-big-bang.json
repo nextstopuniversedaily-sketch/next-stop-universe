@@ -1,0 +1,103 @@
+{
+ "number": 157,
+ "title": "Before the Big Bang",
+ "subtitle": "What Was There Before the Big Bang?",
+ "next_stop": "Taller in Space",
+ "yt_title": "What Was There Before the Big Bang? 💥 #shorts",
+ "description": "What Was There Before the Big Bang?\n\nBefore the Big Bang there may have been no 'before' at all, because time itself may have started then. Stephen Hawking compared the question to asking what is north of the North Pole.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#bigbang #universe #space #astronomy #shorts #science",
+ "tags": [
+  "before the big bang",
+  "big bang",
+  "stephen hawking",
+  "beginning of time",
+  "cosmology",
+  "mind blowing space",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "What was there before the Big Bang? The honest answer is the strangest thing in science.",
+   "visual": {
+    "type": "title",
+    "query": "Cosmic Microwave Background (CMB)",
+    "wiki": [
+     "Big Bang"
+    ],
+    "commons": [
+     "Cosmic Microwave Background (CMB)"
+    ]
+   }
+  },
+  {
+   "text": "The Big Bang wasn't an explosion in space. It was space itself, starting to stretch, everywhere at once.",
+   "visual": {
+    "type": "image",
+    "query": "Hubble ultra deep field high rez edit1",
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   },
+   "headline": "Not an explosion"
+  },
+  {
+   "text": "And time may have started with it. If so, there was no 'before'. Not darkness. Not emptiness. Nothing to wait in.",
+   "visual": {
+    "type": "card",
+    "big": "t = 0",
+    "label": "the start of time?"
+   }
+  },
+  {
+   "text": "Stephen Hawking said asking what came before the Big Bang is like asking what's north of the North Pole.",
+   "visual": {
+    "type": "image",
+    "query": "North Pole sea ice Arctic",
+    "wiki": [
+     "North Pole"
+    ],
+    "commons": [
+     "North Pole sea ice Arctic"
+    ]
+   },
+   "headline": "North of the North Pole?"
+  },
+  {
+   "text": "Some scientists think our universe bounced back from an older one that collapsed. Others think it budded off from another universe.",
+   "visual": {
+    "type": "image",
+    "query": "Laniakea Supercluster (Cropped)",
+    "commons": [
+     "Laniakea Supercluster (Cropped)"
+    ]
+   },
+   "headline": "Or a bounce?"
+  },
+  {
+   "text": "Right now, nobody knows. It's one of the biggest unanswered questions there is.",
+   "visual": {
+    "type": "card",
+    "big": "?",
+    "label": "still unsolved"
+   }
+  },
+  {
+   "text": "Next stop: Taller in Space. Which do you believe: nothing before, or something before? Comment below, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}

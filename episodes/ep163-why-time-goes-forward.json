@@ -1,0 +1,100 @@
+{
+ "number": 163,
+ "title": "Arrow of Time",
+ "subtitle": "Why Does Time Only Go Forward?",
+ "next_stop": "The End of the Universe",
+ "yt_title": "Why Does Time Only Go Forward? ⏩ #shorts",
+ "description": "Why Does Time Only Go Forward?\n\nMost laws of physics work the same forwards and backwards, yet eggs break and never un-break. The answer is entropy, and it leads all the way back to the Big Bang.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#time #physics #universe #astronomy #shorts #science",
+ "tags": [
+  "arrow of time",
+  "entropy",
+  "why time moves forward",
+  "physics",
+  "big bang",
+  "mind blowing space",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Why does time only go forward? Physics doesn't actually know why it should.",
+   "visual": {
+    "type": "title",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "wiki": [
+     "Arrow of time"
+    ],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  },
+  {
+   "text": "Here's the weird part: most laws of physics work just as well backwards. A film of planets orbiting looks fine in reverse.",
+   "visual": {
+    "type": "image",
+    "query": "The Solar System Montage - GPN-2000-000454",
+    "commons": [
+     "The Solar System Montage - GPN-2000-000454"
+    ]
+   },
+   "headline": "Physics works backwards"
+  },
+  {
+   "text": "But you never see a broken egg jump back together. Something gives time a direction.",
+   "visual": {
+    "type": "card",
+    "big": "Egg",
+    "label": "never un-breaks"
+   }
+  },
+  {
+   "text": "That something is entropy: things naturally go from ordered to messy, because there are far more ways to be messy.",
+   "visual": {
+    "type": "card",
+    "big": "Entropy",
+    "label": "order turns into mess"
+   }
+  },
+  {
+   "text": "So why was anything ordered to begin with? Because the universe started in an incredibly ordered state, at the Big Bang.",
+   "visual": {
+    "type": "image",
+    "query": "Cosmic Microwave Background (CMB)",
+    "commons": [
+     "Cosmic Microwave Background (CMB)"
+    ]
+   },
+   "headline": "It started neat"
+  },
+  {
+   "text": "Every second you live, the universe gets a little messier. That's what 'forward' means.",
+   "visual": {
+    "type": "image",
+    "query": "Hubble ultra deep field high rez edit1",
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   },
+   "headline": "Forward = messier"
+  },
+  {
+   "text": "Next stop: The End of the Universe. If you could make time go backwards for one minute, what would you undo? Comment below, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "number": 175,
+ "title": "Einstein in Your Pocket",
+ "subtitle": "Why Would Your Phone's GPS Fail Without Einstein?",
+ "next_stop": "51 Pegasi b",
+ "yt_title": "Why Would Your Phone's GPS Fail Without Einstein? 📍 #shorts",
+ "description": "Why Would Your Phone's GPS Fail Without Einstein?\n\nGPS satellites' clocks run about 38 microseconds a day faster than clocks on the ground, because of speed and gravity. Without Einstein's corrections, positions would drift by kilometers every day.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#einstein #gps #physics #astronomy #shorts #science",
+ "tags": [
+  "gps relativity",
+  "einstein",
+  "time dilation",
+  "gps satellites",
+  "general relativity",
+  "physics",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Every time you open a map on your phone, you're using Einstein's strangest idea.",
+   "visual": {
+    "type": "title",
+    "query": "GPS satellite constellation",
+    "wiki": [
+     "Global Positioning System"
+    ],
+    "commons": [
+     "GPS satellite constellation"
+    ]
+   }
+  },
+  {
+   "text": "Your phone finds you by timing signals from GPS satellites, about twenty thousand kilometers up.",
+   "visual": {
+    "type": "image",
+    "query": "GPS Block IIIA",
+    "commons": [
+     "GPS Block IIIA"
+    ]
+   },
+   "headline": "Timing signals"
+  },
+  {
+   "text": "Einstein said time runs differently depending on your speed and on gravity.",
+   "visual": {
+    "type": "image",
+    "query": "Abell 1689",
+    "commons": [
+     "Abell 1689"
+    ]
+   },
+   "headline": "Time is stretchy"
+  },
+  {
+   "text": "Up there, weaker gravity makes the satellites' clocks tick faster, and their speed makes them tick slower. Overall, they gain about thirty-eight millionths of a second every day.",
+   "visual": {
+    "type": "card",
+    "big": "38 millionths",
+    "label": "of a second gained per day"
+   }
+  },
+  {
+   "text": "That sounds like nothing. But without correcting it, your position would drift by about ten kilometers every single day.",
+   "visual": {
+    "type": "card",
+    "big": "~10 km",
+    "label": "of error per day"
+   }
+  },
+  {
+   "text": "So engineers set the satellite clocks to tick a little slower before launch. Einstein, in your pocket.",
+   "visual": {
+    "type": "image",
+    "query": "GPS satellite constellation",
+    "commons": [
+     "GPS satellite constellation"
+    ]
+   },
+   "headline": "Fixed before launch"
+  },
+  {
+   "text": "Next stop: 51 Pegasi b. Did you know time runs at a different speed on your head than on your feet? Tell me in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "The Earth seen from Apollo 17",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   }
+  }
+ ]
+}

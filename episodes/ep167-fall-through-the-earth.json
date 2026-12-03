@@ -1,0 +1,111 @@
+{
+ "number": 167,
+ "title": "Hole Through Earth",
+ "subtitle": "What If You Jumped Into a Hole Through the Earth?",
+ "next_stop": "No Sun",
+ "yt_title": "What If You Jumped Into a Hole Through the Earth? 🕳️ #shorts",
+ "description": "What If You Jumped Into a Hole Through the Earth?\n\nIgnoring heat and air, a fall straight through the Earth would take you to the other side in roughly 38 to 42 minutes, and then you'd fall back.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#earth #whatif #physics #astronomy #shorts #science",
+ "tags": [
+  "hole through the earth",
+  "falling through earth",
+  "gravity",
+  "what if",
+  "physics",
+  "earth core",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "What if you dug a hole straight through the Earth, and jumped in?",
+   "visual": {
+    "type": "title",
+    "query": "Outer core convection rolls",
+    "wiki": [
+     "Gravity tunnel"
+    ],
+    "commons": [
+     "Outer core convection rolls"
+    ]
+   }
+  },
+  {
+   "text": "Let's ignore the heat, the lava and the air. Just you, falling.",
+   "visual": {
+    "type": "image",
+    "query": "The Earth seen from Apollo 17",
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   },
+   "headline": "Just falling"
+  },
+  {
+   "text": "You'd speed up the whole way to the center, passing it at around eight kilometers per second.",
+   "visual": {
+    "type": "card",
+    "big": "~8 km/s",
+    "label": "at Earth's center"
+   }
+  },
+  {
+   "text": "At the very center, you'd be weightless. Earth's gravity would pull you equally in every direction.",
+   "visual": {
+    "type": "image",
+    "query": "Outer core convection rolls",
+    "commons": [
+     "Outer core convection rolls"
+    ]
+   },
+   "headline": "Weightless at the core"
+  },
+  {
+   "text": "Then you'd start slowing down, and float up out of the hole on the other side of the world.",
+   "visual": {
+    "type": "image",
+    "query": "ISS043-E-143486 - View of Earth",
+    "commons": [
+     "ISS043-E-143486 - View of Earth"
+    ]
+   },
+   "headline": "Out the other side"
+  },
+  {
+   "text": "The whole trip would take you about thirty-eight to forty-two minutes.",
+   "visual": {
+    "type": "card",
+    "big": "~40 min",
+    "label": "to the other side"
+   }
+  },
+  {
+   "text": "And then, unless someone caught you, you'd fall back again. Forever, back and forth.",
+   "visual": {
+    "type": "image",
+    "query": "Earthset (art002e009288)",
+    "commons": [
+     "Earthset (art002e009288)"
+    ]
+   },
+   "headline": "Back and forth forever"
+  },
+  {
+   "text": "Next stop: No Sun. Where would you come out on the other side of the world? Comment below, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "The Earth seen from Apollo 17",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   }
+  }
+ ]
+}

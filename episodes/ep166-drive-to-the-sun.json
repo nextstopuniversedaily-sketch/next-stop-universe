@@ -1,0 +1,104 @@
+{
+ "number": 166,
+ "title": "Road Trip to the Sun",
+ "subtitle": "How Long Would It Take to Drive to the Sun?",
+ "next_stop": "The Coldest Place",
+ "yt_title": "How Long Would It Take to Drive to the Sun? 🚗 #shorts",
+ "description": "How Long Would It Take to Drive to the Sun?\n\nDriving nonstop at 100 km/h, a trip to the Sun would take about 171 years. To the nearest star, about 46 million years.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#sun #space #scale #astronomy #shorts #science",
+ "tags": [
+  "drive to the sun",
+  "distance to the sun",
+  "space scale",
+  "nearest star",
+  "proxima centauri",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Imagine driving to the Sun. Full tank, no stops. When would you arrive?",
+   "visual": {
+    "type": "title",
+    "query": "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819",
+    "wiki": [
+     "Sun"
+    ],
+    "commons": [
+     "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819"
+    ]
+   }
+  },
+  {
+   "text": "The Sun is about one hundred and fifty million kilometers away.",
+   "visual": {
+    "type": "card",
+    "big": "150 million km",
+    "label": "to the Sun"
+   }
+  },
+  {
+   "text": "At a hundred kilometers an hour, never stopping, you'd need about one hundred and seventy-one years.",
+   "visual": {
+    "type": "card",
+    "big": "171 years",
+    "label": "of driving"
+   }
+  },
+  {
+   "text": "You'd never make it. Neither would your children. Your great-grandchildren might.",
+   "visual": {
+    "type": "image",
+    "query": "The Earth seen from Apollo 17",
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   },
+   "headline": "A family trip"
+  },
+  {
+   "text": "Sunlight makes the same trip in about eight minutes.",
+   "visual": {
+    "type": "card",
+    "big": "8 min",
+    "label": "for light"
+   }
+  },
+  {
+   "text": "And the nearest star after the Sun? Driving there would take about forty-six million years.",
+   "visual": {
+    "type": "card",
+    "big": "46 million",
+    "label": "years to Proxima Centauri"
+   }
+  },
+  {
+   "text": "That's how empty space is. And that's the closest one.",
+   "visual": {
+    "type": "image",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   },
+   "headline": "Empty, empty space"
+  },
+  {
+   "text": "Next stop: The Coldest Place. What snacks would you pack for a 171-year road trip? Comment below, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819"
+    ]
+   }
+  }
+ ]
+}

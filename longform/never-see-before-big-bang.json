@@ -1,0 +1,506 @@
+{
+ "slug": "never-see-before-big-bang",
+ "series": "Why You'd Never",
+ "kicker": "WHY YOU'D NEVER...",
+ "title": "Why You'd Never Find Out What Came Before the Big Bang",
+ "screen_title": "Why You'd Never Find Out What Came Before the Big Bang",
+ "subtitle": "Rewinding the universe to the very first moment",
+ "yt_title": "What Was There Before the Big Bang? (Why You'd Never Find Out)",
+ "intro": "It's the simplest question a child can ask, and the hardest one in science: what was there before the Big Bang? We rewind the whole universe, past the first stars, through the fog of the early universe, into the first three minutes and the first split second, until we hit the wall where physics stops. Stay to the end for the three ideas scientists have about what lies on the other side.",
+ "questions": [
+  "Did you know you can still see a glow left over from the Big Bang?",
+  "Which idea do you believe: no before, a bounce, or a bubble?",
+  "Which impossible question should we try next?"
+ ],
+ "hashtags": "#bigbang #universe #space #cosmology #science",
+ "tags": [
+  "before the big bang",
+  "what was before the big bang",
+  "big bang explained",
+  "beginning of the universe",
+  "cosmic microwave background",
+  "cosmic inflation",
+  "stephen hawking",
+  "origin of the universe",
+  "cosmology",
+  "why you'd never",
+  "space documentary",
+  "space facts",
+  "science explained",
+  "astronomy for beginners",
+  "space",
+  "universe",
+  "astronomy",
+  "nasa",
+  "next stop universe"
+ ],
+ "thumbnail": {
+  "files": [
+   "Cosmic Microwave Background (CMB).jpeg"
+  ],
+  "query": "Cosmic Microwave Background",
+  "white": "BEFORE",
+  "accent": "TIME?",
+  "astronaut": [
+   0.82,
+   0.74
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "astronaut_size": 64
+ },
+ "segments": [
+  {
+   "chapter": "The simplest question",
+   "text": "What was there before the Big Bang? A child can ask it in five words. The greatest scientists who ever lived couldn't answer it. And the real answer might be that the question itself is broken.",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Cosmic Microwave Background (CMB).jpeg"
+    ],
+    "query": "Cosmic Microwave Background"
+   }
+  },
+  {
+   "text": "Welcome to Next Stop: Universe. If you enjoy calm, easy-to-follow journeys through space, tap subscribe. Today, we rewind the entire universe, all the way back to the first moment. So, let's go.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Good Morning From the International Space Station.jpg"
+    ],
+    "query": "Good Morning From the International Space Station"
+   },
+   "subscribe": true
+  },
+  {
+   "text": "Here's how we know there was a beginning at all. Almost every galaxy is moving away from us. The farther away it is, the faster it's going.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Coma Cluster (noirlab2420a).jpg"
+    ],
+    "query": "Coma Cluster (noirlab2420a)"
+   },
+   "headline": "Everything is moving apart"
+  },
+  {
+   "text": "So if you run the film backwards, everything comes together. Galaxies crowd closer. Space shrinks. Everything gets hotter and denser, until it all starts from one incredibly hot, dense state.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hubble ultra deep field high rez edit1.jpg"
+    ],
+    "query": "Hubble ultra deep field high rez edit1"
+   },
+   "headline": "Run the film backwards"
+  },
+  {
+   "text": "That moment was about thirteen point eight billion years ago. We call it the Big Bang.",
+   "visual": {
+    "type": "card",
+    "big": "13.8 billion",
+    "label": "years ago"
+   }
+  },
+  {
+   "text": "The first person to say it out loud was a Belgian priest and physicist, Georges Lemaitre, in the nineteen twenties. He called it the primeval atom: the whole universe starting from a single, unimaginably dense seed.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way).jpg"
+    ],
+    "wiki": [
+     "Georges Lemaître"
+    ],
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)"
+   },
+   "headline": "The primeval atom"
+  },
+  {
+   "text": "Many scientists laughed at first. One of them, Fred Hoyle, mockingly called it a 'big bang' on the radio. The insult became the name.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way).jpg"
+    ],
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)"
+   },
+   "headline": "A name meant as a joke"
+  },
+  {
+   "text": "But the name is misleading. It wasn't an explosion in space, flinging things outward from one spot. It was space itself beginning to stretch, everywhere at once. And stay to the end, because we'll look at three ideas for what might have come before.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Laniakea Supercluster (Cropped).png"
+    ],
+    "query": "Laniakea Supercluster (Cropped)"
+   },
+   "headline": "Not an explosion"
+  },
+  {
+   "chapter": "Rewinding the universe",
+   "text": "So let's rewind. Start with today: a trillion galaxies or more, each with billions of stars. Planets, oceans, people.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Stephan's Quintet Hubble 2009.full.jpg"
+    ],
+    "query": "Stephan's Quintet Hubble 2009.full"
+   },
+   "headline": "Today"
+  },
+  {
+   "text": "Go back nine billion years. The Sun and Earth haven't formed yet. The galaxies are closer together, and they're forming stars like crazy.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg"
+    ],
+    "query": "Pillars of creation 2014 HST WFC3-UVIS full-res denoised"
+   },
+   "headline": "Before the Sun"
+  },
+  {
+   "text": "Go back thirteen and a half billion years. The James Webb Space Telescope is seeing galaxies from this time right now. Tiny, bright, newborn galaxies, just a few hundred million years after the beginning.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Jades Deep Field Annotated.png"
+    ],
+    "query": "Jades Deep Field Annotated"
+   },
+   "headline": "The first galaxies"
+  },
+  {
+   "text": "Go back a little further, and the stars switch off. The universe is dark, filled with cold gas, waiting for the first star to ignite. Astronomers call this the cosmic dark ages.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way).jpg"
+    ],
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)"
+   },
+   "headline": "The dark ages"
+  },
+  {
+   "chapter": "The wall of fog",
+   "text": "Now go back to about three hundred and eighty thousand years after the beginning. And here, we hit a wall.",
+   "visual": {
+    "type": "card",
+    "big": "380,000",
+    "label": "years after the Big Bang"
+   }
+  },
+  {
+   "text": "Before this moment, the universe was so hot that atoms couldn't hold together. It was a glowing fog of particles, and light couldn't travel through it. It just bounced around, like headlights in thick fog.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ESO - The Carina Nebula (by).jpg"
+    ],
+    "query": "ESO - The Carina Nebula (by)"
+   },
+   "headline": "A glowing fog"
+  },
+  {
+   "text": "When the universe cooled enough, atoms formed, the fog cleared, and light flew free for the first time. That light is still travelling. We can see it today, in every direction you look.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Cosmic Microwave Background (CMB).jpeg"
+    ],
+    "query": "Cosmic Microwave Background (CMB)"
+   },
+   "headline": "The fog clears"
+  },
+  {
+   "text": "This is it. The oldest picture in existence: a map of that first light, called the cosmic microwave background. Satellites like WMAP and Planck mapped it across the whole sky.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "WMAP 2008.png"
+    ],
+    "query": "WMAP 2008"
+   },
+   "headline": "The oldest picture"
+  },
+  {
+   "text": "It was discovered by accident in nineteen sixty-five, by two engineers who couldn't get rid of a hiss in their antenna.",
+   "visual": {
+    "type": "card",
+    "big": "1965",
+    "label": "the hiss of the Big Bang"
+   }
+  },
+  {
+   "text": "Here's my first question for you. Did you know you can still see this glow? About one percent of the static on old analog TVs came from it. Tell us in the comments if you ever saw TV static.",
+   "visual": {
+    "type": "question",
+    "q": "Did you know you can still see the Big Bang's glow?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "The first three minutes",
+   "text": "We can't see past that wall with light. But physics lets us keep rewinding on paper.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Cosmic Microwave Background (CMB).jpeg"
+    ],
+    "query": "Cosmic Microwave Background (CMB)"
+   },
+   "headline": "Past the wall"
+  },
+  {
+   "text": "Rewind to the first three minutes. The whole universe is a nuclear furnace, hotter than the center of the Sun. In those minutes, the first atomic nuclei form: hydrogen and helium.",
+   "visual": {
+    "type": "card",
+    "big": "3 minutes",
+    "label": "to make the first elements"
+   }
+  },
+  {
+   "text": "The theory predicts that about a quarter of all ordinary matter should be helium. Measure the oldest stars and gas, and that's almost exactly what you find.",
+   "visual": {
+    "type": "card",
+    "big": "~25%",
+    "label": "helium, as predicted"
+   }
+  },
+  {
+   "text": "Those predictions match what we measure in the oldest gas clouds almost perfectly. That's one of the reasons scientists are so confident about the Big Bang.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ESO - The Carina Nebula (by).jpg"
+    ],
+    "query": "ESO - The Carina Nebula (by)"
+   },
+   "headline": "The numbers match"
+  },
+  {
+   "text": "Rewind to the first millionth of a second. Too hot for protons to exist. The universe is a soup of quarks and gluons, something particle colliders on Earth can recreate for a tiny instant.",
+   "visual": {
+    "type": "card",
+    "big": "1 millionth",
+    "label": "of a second"
+   }
+  },
+  {
+   "text": "Rewind further, to a tiny fraction of a second. Many scientists think the universe went through a sudden growth spurt, called inflation, doubling in size again and again, far faster than light.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Laniakea Supercluster (Cropped).png"
+    ],
+    "query": "Laniakea Supercluster (Cropped)"
+   },
+   "headline": "Inflation"
+  },
+  {
+   "text": "In less than a trillionth of a trillionth of a trillionth of a second, a region smaller than an atom may have grown bigger than a grapefruit.",
+   "visual": {
+    "type": "card",
+    "big": "Atom → grapefruit",
+    "label": "in a split second"
+   }
+  },
+  {
+   "chapter": "Where physics breaks",
+   "text": "And then we reach the end of the road: a moment called the Planck time. About ten to the minus forty-three seconds.",
+   "visual": {
+    "type": "card",
+    "big": "10^-43 s",
+    "label": "where physics breaks"
+   }
+  },
+  {
+   "text": "Here, gravity and quantum physics, our two best theories, give completely different answers. Einstein's equations predict infinite density. Infinite numbers usually mean the theory has broken.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Albert Einstein Head cleaned.jpg"
+    ],
+    "query": "Albert Einstein Head cleaned"
+   },
+   "headline": "Our theories break"
+  },
+  {
+   "text": "To go further, we'd need a theory of quantum gravity. Scientists have been searching for one for almost a hundred years. Nobody has found it yet.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Gravitational lensing in the galaxy cluster Abell 370 (captured by the Hubble Space Telescope).jpg"
+    ],
+    "query": "Gravitational lensing in the galaxy cluster Abell 370 (captured by the Hubble Space Telescope)"
+   },
+   "headline": "The missing theory"
+  },
+  {
+   "text": "Second question. If you could ask the universe one question about its beginning, what would it be? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "What would you ask the universe?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "Idea one: no before",
+   "text": "So, what came before? Here are the three big ideas. Idea one: nothing came before. Not because there was emptiness, but because time itself began at the Big Bang.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Cosmic Microwave Background (CMB).jpeg"
+    ],
+    "query": "Cosmic Microwave Background (CMB)"
+   },
+   "headline": "Time begins"
+  },
+  {
+   "text": "Stephen Hawking compared it to asking what is north of the North Pole. You can walk north for a long time, but at the pole, 'north' stops meaning anything.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Blue Marble Western Hemisphere.jpg"
+    ],
+    "query": "Blue Marble Western Hemisphere"
+   },
+   "headline": "North of the North Pole"
+  },
+  {
+   "text": "If he's right, the question 'what happened before?' is like asking what's north of the North Pole. It sounds sensible, but it has no answer.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Milky Way over Big Prairie (16631110890).jpg"
+    ],
+    "query": "Milky Way over Big Prairie (16631110890)"
+   },
+   "headline": "A broken question"
+  },
+  {
+   "chapter": "Idea two: a bounce",
+   "text": "Idea two: a bounce. Maybe an older universe collapsed, squeezing tighter and tighter, and then rebounded, becoming ours. Our Big Bang would be a Big Bounce.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Andromeda Galaxy (with h-alpha).jpg"
+    ],
+    "query": "Andromeda Galaxy (with h-alpha)"
+   },
+   "headline": "The Big Bounce"
+  },
+  {
+   "text": "The physicist Roger Penrose has an even wilder version: an endless chain of universes, each one's distant future becoming the next one's Big Bang.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hubble ultra deep field high rez edit1.jpg"
+    ],
+    "query": "Hubble ultra deep field high rez edit1"
+   },
+   "headline": "A chain of universes"
+  },
+  {
+   "chapter": "Idea three: bubbles",
+   "text": "Idea three: bubbles. In some versions of inflation, it never fully stops. Inflation keeps going forever, and every now and then, a bubble forms where it stops, and that bubble becomes a universe.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Laniakea Supercluster (Cropped).png"
+    ],
+    "query": "Laniakea Supercluster (Cropped)"
+   },
+   "headline": "Bubble universes"
+  },
+  {
+   "text": "Our whole universe would be one bubble, among countless others, each maybe with different laws of physics. We could never visit them, or even see them.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way).jpg"
+    ],
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)"
+   },
+   "headline": "One bubble of many"
+  },
+  {
+   "chapter": "Could we ever know?",
+   "text": "Could we ever find out which idea is right? Maybe. Inflation should have shaken space itself, leaving faint gravitational waves stamped into that oldest light.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "BICEP Telescope Camera Superconducting Circuit Chip (13586387733).jpg"
+    ],
+    "query": "BICEP Telescope Camera Superconducting Circuit Chip (13586387733)"
+   },
+   "headline": "Looking for ripples"
+  },
+  {
+   "text": "In twenty fourteen, a team announced they'd found them. The world celebrated. Months later, it turned out to be dust in our own galaxy.",
+   "visual": {
+    "type": "card",
+    "big": "2014",
+    "label": "a discovery that wasn't"
+   }
+  },
+  {
+   "text": "The search goes on, with new telescopes at the South Pole and in space. And detectors like LIGO, which already hear black holes colliding, may one day listen deeper.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "LIGO Hanford aerial 05.jpg"
+    ],
+    "query": "LIGO Hanford aerial 05"
+   },
+   "headline": "Still listening"
+  },
+  {
+   "chapter": "The verdict",
+   "text": "So why would you never find out what came before the Big Bang? Because every message from that time had to pass through the fog, the furnace, and the moment where physics breaks. Maybe nothing survived the trip.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Cosmic Microwave Background (CMB).jpeg"
+    ],
+    "query": "Cosmic Microwave Background (CMB)"
+   },
+   "headline": "The verdict"
+  },
+  {
+   "text": "Or maybe the question has no answer, because there was no 'before'. That might be the hardest idea in science to digest. But it might be true.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hubble ultra deep field high rez edit1.jpg"
+    ],
+    "query": "Hubble ultra deep field high rez edit1"
+   },
+   "headline": "Maybe no 'before'"
+  },
+  {
+   "text": "My last question. Which idea do you believe: no before, a bounce, or a bubble? And which impossible question should we try next? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "No before, a bounce, or a bubble?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "text": "If this one bent your brain a little, give it a like, and share it with someone who asks big questions. Subscribe for more in this series. And tell us in the comments which question we should try to answer next. See you there.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Milky Way over Big Prairie (16631110890).jpg"
+    ],
+    "query": "Milky Way night sky",
+    "big": "THANKS FOR WATCHING"
+   }
+  }
+ ]
+}

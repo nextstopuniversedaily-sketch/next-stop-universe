@@ -1,0 +1,103 @@
+{
+ "number": 168,
+ "title": "The Falling Moon",
+ "subtitle": "Why Doesn't the Moon Fall Down?",
+ "next_stop": "The Hottest Places",
+ "yt_title": "Why Doesn't the Moon Fall Down? 🌕 #shorts",
+ "description": "Why Doesn't the Moon Fall Down?\n\nIt does. The Moon is falling toward Earth all the time, but it moves sideways so fast that it keeps missing. That's what an orbit is.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#moon #gravity #space #astronomy #shorts #science",
+ "tags": [
+  "why doesnt the moon fall",
+  "orbit",
+  "gravity",
+  "isaac newton",
+  "moon",
+  "physics",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "If gravity pulls everything down, why doesn't the Moon fall on us?",
+   "visual": {
+    "type": "title",
+    "query": "Earth-Moon-edit3",
+    "wiki": [
+     "Moon"
+    ],
+    "commons": [
+     "Earth-Moon-edit3"
+    ]
+   }
+  },
+  {
+   "text": "Here's the answer nobody tells you: it is falling. Right now.",
+   "visual": {
+    "type": "image",
+    "query": "Earth, Moon and Lunar Module, AS11-44-6643",
+    "commons": [
+     "Earth, Moon and Lunar Module, AS11-44-6643"
+    ]
+   },
+   "headline": "It IS falling"
+  },
+  {
+   "text": "The Moon is also racing sideways at about a kilometer every second.",
+   "visual": {
+    "type": "card",
+    "big": "1 km/s",
+    "label": "sideways"
+   }
+  },
+  {
+   "text": "So while it falls toward us, it moves so far sideways that it keeps missing Earth. Over and over.",
+   "visual": {
+    "type": "image",
+    "query": "Earthset (art002e009288)",
+    "commons": [
+     "Earthset (art002e009288)"
+    ]
+   },
+   "headline": "Always missing"
+  },
+  {
+   "text": "Isaac Newton figured this out: a cannonball fired fast enough would fall around the Earth forever. That's an orbit.",
+   "visual": {
+    "type": "image",
+    "query": "Newton's cannonball",
+    "wiki": [
+     "Newton's cannonball"
+    ]
+   },
+   "headline": "Newton's cannonball"
+  },
+  {
+   "text": "The space station does it too. Astronauts float because they're falling all the time, together with the station.",
+   "visual": {
+    "type": "image",
+    "query": "Good Morning From the International Space Station",
+    "commons": [
+     "Good Morning From the International Space Station"
+    ]
+   },
+   "headline": "Astronauts are falling"
+  },
+  {
+   "text": "Next stop: The Hottest Places. Did you know orbit just means falling and missing? Tell me in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Earth-Moon-edit3",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "Earth-Moon-edit3"
+    ]
+   }
+  }
+ ]
+}

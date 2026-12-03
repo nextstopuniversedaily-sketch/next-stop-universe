@@ -1,0 +1,99 @@
+{
+ "number": 156,
+ "title": "Outside the Universe",
+ "subtitle": "What's Outside the Universe?",
+ "next_stop": "The Biggest Stars",
+ "yt_title": "What's Outside the Universe? 🌌 #shorts",
+ "description": "What's Outside the Universe?\n\nA simple question with a mind-bending answer: there may be no 'outside' at all. What we can see, what lies beyond it, and why the universe may have no edge.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#universe #space #mindblown #astronomy #shorts #science",
+ "tags": [
+  "outside the universe",
+  "edge of the universe",
+  "observable universe",
+  "cosmology",
+  "mind blowing space",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "What's outside the universe? It's the simplest question in science, and the answer breaks your brain.",
+   "visual": {
+    "type": "title",
+    "query": "Hubble ultra deep field high rez edit1",
+    "wiki": [
+     "Observable universe"
+    ],
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   }
+  },
+  {
+   "text": "First, what we can see. Light has had thirteen point eight billion years to travel, so there's a limit to how far we can look.",
+   "visual": {
+    "type": "image",
+    "query": "Hubble ultra deep field high rez edit1",
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   },
+   "headline": "What we can see"
+  },
+  {
+   "text": "Because space kept stretching, that visible bubble is now about ninety-three billion light-years wide.",
+   "visual": {
+    "type": "card",
+    "big": "93 billion",
+    "label": "light-years across"
+   }
+  },
+  {
+   "text": "But that's only the part we can see. Beyond it, there's almost certainly more universe. Just more galaxies, forever out of sight.",
+   "visual": {
+    "type": "image",
+    "query": "Laniakea Supercluster (Cropped)",
+    "commons": [
+     "Laniakea Supercluster (Cropped)"
+    ]
+   },
+   "headline": "More beyond the edge"
+  },
+  {
+   "text": "And here's the hard part. The universe may not be inside anything. There may be no outside at all.",
+   "visual": {
+    "type": "image",
+    "query": "Cosmic Microwave Background (CMB)",
+    "commons": [
+     "Cosmic Microwave Background (CMB)"
+    ]
+   },
+   "headline": "No outside"
+  },
+  {
+   "text": "Think of an ant on a balloon. It can walk forever and never find an edge. Space might work the same way, or simply go on forever.",
+   "visual": {
+    "type": "card",
+    "big": "No edge",
+    "label": "just more space"
+   }
+  },
+  {
+   "text": "Next stop: The Biggest Stars. So what do you think is out there? Tell me in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}

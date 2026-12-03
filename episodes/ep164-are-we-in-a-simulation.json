@@ -1,0 +1,97 @@
+{
+ "number": 164,
+ "title": "The Simulation",
+ "subtitle": "Could You Be Living in a Simulation?",
+ "next_stop": "The Smell of Space",
+ "yt_title": "Could You Be Living in a Simulation? 🖥️ #shorts",
+ "description": "Could You Be Living in a Simulation?\n\nIn 2003 philosopher Nick Bostrom argued that if civilizations can run realistic simulations, simulated minds could vastly outnumber real ones. Nobody has found a way to test it yet.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#simulation #universe #mindblown #astronomy #shorts #science",
+ "tags": [
+  "simulation theory",
+  "simulation hypothesis",
+  "nick bostrom",
+  "are we in a simulation",
+  "philosophy",
+  "mind blowing space",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "How would you know if you were living in a computer simulation? You might not.",
+   "visual": {
+    "type": "title",
+    "query": "Hubble ultra deep field high rez edit1",
+    "wiki": [
+     "Simulation hypothesis"
+    ],
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   }
+  },
+  {
+   "text": "In 2003, the philosopher Nick Bostrom made an argument that still bothers scientists.",
+   "visual": {
+    "type": "card",
+    "big": "2003",
+    "label": "the simulation argument"
+   }
+  },
+  {
+   "text": "If a future civilization could simulate whole worlds, full of conscious people, it might run millions of them.",
+   "visual": {
+    "type": "image",
+    "query": "Laniakea Supercluster (Cropped)",
+    "commons": [
+     "Laniakea Supercluster (Cropped)"
+    ]
+   },
+   "headline": "Millions of worlds"
+  },
+  {
+   "text": "Then simulated people would vastly outnumber real ones. And the odds that you're one of the real ones would be tiny.",
+   "visual": {
+    "type": "card",
+    "big": "1 in millions",
+    "label": "chance you're 'real'?"
+   }
+  },
+  {
+   "text": "Some point to clues: the universe runs on clean mathematical rules, and nothing can go faster than light, a bit like a speed limit in a computer.",
+   "visual": {
+    "type": "image",
+    "query": "Cosmic Microwave Background (CMB)",
+    "commons": [
+     "Cosmic Microwave Background (CMB)"
+    ]
+   },
+   "headline": "Clues?"
+  },
+  {
+   "text": "But so far, nobody has found a way to test it. It's an idea, not a discovery.",
+   "visual": {
+    "type": "card",
+    "big": "?",
+    "label": "untested"
+   }
+  },
+  {
+   "text": "Next stop: The Smell of Space. Real or simulated? Vote in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}

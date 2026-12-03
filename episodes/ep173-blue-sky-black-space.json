@@ -1,0 +1,105 @@
+{
+ "number": 173,
+ "title": "Blue Sky, Black Space",
+ "subtitle": "Why Is the Sky Blue but Space Black?",
+ "next_stop": "Why Is Space Dark?",
+ "yt_title": "Why Is the Sky Blue but Space Black? 🌅 #shorts",
+ "description": "Why Is the Sky Blue but Space Black?\n\nAir scatters blue sunlight across the sky; space has no air to scatter it, so it looks black even in full sunlight. On Mars, sunsets turn blue.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#sky #space #science #astronomy #shorts #science",
+ "tags": [
+  "why is the sky blue",
+  "why is space black",
+  "rayleigh scattering",
+  "mars sunset",
+  "sky color",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "The Sun is shining in space too. So why is the sky blue, but space is black?",
+   "visual": {
+    "type": "title",
+    "query": "ISS043-E-143486 - View of Earth",
+    "wiki": [
+     "Diffuse sky radiation"
+    ],
+    "commons": [
+     "ISS043-E-143486 - View of Earth"
+    ]
+   }
+  },
+  {
+   "text": "Sunlight looks white, but it's really every color mixed together.",
+   "visual": {
+    "type": "image",
+    "query": "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819",
+    "commons": [
+     "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819"
+    ]
+   },
+   "headline": "White = every color"
+  },
+  {
+   "text": "When it hits our air, tiny molecules bounce the blue light around much more than the red. So blue comes at you from every direction.",
+   "visual": {
+    "type": "image",
+    "query": "ISS-20 Thunderstorms on the Brazilian Horizon",
+    "commons": [
+     "ISS-20 Thunderstorms on the Brazilian Horizon"
+    ]
+   },
+   "headline": "Air scatters blue"
+  },
+  {
+   "text": "In space, there's no air to bounce the light. So even in full sunlight, the sky is black.",
+   "visual": {
+    "type": "image",
+    "query": "Good Morning From the International Space Station",
+    "commons": [
+     "Good Morning From the International Space Station"
+    ]
+   },
+   "headline": "No air, no blue"
+  },
+  {
+   "text": "On the Moon, astronauts saw a black sky at noon.",
+   "visual": {
+    "type": "image",
+    "query": "Earth, Moon and Lunar Module, AS11-44-6643",
+    "commons": [
+     "Earth, Moon and Lunar Module, AS11-44-6643"
+    ]
+   },
+   "headline": "Black sky at noon"
+  },
+  {
+   "text": "And on Mars, it's reversed: the dusty sky is orange in the day, and sunsets turn blue.",
+   "visual": {
+    "type": "image",
+    "query": "MarsSunset",
+    "commons": [
+     "MarsSunset"
+    ]
+   },
+   "headline": "Blue sunsets on Mars"
+  },
+  {
+   "text": "Next stop: Why Is Space Dark?. Which would you rather see: a blue sunset on Mars, or a black sky at noon? Comment below, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "MarsSunset",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "MarsSunset"
+    ]
+   }
+  }
+ ]
+}

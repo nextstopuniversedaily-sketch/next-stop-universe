@@ -1,0 +1,104 @@
+{
+ "number": 170,
+ "title": "Grain of Sand",
+ "subtitle": "If the Sun Were a Grain of Sand, How Far Is the Next Star?",
+ "next_stop": "The Diamond Star",
+ "yt_title": "If the Sun Were a Grain of Sand, How Far Is the Next Star? ⏳ #shorts",
+ "description": "If the Sun Were a Grain of Sand, How Far Is the Next Star?\n\nShrink the Sun to a 1 mm grain of sand: Earth is a speck 11 cm away, and the nearest star is another grain about 29 km away.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#space #scale #universe #astronomy #shorts #science",
+ "tags": [
+  "scale of the universe",
+  "space is empty",
+  "proxima centauri",
+  "solar system scale",
+  "space facts",
+  "mind blowing space",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "If the Sun were a grain of sand, how far away would the next star be?",
+   "visual": {
+    "type": "title",
+    "query": "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819",
+    "wiki": [
+     "Sun"
+    ],
+    "commons": [
+     "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819"
+    ]
+   }
+  },
+  {
+   "text": "Let's shrink the Sun to a grain of sand, one millimeter wide.",
+   "visual": {
+    "type": "card",
+    "big": "1 mm",
+    "label": "the Sun"
+   }
+  },
+  {
+   "text": "Earth would be a speck of dust you can barely see, about eleven centimeters away.",
+   "visual": {
+    "type": "card",
+    "big": "11 cm",
+    "label": "to Earth"
+   }
+  },
+  {
+   "text": "Neptune, the last planet, would be about three meters away.",
+   "visual": {
+    "type": "card",
+    "big": "3 m",
+    "label": "to Neptune"
+   }
+  },
+  {
+   "text": "And the nearest star, another grain of sand, would be about twenty-nine kilometers away.",
+   "visual": {
+    "type": "card",
+    "big": "29 km",
+    "label": "to the nearest star"
+   }
+  },
+  {
+   "text": "Between them: nothing. Twenty-nine kilometers of almost perfect emptiness.",
+   "visual": {
+    "type": "image",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   },
+   "headline": "Almost nothing"
+  },
+  {
+   "text": "That's what space really is. Mostly empty, with tiny grains, unimaginably far apart.",
+   "visual": {
+    "type": "image",
+    "query": "Hubble ultra deep field high rez edit1",
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   },
+   "headline": "Mostly empty"
+  },
+  {
+   "text": "Next stop: The Diamond Star. Did you think stars were closer than this? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}

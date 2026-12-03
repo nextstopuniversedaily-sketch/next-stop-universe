@@ -1,0 +1,100 @@
+{
+ "number": 160,
+ "title": "Nothing",
+ "subtitle": "Is Empty Space Really Empty?",
+ "next_stop": "How the Sun Will Die",
+ "yt_title": "Is Empty Space Really Empty? 🫥 #shorts",
+ "description": "Is Empty Space Really Empty?\n\nTake away every atom and every bit of light, and empty space still isn't empty: it fizzes with energy. In 1997 a lab experiment measured the push of 'nothing'.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#physics #space #mindblown #astronomy #shorts #science",
+ "tags": [
+  "what is nothing",
+  "quantum vacuum",
+  "casimir effect",
+  "empty space",
+  "dark energy",
+  "mind blowing space",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "If you took away every atom, every bit of light, everything, what would be left?",
+   "visual": {
+    "type": "title",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "wiki": [
+     "Vacuum"
+    ],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  },
+  {
+   "text": "You'd think: nothing. Perfectly empty space. But physics says empty space isn't empty.",
+   "visual": {
+    "type": "image",
+    "query": "Hubble ultra deep field high rez edit1",
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   },
+   "headline": "Not empty"
+  },
+  {
+   "text": "Even a perfect vacuum fizzes with tiny bursts of energy, flickering in and out of existence.",
+   "visual": {
+    "type": "image",
+    "query": "Abell 1689",
+    "commons": [
+     "Abell 1689"
+    ]
+   },
+   "headline": "Fizzing with energy"
+  },
+  {
+   "text": "In 1997, scientists measured it. Two metal plates in a vacuum were pushed together by 'nothing'. It's called the Casimir effect.",
+   "visual": {
+    "type": "card",
+    "big": "1997",
+    "label": "'nothing' pushed back"
+   }
+  },
+  {
+   "text": "And empty space seems to carry its own energy, which is pushing the universe apart faster and faster. We call it dark energy.",
+   "visual": {
+    "type": "image",
+    "query": "Laniakea Supercluster (Cropped)",
+    "commons": [
+     "Laniakea Supercluster (Cropped)"
+    ]
+   },
+   "headline": "Dark energy"
+  },
+  {
+   "text": "So true nothing may not exist anywhere. Not even in the emptiest corner of space.",
+   "visual": {
+    "type": "card",
+    "big": "0",
+    "label": "real nothing"
+   }
+  },
+  {
+   "text": "Next stop: How the Sun Will Die. Does 'nothing' make your head hurt too? Tell me in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}

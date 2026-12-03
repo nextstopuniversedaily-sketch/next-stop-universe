@@ -1,0 +1,100 @@
+{
+ "number": 159,
+ "title": "Infinite?",
+ "subtitle": "Does the Universe Go On Forever?",
+ "next_stop": "Stars and Sand",
+ "yt_title": "Does the Universe Go On Forever? ♾️ #shorts",
+ "description": "Does the Universe Go On Forever?\n\nMeasurements show space is almost perfectly flat, which means the universe is either infinite or far, far bigger than the part we can see.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#universe #infinity #space #astronomy #shorts #science",
+ "tags": [
+  "infinite universe",
+  "is the universe infinite",
+  "flat universe",
+  "planck",
+  "cosmology",
+  "mind blowing space",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Does the universe go on forever? Scientists measured it, and the answer is scary either way.",
+   "visual": {
+    "type": "title",
+    "query": "Hubble ultra deep field high rez edit1",
+    "wiki": [
+     "Shape of the universe"
+    ],
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   }
+  },
+  {
+   "text": "Space can be curved, like a ball, or flat, like a sheet of paper that never ends.",
+   "visual": {
+    "type": "image",
+    "query": "Cosmic Microwave Background (CMB)",
+    "commons": [
+     "Cosmic Microwave Background (CMB)"
+    ]
+   },
+   "headline": "Curved or flat?"
+  },
+  {
+   "text": "Satellites measured the oldest light in the universe. Space came out flat, to within a fraction of a percent.",
+   "visual": {
+    "type": "card",
+    "big": "Flat",
+    "label": "within a fraction of a percent"
+   }
+  },
+  {
+   "text": "Flat space might mean the universe really is infinite. Galaxies, forever, in every direction.",
+   "visual": {
+    "type": "image",
+    "query": "Laniakea Supercluster (Cropped)",
+    "commons": [
+     "Laniakea Supercluster (Cropped)"
+    ]
+   },
+   "headline": "Galaxies forever?"
+  },
+  {
+   "text": "Or it's finite, but so huge that the part we can see is a tiny speck of it.",
+   "visual": {
+    "type": "image",
+    "query": "Hubble ultra deep field",
+    "commons": [
+     "Hubble ultra deep field"
+    ]
+   },
+   "headline": "Or unimaginably huge"
+  },
+  {
+   "text": "Either way, almost all of the universe is somewhere you will never see.",
+   "visual": {
+    "type": "card",
+    "big": "Never",
+    "label": "seen by anyone"
+   }
+  },
+  {
+   "text": "Next stop: Stars and Sand. Infinite or not infinite? Pick one in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}

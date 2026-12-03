@@ -1,0 +1,473 @@
+{
+ "slug": "never-meet-another-you",
+ "series": "Why You'd Never",
+ "kicker": "WHY YOU'D NEVER...",
+ "title": "Why You'd Never Meet Another You (Even If There Is One)",
+ "screen_title": "Why You'd Never Meet Another You",
+ "subtitle": "Infinite space, bubble universes and many worlds",
+ "yt_title": "Is There Another You in the Universe? (Why You'd Never Meet Them)",
+ "intro": "Somewhere out there, could there be another you, watching this exact video? We start with how big the universe really is, then follow four serious scientific ideas that say there might be copies of you: infinite space, bubble universes, many worlds and simulations. Stay to the end to find out why, even if they exist, you could never meet them.",
+ "questions": [
+  "Do you think the universe is infinite?",
+  "If you met another you, what would you ask first?",
+  "Which impossible question should we try next?"
+ ],
+ "hashtags": "#multiverse #universe #space #science #mindblown",
+ "tags": [
+  "another you",
+  "parallel universe",
+  "multiverse",
+  "is the universe infinite",
+  "many worlds",
+  "max tegmark",
+  "bubble universes",
+  "simulation theory",
+  "doppelganger universe",
+  "why you'd never",
+  "space documentary",
+  "space facts",
+  "science explained",
+  "astronomy for beginners",
+  "space",
+  "universe",
+  "astronomy",
+  "nasa",
+  "next stop universe"
+ ],
+ "thumbnail": {
+  "files": [
+   "Hubble ultra deep field high rez edit1.jpg"
+  ],
+  "query": "Hubble Ultra Deep Field",
+  "white": "ANOTHER",
+  "accent": "YOU..",
+  "astronaut": [
+   0.82,
+   0.74
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "astronaut_size": 64
+ },
+ "segments": [
+  {
+   "chapter": "Another you",
+   "text": "Somewhere in the universe, there could be a planet exactly like Earth, with a person exactly like you, wearing what you're wearing, watching this same video, about to hear this same sentence. That's not science fiction. It's a serious idea in physics.",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Hubble ultra deep field high rez edit1.jpg"
+    ],
+    "query": "Hubble Ultra Deep Field"
+   }
+  },
+  {
+   "text": "Welcome to Next Stop: Universe. If you enjoy calm, easy-to-follow journeys through space, tap subscribe. Today, we go looking for another you. So, let's go.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Good Morning From the International Space Station.jpg"
+    ],
+    "query": "Good Morning From the International Space Station"
+   },
+   "subscribe": true
+  },
+  {
+   "text": "To understand how this could be true, we first need to understand how big the universe really is. And stay to the end, because even if another you exists, there's a reason you could never meet.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Laniakea Supercluster (Cropped).png"
+    ],
+    "query": "Laniakea Supercluster (Cropped)"
+   },
+   "headline": "How big is it?"
+  },
+  {
+   "chapter": "How big is the universe?",
+   "text": "Start with this. Every dot of light in this picture is a galaxy, not a star. And this patch of sky is smaller than a grain of sand held at arm's length.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hubble ultra deep field high rez edit1.jpg"
+    ],
+    "query": "Hubble ultra deep field high rez edit1"
+   },
+   "headline": "Every dot is a galaxy"
+  },
+  {
+   "text": "Scientists estimate the visible universe holds hundreds of billions to trillions of galaxies.",
+   "visual": {
+    "type": "card",
+    "big": "Trillions?",
+    "label": "of galaxies we can see"
+   }
+  },
+  {
+   "text": "The part we can see is about ninety-three billion light-years across. But that's only the part whose light has had time to reach us.",
+   "visual": {
+    "type": "card",
+    "big": "93 billion",
+    "label": "light-years across"
+   }
+  },
+  {
+   "text": "Beyond that horizon, the universe almost certainly continues. How far? Nobody knows. It might be huge but finite. Or it might never end.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Cosmic Microwave Background (CMB).jpeg"
+    ],
+    "query": "Cosmic Microwave Background (CMB)"
+   },
+   "headline": "Beyond the horizon"
+  },
+  {
+   "text": "Measurements of the oldest light show that space is almost perfectly flat. That's what you'd expect if the universe is infinite, or unimaginably huge.",
+   "visual": {
+    "type": "card",
+    "big": "Flat",
+    "label": "to within a fraction of a percent"
+   }
+  },
+  {
+   "text": "Here's my first question. Do you think the universe is infinite? Yes or no in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Is the universe infinite?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "Billions of Earths",
+   "text": "Let's start closer to home. Our galaxy alone may hold billions of planets about the size of Earth, at the right distance from their stars for liquid water.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Milky Way over Big Prairie (16631110890).jpg"
+    ],
+    "query": "Milky Way over Big Prairie (16631110890)"
+   },
+   "headline": "Billions of Earth-sized planets"
+  },
+  {
+   "text": "And there are hundreds of billions of galaxies like ours. So, Earth-like worlds are probably common. But a world with the same continents, the same history, and the same you? That needs something much bigger.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Stephan's Quintet Hubble 2009.full.jpg"
+    ],
+    "query": "Stephan's Quintet Hubble 2009.full"
+   },
+   "headline": "Common, but not copies"
+  },
+  {
+   "text": "Even here on Earth, people sometimes find strangers who look exactly like them. Scientists studying look-alikes found that many share pieces of their DNA, by pure chance.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earth's City Lights by DMSP, 1994-1995 (large).jpg"
+    ],
+    "query": "Earth's City Lights by DMSP, 1994-1995 (large)"
+   },
+   "headline": "Look-alikes on Earth"
+  },
+  {
+   "chapter": "Idea one: infinite space",
+   "text": "Now, idea one: infinite space. Here's the logic, and it's surprisingly simple.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way).jpg"
+    ],
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)"
+   },
+   "headline": "Infinite space"
+  },
+  {
+   "text": "You are made of atoms, arranged in a very particular way. There's an enormous number of ways atoms can be arranged in a region the size of a person. Enormous, but not infinite.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg"
+    ],
+    "query": "Pillars of creation 2014 HST WFC3-UVIS full-res denoised"
+   },
+   "headline": "A finite number of patterns"
+  },
+  {
+   "text": "If space goes on forever, and matter is spread out roughly evenly, then every possible arrangement must happen somewhere. Not once. Infinitely many times.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Stephan's Quintet Hubble 2009.full.jpg"
+    ],
+    "query": "Stephan's Quintet Hubble 2009.full"
+   },
+   "headline": "Everything happens"
+  },
+  {
+   "text": "Including the arrangement that is you. And versions of you that are slightly different: one that chose a different job, one with a different name.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Andromeda Galaxy (with h-alpha).jpg"
+    ],
+    "query": "Andromeda Galaxy (with h-alpha)"
+   },
+   "headline": "Copies of you"
+  },
+  {
+   "text": "Physicist Max Tegmark estimated the nearest identical copy of you would be about ten to the power of ten to the power of twenty-eight meters away.",
+   "visual": {
+    "type": "card",
+    "big": "10^(10^28) m",
+    "label": "to the nearest 'you'"
+   }
+  },
+  {
+   "text": "That number has about as many digits as there are atoms in your whole body. You could never write it out.",
+   "visual": {
+    "type": "card",
+    "big": "Unwritable",
+    "label": "as many digits as atoms in you"
+   }
+  },
+  {
+   "text": "And if you want a copy of our entire visible universe, every galaxy exactly the same, Tegmark estimated it would be about ten to the power of ten to the power of one hundred and eighteen meters away.",
+   "visual": {
+    "type": "card",
+    "big": "10^(10^118) m",
+    "label": "to a copy of everything"
+   }
+  },
+  {
+   "text": "Here's the part that's hard to digest: these copies wouldn't be in another dimension. They'd be in our own space. Just unimaginably far away, in a straight line.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hubble ultra deep field high rez edit1.jpg"
+    ],
+    "query": "Hubble ultra deep field high rez edit1"
+   },
+   "headline": "In our own space"
+  },
+  {
+   "chapter": "Idea two: bubble universes",
+   "text": "Idea two: bubble universes. Remember inflation, the split second when the early universe grew faster than light? Some versions of it never stop.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Laniakea Supercluster (Cropped).png"
+    ],
+    "query": "Laniakea Supercluster (Cropped)"
+   },
+   "headline": "Eternal inflation"
+  },
+  {
+   "text": "Inflation keeps going forever, and here and there, it stops, forming a bubble. Our whole universe would be one of those bubbles.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ESO - The Carina Nebula (by).jpg"
+    ],
+    "query": "ESO - The Carina Nebula (by)"
+   },
+   "headline": "We live in a bubble"
+  },
+  {
+   "text": "Other bubbles might have different laws of physics. Stronger gravity. Different particles. Some might have no stars at all. And some might have another you.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Coma Cluster (noirlab2420a).jpg"
+    ],
+    "query": "Coma Cluster (noirlab2420a)"
+   },
+   "headline": "Different laws of physics"
+  },
+  {
+   "chapter": "Idea three: many worlds",
+   "text": "Idea three comes from the physics of the very small. Quantum mechanics says particles can be in several states at once, until they're measured.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Leptonic event in Gargamelle bubble chamber.jpg"
+    ],
+    "query": "Leptonic event in Gargamelle bubble chamber"
+   },
+   "headline": "Quantum weirdness"
+  },
+  {
+   "text": "In nineteen fifty-seven, a young physicist named Hugh Everett suggested that every possible outcome really happens, each in its own branch of reality.",
+   "visual": {
+    "type": "card",
+    "big": "1957",
+    "label": "the many-worlds idea"
+   }
+  },
+  {
+   "text": "If he was right, the universe is constantly splitting. Every time you make a choice, there's a version of you that chose the other way. It's controversial, but many physicists take it seriously.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hubble ultra deep field high rez edit1.jpg"
+    ],
+    "query": "Hubble ultra deep field high rez edit1"
+   },
+   "headline": "Every choice splits"
+  },
+  {
+   "text": "Second question. If you met another you, what would you ask them first? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "What would you ask the other you?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "Idea four: simulations",
+   "text": "Idea four is the strangest. If a future civilization could simulate entire worlds, it might run many copies, with many versions of you inside.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earth's City Lights by DMSP, 1994-1995 (large).jpg"
+    ],
+    "query": "Earth's City Lights by DMSP, 1994-1995 (large)"
+   },
+   "headline": "Simulated copies"
+  },
+  {
+   "text": "The philosopher Nick Bostrom argued this in two thousand three. Nobody has found a way to test it.",
+   "visual": {
+    "type": "card",
+    "big": "2003",
+    "label": "the simulation argument"
+   }
+  },
+  {
+   "chapter": "Would it really be you?",
+   "text": "Before we look for a way to meet them, there's a deeper question. Would another you really be you?",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Andromeda Galaxy (with h-alpha).jpg"
+    ],
+    "query": "Andromeda Galaxy (with h-alpha)"
+   },
+   "headline": "Would it be you?"
+  },
+  {
+   "text": "It would have your memories, your laugh, your favourite food. But it wouldn't be sitting where you're sitting. It would live its own life from this moment on.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg"
+    ],
+    "query": "Pillars of creation 2014 HST WFC3-UVIS full-res denoised"
+   },
+   "headline": "Same memories, different life"
+  },
+  {
+   "text": "Philosophers have argued about this for centuries. If two people are identical in every way, are they one person or two? Science can't settle it. It might be a question only you can answer.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way).jpg"
+    ],
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)"
+   },
+   "headline": "One person, or two?"
+  },
+  {
+   "chapter": "Why you'd never meet them",
+   "text": "So could you ever meet another you? Here's the problem. In idea one, the copy is so far away that its light will never reach us. The expansion of the universe carries it away faster than light could ever cross the gap.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Laniakea Supercluster (Cropped).png"
+    ],
+    "query": "Laniakea Supercluster (Cropped)"
+   },
+   "headline": "Too far away"
+  },
+  {
+   "text": "In idea two, other bubbles are cut off from ours forever. The space between bubbles keeps inflating.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ESO - The Carina Nebula (by).jpg"
+    ],
+    "query": "ESO - The Carina Nebula (by)"
+   },
+   "headline": "Cut off forever"
+  },
+  {
+   "text": "In idea three, the branches never interact again. The other you is real, but completely unreachable.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Leptonic event in Gargamelle bubble chamber.jpg"
+    ],
+    "query": "Leptonic event in Gargamelle bubble chamber"
+   },
+   "headline": "Unreachable branches"
+  },
+  {
+   "text": "And in idea four, you'd be inside the same computer, but with no way to look outside it.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earth's City Lights by DMSP, 1994-1995 (large).jpg"
+    ],
+    "query": "Earth's City Lights by DMSP, 1994-1995 (large)"
+   },
+   "headline": "No way out"
+  },
+  {
+   "chapter": "The verdict",
+   "text": "So why would you never meet another you? Because every version of the idea that gives you a copy also puts an uncrossable wall between you. Distance, inflation, or reality itself.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way).jpg"
+    ],
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)"
+   },
+   "headline": "The verdict"
+  },
+  {
+   "text": "Which means that in the only universe you'll ever see, there's exactly one you. Rare, unrepeatable, and very, very lucky to exist at all.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Earth seen from Apollo 17.jpg"
+    ],
+    "query": "The Earth seen from Apollo 17"
+   },
+   "headline": "Only one you"
+  },
+  {
+   "text": "My last question. Which impossible question should we try to answer next? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Which question should we try next?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "text": "If this one bent your brain a little, give it a like, and share it with someone who asks big questions. Subscribe for more in this series. And tell us in the comments which question we should try to answer next. See you there.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Milky Way over Big Prairie (16631110890).jpg"
+    ],
+    "query": "Milky Way night sky",
+    "big": "THANKS FOR WATCHING"
+   }
+  }
+ ]
+}

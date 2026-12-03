@@ -1,0 +1,100 @@
+{
+ "number": 158,
+ "title": "The Center",
+ "subtitle": "Where Is the Center of the Universe?",
+ "next_stop": "Diamond Rain",
+ "yt_title": "Where Is the Center of the Universe? 🎯 #shorts",
+ "description": "Where Is the Center of the Universe?\n\nEvery galaxy sees the others rushing away, so everyone looks like the center. In a sense, the center of the universe is everywhere, including where you're sitting.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#universe #space #science #astronomy #shorts #science",
+ "tags": [
+  "center of the universe",
+  "expanding universe",
+  "big bang",
+  "hubble",
+  "cosmology",
+  "mind blowing space",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Where is the center of the universe? You might be sitting in it.",
+   "visual": {
+    "type": "title",
+    "query": "Hubble ultra deep field high rez edit1",
+    "wiki": [
+     "Expansion of the universe"
+    ],
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   }
+  },
+  {
+   "text": "In 1929, Edwin Hubble found that almost every galaxy is moving away from us. The farther they are, the faster they go.",
+   "visual": {
+    "type": "image",
+    "query": "Coma Cluster (noirlab2420a)",
+    "commons": [
+     "Coma Cluster (noirlab2420a)"
+    ]
+   },
+   "headline": "Everything moves away"
+  },
+  {
+   "text": "So are we the center? No. Every galaxy sees exactly the same thing.",
+   "visual": {
+    "type": "image",
+    "query": "Stephan's Quintet Hubble 2009.full",
+    "commons": [
+     "Stephan's Quintet Hubble 2009.full"
+    ]
+   },
+   "headline": "Not special"
+  },
+  {
+   "text": "Picture raisin bread rising in an oven. Every raisin sees every other raisin moving away. None of them is the middle.",
+   "visual": {
+    "type": "card",
+    "big": "Raisin bread",
+    "label": "every raisin moves apart"
+   }
+  },
+  {
+   "text": "The Big Bang didn't happen at one spot. It happened everywhere at once, including the spot where you are right now.",
+   "visual": {
+    "type": "image",
+    "query": "Cosmic Microwave Background (CMB)",
+    "commons": [
+     "Cosmic Microwave Background (CMB)"
+    ]
+   },
+   "headline": "It happened everywhere"
+  },
+  {
+   "text": "So there's no center. Or, if you like, the center is everywhere.",
+   "visual": {
+    "type": "card",
+    "big": "Everywhere",
+    "label": "is the center"
+   }
+  },
+  {
+   "text": "Next stop: Diamond Rain. Does that make you feel big or small? Tell me in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}

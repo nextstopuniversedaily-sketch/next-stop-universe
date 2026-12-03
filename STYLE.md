@@ -5,6 +5,7 @@
 - Next: "One Teaspoon Weighs a Billion Tons" (541), "Leaving Earth: What You'd Feel…" (412), "What If You Fell Into a Black Hole?" (344, 76% watched).
 - Winning ingredients: (1) an unbelievable number or a "what would happen to YOU" scenario, (2) 45–60 seconds, (3) a debate question at the end ("Would you want them to answer? Yes or no").
 - Long videos get almost no views yet (5–46 each): a new channel's long videos need subscribers first, and those come from Shorts. Shorts are the growth engine.
+- Dec 2026 format: "easy to ask, hard to digest" — a question a child could ask (What's outside the universe? What was before the Big Bang? Is there another you?) with an answer that bends the mind. These are the biggest space Shorts on YouTube. Mix them in with the what-ifs and mysteries.
 - Topics to favour: aliens & first contact, mysteries nobody has solved, "what if" disasters (Sun disappears, Earth stops), body-in-space ("what happens if you cry in space"), extreme planets (hotter than a star, glass rain), insane numbers.
 
 Based on what worked: Ep 11 "What If You Fell Into a Black Hole?" reached 300 views with a ~78% average watch rate.

@@ -1,0 +1,467 @@
+{
+ "slug": "never-fall-through-earth",
+ "series": "Why You'd Never",
+ "kicker": "WHY YOU'D NEVER...",
+ "title": "Why You'd Never Survive Falling Through the Earth",
+ "screen_title": "Why You'd Never Survive Falling Through the Earth",
+ "subtitle": "A 12,700 km drop through the center of our planet",
+ "yt_title": "What If You Fell Through the Earth? (Why You'd Never Survive)",
+ "intro": "What would happen if you dug a hole straight through the Earth and jumped in? We drop through the crust, the mantle, an ocean of liquid iron and a core as hot as the surface of the Sun, and work out how long the fall would take, and where you'd come out. Stay to the end for the surprising place you'd most likely pop out.",
+ "questions": [
+  "How deep do you think humans have ever dug?",
+  "Where would you come out on the other side of the world?",
+  "Which impossible question should we try next?"
+ ],
+ "hashtags": "#earth #whatif #science #space #physics",
+ "tags": [
+  "fall through the earth",
+  "hole through the earth",
+  "earth's core",
+  "what if you fell through the earth",
+  "kola superdeep borehole",
+  "inner core",
+  "gravity tunnel",
+  "earth layers",
+  "why you'd never survive",
+  "geology",
+  "space documentary",
+  "space facts",
+  "science explained",
+  "astronomy for beginners",
+  "space",
+  "universe",
+  "astronomy",
+  "nasa",
+  "next stop universe"
+ ],
+ "thumbnail": {
+  "files": [
+   "Outer core convection rolls.jpg"
+  ],
+  "query": "Earth's core",
+  "white": "38 MINUTES",
+  "accent": "FALLING..",
+  "astronaut": [
+   0.82,
+   0.74
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "astronaut_size": 64
+ },
+ "segments": [
+  {
+   "chapter": "One step forward",
+   "text": "Imagine a hole that goes straight down, through the center of the Earth, and comes out on the other side. You take one step forward, and you fall. How long would you fall? And would anything be left of you at the bottom?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Outer core convection rolls.jpg"
+    ],
+    "query": "Earth's core"
+   }
+  },
+  {
+   "text": "Welcome to Next Stop: Universe. If you enjoy calm, easy-to-follow journeys through space, tap subscribe. Today, we fall twelve thousand seven hundred kilometers, straight through our own planet. So, let's go.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Good Morning From the International Space Station.jpg"
+    ],
+    "query": "Good Morning From the International Space Station"
+   },
+   "subscribe": true
+  },
+  {
+   "text": "Earth is about twelve thousand seven hundred kilometers across. To the center, it's six thousand three hundred and seventy-one kilometers down.",
+   "visual": {
+    "type": "card",
+    "big": "6,371 km",
+    "label": "to the center of the Earth"
+   }
+  },
+  {
+   "text": "We've sent spacecraft past Pluto. We've photographed black holes. But we have never been to the inside of our own planet. Not even close. And stay to the end, because I'll tell you where you'd most likely come out.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Earth seen from Apollo 17.jpg"
+    ],
+    "query": "The Earth seen from Apollo 17"
+   },
+   "headline": "Never been inside"
+  },
+  {
+   "chapter": "How deep have we dug?",
+   "text": "The deepest hole humans have ever dug is in the far north of Russia. It's called the Kola Superdeep Borehole.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Ergaki, Siberian pine forest, Spruce forest, Taiga wilderness, Sayan Mountains, Siberia, Russia.jpg"
+    ],
+    "wiki": [
+     "Kola Superdeep Borehole"
+    ],
+    "query": "Ergaki, Siberian pine forest, Spruce forest, Taiga wilderness, Sayan Mountains, Siberia, Russia"
+   },
+   "headline": "The deepest hole"
+  },
+  {
+   "text": "Soviet scientists drilled for about twenty years. They reached just over twelve kilometers, and had to stop.",
+   "visual": {
+    "type": "card",
+    "big": "12.26 km",
+    "label": "the deepest hole ever dug"
+   }
+  },
+  {
+   "text": "At the bottom, the rock was about one hundred and eighty degrees Celsius, hot enough to make it act more like plastic than stone.",
+   "visual": {
+    "type": "card",
+    "big": "180°C",
+    "label": "at the bottom of the hole"
+   }
+  },
+  {
+   "text": "Twelve kilometers is about zero point two percent of the way to the center. We've barely scratched the skin.",
+   "visual": {
+    "type": "card",
+    "big": "0.2%",
+    "label": "of the way to the center"
+   }
+  },
+  {
+   "text": "First question for you. Before this video, how deep did you think humans had ever dug? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "How deep did you think we'd dug?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "Seeing inside with earthquakes",
+   "text": "So how do we know what's down there at all? Earthquakes. Every big quake sends waves through the whole planet, and seismometers around the world record how they bend, slow down and bounce.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS043-E-143486 - View of Earth.jpg"
+    ],
+    "wiki": [
+     "Seismic wave"
+    ],
+    "query": "ISS043-E-143486 - View of Earth"
+   },
+   "headline": "Listening to earthquakes"
+  },
+  {
+   "text": "Some waves can't travel through liquid. They disappear behind the core, leaving a shadow on the other side of the world. That's how we learned the outer core is liquid.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Outer core convection rolls.jpg"
+    ],
+    "query": "Outer core convection rolls"
+   },
+   "headline": "The shadow zone"
+  },
+  {
+   "text": "In nineteen thirty-six, the Danish scientist Inge Lehmann spotted faint echoes inside that shadow and realized: there's a solid ball hidden inside the liquid core.",
+   "visual": {
+    "type": "card",
+    "big": "1936",
+    "label": "the inner core is discovered"
+   }
+  },
+  {
+   "chapter": "The fall begins",
+   "text": "So let's pretend. Our magic hole is ready, the walls won't melt, and there's no air to slow you down. You step in.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS043-E-143486 - View of Earth.jpg"
+    ],
+    "query": "ISS043-E-143486 - View of Earth"
+   },
+   "headline": "Step in"
+  },
+  {
+   "text": "First, the crust. The thin, rocky shell we live on. Under the oceans it's only about five to ten kilometers thick. Under big mountain ranges, up to around seventy.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Mauna Kea from the ocean.jpg"
+    ],
+    "query": "Mauna Kea from the ocean"
+   },
+   "headline": "The crust"
+  },
+  {
+   "text": "After one minute of falling, you'd be moving faster than a jet airliner.",
+   "visual": {
+    "type": "card",
+    "big": "1 minute",
+    "label": "faster than an airliner"
+   }
+  },
+  {
+   "text": "Next, the mantle. Nearly three thousand kilometers of hot rock. It's solid, but over millions of years it slowly flows, like very thick toffee, moving the continents above it.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Basaltic lava (late March 2021 eruption in Geldingadalur Valley, Rekjanes Peninsula, Iceland) 2.jpg"
+    ],
+    "query": "Basaltic lava (late March 2021 eruption in Geldingadalur Valley, Rekjanes Peninsula, Iceland) 2"
+   },
+   "headline": "The mantle"
+  },
+  {
+   "text": "The deeper you go, the hotter it gets. Near the bottom of the mantle, the rock is several thousand degrees.",
+   "visual": {
+    "type": "card",
+    "big": "~4,000°C",
+    "label": "near the bottom of the mantle"
+   }
+  },
+  {
+   "chapter": "An ocean of iron",
+   "text": "About two thousand nine hundred kilometers down, everything changes. You reach the outer core: a churning ocean of liquid iron and nickel, bigger than the planet Mars.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Outer core convection rolls.jpg"
+    ],
+    "query": "Outer core convection rolls"
+   },
+   "headline": "The outer core"
+  },
+  {
+   "text": "That swirling metal ocean works like a giant electric generator. It creates Earth's magnetic field, the invisible shield that protects us from the solar wind, and makes compasses work.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist’s impression of an exoplanet with a magnetic field (eso2606a).jpg"
+    ],
+    "query": "Artist’s impression of an exoplanet with a magnetic field (eso2606a)"
+   },
+   "headline": "Earth's shield"
+  },
+  {
+   "text": "Without it, the solar wind could have slowly stripped away our air, like it may have done on Mars. You're falling through the reason life survives on the surface.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Iron meteorite (Museum für Natur und Umwelt Lübeck).jpg"
+    ],
+    "query": "Iron meteorite (Museum für Natur und Umwelt Lübeck)"
+   },
+   "headline": "Why we're alive"
+  },
+  {
+   "chapter": "The heart of the Earth",
+   "text": "Finally, the inner core. A solid ball of iron almost as big as the Moon, at roughly five thousand degrees Celsius. About as hot as the surface of the Sun.",
+   "visual": {
+    "type": "card",
+    "big": "~5,200°C",
+    "label": "the inner core"
+   }
+  },
+  {
+   "text": "It's that hot, but it's solid, because the pressure is crushing: more than three million times the air pressure at the surface.",
+   "visual": {
+    "type": "card",
+    "big": "3.6 million ×",
+    "label": "surface air pressure"
+   }
+  },
+  {
+   "text": "You'd reach the center after about nineteen minutes, moving at roughly eight to ten kilometers per second.",
+   "visual": {
+    "type": "card",
+    "big": "~19 min",
+    "label": "to the center"
+   }
+  },
+  {
+   "text": "And at the very center, something strange happens. You'd be weightless. The whole planet pulls on you equally in every direction, so all the pulls cancel out.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Outer core convection rolls.jpg"
+    ],
+    "query": "Outer core convection rolls"
+   },
+   "headline": "Weightless at the center"
+  },
+  {
+   "chapter": "Coming out the other side",
+   "text": "Now you keep going, but Earth's gravity is pulling you back. You start to slow down, like a ball thrown upward.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earthset (art002e009288).jpg"
+    ],
+    "query": "Earthset (art002e009288)"
+   },
+   "headline": "Slowing down"
+  },
+  {
+   "text": "Nineteen minutes later, you reach the other side. Your speed drops to zero, right at the surface, and you float for a moment at the edge of the hole.",
+   "visual": {
+    "type": "card",
+    "big": "~38 min",
+    "label": "for the whole trip"
+   }
+  },
+  {
+   "text": "If nobody grabs you, you'd fall back in. And you'd go back and forth, through the Earth, forever, every seventy-six minutes or so.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Earth seen from Apollo 17.jpg"
+    ],
+    "query": "The Earth seen from Apollo 17"
+   },
+   "headline": "Back and forth forever"
+  },
+  {
+   "text": "Here's a weird bonus. Any straight tunnel between two cities, not just through the center, would take about the same time: around forty minutes. Physicists call it a gravity train.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earth's City Lights by DMSP, 1994-1995 (large).jpg"
+    ],
+    "wiki": [
+     "Gravity train"
+    ],
+    "query": "Earth's City Lights by DMSP, 1994-1995 (large)"
+   },
+   "headline": "The gravity train"
+  },
+  {
+   "text": "Second question. If you came out on the other side of the world, where would you want to be? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Where would you come out?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "What would really get you",
+   "text": "But we cheated. Let's put the real problems back in, one at a time. First, the air. With air in the hole, you'd hit a top speed of about two hundred kilometers an hour, like a skydiver, and the fall would take days, not minutes.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-20 Thunderstorms on the Brazilian Horizon.jpg"
+    ],
+    "query": "ISS-20 Thunderstorms on the Brazilian Horizon"
+   },
+   "headline": "Problem one: air"
+  },
+  {
+   "text": "Second, the heat. Rock gets hotter by roughly twenty-five to thirty degrees for every kilometer you go down, at least near the surface. A few kilometers in, you'd already be cooking.",
+   "visual": {
+    "type": "card",
+    "big": "+25–30°C",
+    "label": "every kilometer down"
+   }
+  },
+  {
+   "text": "Third, Earth is spinning. The top of the hole moves faster than the bottom, so you'd drift sideways and slam into the wall. The only fix: drill from the North Pole to the South Pole.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Earth seen from Apollo 17.jpg"
+    ],
+    "query": "The Earth seen from Apollo 17"
+   },
+   "headline": "Problem three: the spin"
+  },
+  {
+   "text": "And here's a strange one: gravity doesn't get weaker right away as you fall. Because the core is so dense, gravity actually gets a little stronger for the first part of the trip.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Outer core convection rolls.jpg"
+    ],
+    "query": "Outer core convection rolls"
+   },
+   "headline": "Gravity gets stronger"
+  },
+  {
+   "chapter": "Where you'd come out",
+   "text": "So, where would you actually come out? Here's the surprise. Most land on Earth sits opposite ocean.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Indian Ocean Tide.jpg"
+    ],
+    "query": "Indian Ocean Tide"
+   },
+   "headline": "The surprise"
+  },
+  {
+   "text": "Only a small fraction of land has land directly on the other side of the planet. For most people, the opposite point is somewhere in the ocean.",
+   "visual": {
+    "type": "card",
+    "big": "Splash",
+    "label": "most likely: the ocean"
+   }
+  },
+  {
+   "text": "Spain and New Zealand are one of the rare pairs that line up. So are parts of China and Argentina. But for most of us, the fall ends in the middle of the sea.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Blue Marble Western Hemisphere.jpg"
+    ],
+    "query": "Blue Marble Western Hemisphere"
+   },
+   "headline": "Rare matching pairs"
+  },
+  {
+   "chapter": "The verdict",
+   "text": "So why would you never survive falling through the Earth? The heat would cook you in the first few kilometers. The pressure would crush you long before the core. And molten iron isn't something you fall through.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Basaltic lava (late March 2021 eruption in Geldingadalur Valley, Rekjanes Peninsula, Iceland) 2.jpg"
+    ],
+    "query": "Basaltic lava (late March 2021 eruption in Geldingadalur Valley, Rekjanes Peninsula, Iceland) 2"
+   },
+   "headline": "The verdict"
+  },
+  {
+   "text": "But the strangest part isn't the fall. It's that we live on top of an ocean of liquid metal and a ball of iron as hot as the Sun, and we've only ever scratched twelve kilometers into it.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Outer core convection rolls.jpg"
+    ],
+    "query": "Outer core convection rolls"
+   },
+   "headline": "We've barely scratched it"
+  },
+  {
+   "text": "My last question. Which impossible question should we try to answer next? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Which question should we try next?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "text": "If this one bent your brain a little, give it a like, and share it with someone who asks big questions. Subscribe for more in this series. And tell us in the comments which question we should try to answer next. See you there.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "The Earth seen from Apollo 17.jpg"
+    ],
+    "query": "Earth from space",
+    "big": "THANKS FOR WATCHING"
+   }
+  }
+ ]
+}

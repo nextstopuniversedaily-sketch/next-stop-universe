@@ -1,0 +1,97 @@
+{
+ "number": 162,
+ "title": "93 Billion",
+ "subtitle": "How Can the Universe Be Bigger Than Its Age?",
+ "next_stop": "Earth's Lost Ring",
+ "yt_title": "How Can the Universe Be Bigger Than Its Age? 📏 #shorts",
+ "description": "How Can the Universe Be Bigger Than Its Age?\n\nThe universe is 13.8 billion years old, yet the part we can see is about 93 billion light-years across. Nothing broke the speed of light: space itself stretched.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#universe #space #science #astronomy #shorts #science",
+ "tags": [
+  "size of the universe",
+  "observable universe",
+  "expanding universe",
+  "speed of light",
+  "cosmology",
+  "mind blowing space",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "The universe is thirteen point eight billion years old. So how is it ninety-three billion light-years wide?",
+   "visual": {
+    "type": "title",
+    "query": "Hubble ultra deep field high rez edit1",
+    "wiki": [
+     "Observable universe"
+    ],
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   }
+  },
+  {
+   "text": "Nothing can travel faster than light. So in thirteen point eight billion years, light should only cover thirteen point eight billion light-years.",
+   "visual": {
+    "type": "card",
+    "big": "13.8 billion",
+    "label": "years old"
+   }
+  },
+  {
+   "text": "But the part of the universe we can see is about ninety-three billion light-years across.",
+   "visual": {
+    "type": "card",
+    "big": "93 billion",
+    "label": "light-years wide"
+   }
+  },
+  {
+   "text": "Here's the trick. Galaxies aren't racing through space. Space itself is stretching between them.",
+   "visual": {
+    "type": "image",
+    "query": "Laniakea Supercluster (Cropped)",
+    "commons": [
+     "Laniakea Supercluster (Cropped)"
+    ]
+   },
+   "headline": "Space stretches"
+  },
+  {
+   "text": "While old light was travelling toward us, the space it crossed kept growing, carrying distant galaxies even farther away.",
+   "visual": {
+    "type": "image",
+    "query": "Hubble ultra deep field",
+    "commons": [
+     "Hubble ultra deep field"
+    ]
+   },
+   "headline": "The road keeps growing"
+  },
+  {
+   "text": "And space is allowed to stretch faster than light. The speed limit is only for things moving through it.",
+   "visual": {
+    "type": "card",
+    "big": "No limit",
+    "label": "for space itself"
+   }
+  },
+  {
+   "text": "Next stop: Earth's Lost Ring. Did that just blow your mind, or did you already know? Tell me in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}

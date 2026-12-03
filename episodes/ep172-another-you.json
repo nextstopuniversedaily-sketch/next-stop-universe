@@ -1,0 +1,100 @@
+{
+ "number": 172,
+ "title": "Another You",
+ "subtitle": "Is There Another You Somewhere in the Universe?",
+ "next_stop": "Pulsar Planets",
+ "yt_title": "Is There Another You Somewhere in the Universe? 👥 #shorts",
+ "description": "Is There Another You Somewhere in the Universe?\n\nIf space is truly infinite and matter is spread randomly, physicist Max Tegmark estimated an identical copy of you would exist about 10^(10^28) meters away. It's a big 'if'.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#multiverse #universe #mindblown #astronomy #shorts #science",
+ "tags": [
+  "another you",
+  "parallel universe",
+  "multiverse",
+  "max tegmark",
+  "infinite universe",
+  "mind blowing space",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Somewhere out there, could there be another you, reading this exact sentence?",
+   "visual": {
+    "type": "title",
+    "query": "Hubble ultra deep field high rez edit1",
+    "wiki": [
+     "Multiverse"
+    ],
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   }
+  },
+  {
+   "text": "If space goes on forever, something strange happens. Atoms can only be arranged in so many ways.",
+   "visual": {
+    "type": "image",
+    "query": "Laniakea Supercluster (Cropped)",
+    "commons": [
+     "Laniakea Supercluster (Cropped)"
+    ]
+   },
+   "headline": "Only so many patterns"
+  },
+  {
+   "text": "In an infinite universe, every arrangement that can happen, happens. Again and again.",
+   "visual": {
+    "type": "image",
+    "query": "Hubble ultra deep field",
+    "commons": [
+     "Hubble ultra deep field"
+    ]
+   },
+   "headline": "Everything repeats"
+  },
+  {
+   "text": "Physicist Max Tegmark estimated your nearest identical copy would be about ten to the ten to the twenty-eight meters away.",
+   "visual": {
+    "type": "card",
+    "big": "10^(10^28) m",
+    "label": "to the next 'you'"
+   }
+  },
+  {
+   "text": "That number has about as many digits as there are atoms in your body. Nobody could ever write it out.",
+   "visual": {
+    "type": "card",
+    "big": "Unwritable",
+    "label": "as many digits as atoms in you"
+   }
+  },
+  {
+   "text": "But it's a big 'if'. Nobody knows if space really is infinite.",
+   "visual": {
+    "type": "image",
+    "query": "Cosmic Microwave Background (CMB)",
+    "commons": [
+     "Cosmic Microwave Background (CMB)"
+    ]
+   },
+   "headline": "A big 'if'"
+  },
+  {
+   "text": "Next stop: Pulsar Planets. If you met the other you, what would you ask? Comment below, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,100 @@
+{
+ "number": 176,
+ "title": "Seeing the Beginning",
+ "subtitle": "Can You Actually See the Big Bang?",
+ "next_stop": "The Highest Jump",
+ "yt_title": "Can You Actually See the Big Bang? 👀 #shorts",
+ "description": "Can You Actually See the Big Bang?\n\nAlmost: the farthest we can see is the cosmic microwave background, a glow released 380,000 years after the Big Bang. Before that, the universe was a fog.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#bigbang #space #universe #astronomy #shorts #science",
+ "tags": [
+  "see the big bang",
+  "cosmic microwave background",
+  "oldest light",
+  "cosmology",
+  "big bang",
+  "mind blowing space",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Can you actually see the Big Bang? Almost. And the picture is real.",
+   "visual": {
+    "type": "title",
+    "query": "Cosmic Microwave Background (CMB)",
+    "wiki": [
+     "Cosmic microwave background"
+    ],
+    "commons": [
+     "Cosmic Microwave Background (CMB)"
+    ]
+   }
+  },
+  {
+   "text": "Looking far away means looking back in time. So the farther a telescope looks, the closer it gets to the beginning.",
+   "visual": {
+    "type": "image",
+    "query": "Hubble ultra deep field high rez edit1",
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   },
+   "headline": "Far = long ago"
+  },
+  {
+   "text": "Webb sees galaxies as they were just a few hundred million years after the Big Bang.",
+   "visual": {
+    "type": "image",
+    "query": "Jades Deep Field Annotated",
+    "commons": [
+     "Jades Deep Field Annotated"
+    ]
+   },
+   "headline": "Baby galaxies"
+  },
+  {
+   "text": "But there's a wall. For the first three hundred and eighty thousand years, the universe was a glowing fog that light couldn't escape.",
+   "visual": {
+    "type": "card",
+    "big": "380,000",
+    "label": "years of fog"
+   }
+  },
+  {
+   "text": "When the fog cleared, light escaped. We still see that glow today, in every direction. This map is the oldest picture there is.",
+   "visual": {
+    "type": "image",
+    "query": "Cosmic Microwave Background (CMB)",
+    "commons": [
+     "Cosmic Microwave Background (CMB)"
+    ]
+   },
+   "headline": "The oldest picture"
+  },
+  {
+   "text": "Those tiny spots grew into every galaxy, every star, and eventually, you.",
+   "visual": {
+    "type": "card",
+    "big": "You",
+    "label": "started as a spot here"
+   }
+  },
+  {
+   "text": "Next stop: The Highest Jump. Would you hang the oldest picture in the universe on your wall? Comment below, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Cosmic Microwave Background (CMB)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "Cosmic Microwave Background (CMB)"
+    ]
+   }
+  }
+ ]
+}

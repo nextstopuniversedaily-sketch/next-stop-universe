@@ -532,26 +532,12 @@
     "thumbnailImageId": "d6f35fd3-16dd-4223-9b14-b1246bf7f15c"
   },
   {
-    "id": "ep149",
-    "kind": "episode",
-    "publishAt": "2026-12-04T07:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-12-03"
-  },
-  {
     "id": "ep134",
     "kind": "episode",
     "publishAt": "2026-12-04T19:30:00-06:00",
     "status": "scheduled",
     "postId": "28791847-9325-4aa2-b68b-56d3f4ddd631",
     "postUrl": "https://www.youtube.com/watch?v=ZEWt0uXk6Zo"
-  },
-  {
-    "id": "ep150",
-    "kind": "episode",
-    "publishAt": "2026-12-05T07:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-12-03"
   },
   {
     "id": "ep058",
@@ -573,384 +559,307 @@
     "thumbnailImageId": "a118205b-5da3-45a5-8f94-06daca923423"
   },
   {
-    "id": "ep135",
+    "id": "ep156",
     "kind": "episode",
-    "publishAt": "2026-12-05T19:30:00-06:00",
+    "publishAt": "2026-12-04T07:00:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep151",
+    "id": "ep149",
     "kind": "episode",
-    "publishAt": "2026-12-06T07:00:00-06:00",
+    "publishAt": "2026-12-05T07:00:00-06:00",
     "status": "pending",
     "notBefore": "2026-12-03"
   },
   {
-    "id": "ep059",
+    "id": "ep157",
     "kind": "episode",
-    "publishAt": "2026-12-06T13:00:00-06:00",
+    "publishAt": "2026-12-06T07:00:00-06:00",
     "status": "pending"
   },
   {
-    "id": "long-never-survive-nearby-supernova",
-    "kind": "long",
-    "publishAt": "2026-12-06T18:00:00-06:00",
+    "id": "ep150",
+    "kind": "episode",
+    "publishAt": "2026-12-06T13:00:00-06:00",
     "status": "pending",
-    "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-survive-nearby-supernova.jpg"
+    "notBefore": "2026-12-03"
   },
   {
-    "id": "ep136",
+    "id": "ep158",
     "kind": "episode",
     "publishAt": "2026-12-06T19:30:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep152",
+    "id": "ep135",
     "kind": "episode",
     "publishAt": "2026-12-07T07:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-12-03"
+    "status": "pending"
   },
   {
-    "id": "ep060",
+    "id": "ep159",
     "kind": "episode",
     "publishAt": "2026-12-07T13:00:00-06:00",
     "status": "pending"
   },
   {
-    "id": "long-never-swim-on-titan",
+    "id": "long-never-survive-nearby-supernova",
     "kind": "long",
     "publishAt": "2026-12-07T18:00:00-06:00",
     "status": "pending",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-swim-on-titan.jpg"
+    "thumbnail": "previews/thumb-never-survive-nearby-supernova.jpg"
   },
   {
-    "id": "ep137",
-    "kind": "episode",
-    "publishAt": "2026-12-07T19:30:00-06:00",
-    "status": "pending"
-  },
-  {
-    "id": "ep153",
+    "id": "ep151",
     "kind": "episode",
     "publishAt": "2026-12-08T07:00:00-06:00",
     "status": "pending",
     "notBefore": "2026-12-03"
   },
   {
-    "id": "ep061",
+    "id": "ep160",
     "kind": "episode",
     "publishAt": "2026-12-08T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "pending"
   },
   {
-    "id": "long-never-want-solar-superstorm",
-    "kind": "long",
-    "publishAt": "2026-12-08T18:00:00-06:00",
-    "status": "pending",
-    "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-want-solar-superstorm.jpg"
-  },
-  {
-    "id": "ep138",
+    "id": "ep059",
     "kind": "episode",
     "publishAt": "2026-12-08T19:30:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep062",
+    "id": "ep161",
     "kind": "episode",
     "publishAt": "2026-12-09T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "pending"
   },
   {
-    "id": "long-never-survive-rogue-planet",
+    "id": "long-never-see-before-big-bang",
     "kind": "long",
     "publishAt": "2026-12-09T18:00:00-06:00",
     "status": "pending",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-survive-rogue-planet.jpg"
+    "thumbnail": "previews/thumb-never-see-before-big-bang.jpg"
   },
   {
-    "id": "ep139",
+    "id": "ep136",
     "kind": "episode",
-    "publishAt": "2026-12-09T19:30:00-06:00",
+    "publishAt": "2026-12-10T13:00:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep063",
-    "kind": "episode",
-    "publishAt": "2026-12-10T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
-  },
-  {
-    "id": "long-never-swim-europa-ocean",
-    "kind": "long",
-    "publishAt": "2026-12-10T18:00:00-06:00",
-    "status": "pending",
-    "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-swim-europa-ocean.jpg"
-  },
-  {
-    "id": "ep140",
+    "id": "ep162",
     "kind": "episode",
     "publishAt": "2026-12-10T19:30:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep064",
+    "id": "ep152",
     "kind": "episode",
     "publishAt": "2026-12-11T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
-  },
-  {
-    "id": "long-never-survive-proxima-b",
-    "kind": "long",
-    "publishAt": "2026-12-11T18:00:00-06:00",
-    "status": "pending",
-    "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-survive-proxima-b.jpg"
-  },
-  {
-    "id": "ep141",
-    "kind": "episode",
-    "publishAt": "2026-12-11T19:30:00-06:00",
-    "status": "pending"
-  },
-  {
-    "id": "ep154",
-    "kind": "episode",
-    "publishAt": "2026-12-12T07:00:00-06:00",
     "status": "pending",
     "notBefore": "2026-12-03"
   },
   {
-    "id": "ep065",
-    "kind": "episode",
-    "publishAt": "2026-12-12T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
-  },
-  {
-    "id": "long-never-hear-from-aliens",
+    "id": "long-never-swim-on-titan",
     "kind": "long",
-    "publishAt": "2026-12-12T18:00:00-06:00",
+    "publishAt": "2026-12-11T18:00:00-06:00",
     "status": "pending",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-hear-from-aliens.jpg"
+    "thumbnail": "previews/thumb-never-swim-on-titan.jpg"
   },
   {
-    "id": "ep142",
+    "id": "ep163",
+    "kind": "episode",
+    "publishAt": "2026-12-12T07:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep060",
+    "kind": "episode",
+    "publishAt": "2026-12-12T13:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep164",
     "kind": "episode",
     "publishAt": "2026-12-12T19:30:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep066",
+    "id": "ep137",
     "kind": "episode",
     "publishAt": "2026-12-13T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "pending"
   },
   {
-    "id": "long-never-survive-leaving-earth",
+    "id": "long-never-fall-through-earth",
     "kind": "long",
     "publishAt": "2026-12-13T18:00:00-06:00",
     "status": "pending",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-survive-leaving-earth.jpg"
+    "thumbnail": "previews/thumb-never-fall-through-earth.jpg"
   },
   {
-    "id": "ep143",
-    "kind": "episode",
-    "publishAt": "2026-12-13T19:30:00-06:00",
-    "status": "pending"
-  },
-  {
-    "id": "ep067",
+    "id": "ep165",
     "kind": "episode",
     "publishAt": "2026-12-14T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
-  },
-  {
-    "id": "long-never-survive-lava-planet",
-    "kind": "long",
-    "publishAt": "2026-12-14T18:00:00-06:00",
-    "status": "pending",
-    "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-survive-lava-planet.jpg"
-  },
-  {
-    "id": "ep144",
-    "kind": "episode",
-    "publishAt": "2026-12-14T19:30:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep155",
+    "id": "ep153",
     "kind": "episode",
-    "publishAt": "2026-12-15T07:00:00-06:00",
+    "publishAt": "2026-12-14T19:30:00-06:00",
     "status": "pending",
     "notBefore": "2026-12-03"
   },
   {
-    "id": "ep068",
+    "id": "ep166",
+    "kind": "episode",
+    "publishAt": "2026-12-15T07:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep061",
     "kind": "episode",
     "publishAt": "2026-12-15T13:00:00-06:00",
     "status": "pending",
     "notBefore": "2026-11-27"
   },
   {
-    "id": "long-never-reach-another-star",
+    "id": "long-never-want-solar-superstorm",
     "kind": "long",
     "publishAt": "2026-12-15T18:00:00-06:00",
     "status": "pending",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-reach-another-star.jpg"
+    "thumbnail": "previews/thumb-never-want-solar-superstorm.jpg"
   },
   {
-    "id": "ep145",
+    "id": "ep167",
     "kind": "episode",
-    "publishAt": "2026-12-15T19:30:00-06:00",
+    "publishAt": "2026-12-16T13:00:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep069",
-    "kind": "episode",
-    "publishAt": "2026-12-16T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
-  },
-  {
-    "id": "long-never-survive-sun-dying",
-    "kind": "long",
-    "publishAt": "2026-12-16T18:00:00-06:00",
-    "status": "pending",
-    "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-survive-sun-dying.jpg"
-  },
-  {
-    "id": "ep146",
+    "id": "ep138",
     "kind": "episode",
     "publishAt": "2026-12-16T19:30:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep070",
+    "id": "ep168",
     "kind": "episode",
     "publishAt": "2026-12-17T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
-  },
-  {
-    "id": "ep147",
-    "kind": "episode",
-    "publishAt": "2026-12-17T19:30:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep071",
+    "id": "long-never-meet-another-you",
+    "kind": "long",
+    "publishAt": "2026-12-17T18:00:00-06:00",
+    "status": "pending",
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-meet-another-you.jpg"
+  },
+  {
+    "id": "ep062",
     "kind": "episode",
     "publishAt": "2026-12-18T13:00:00-06:00",
     "status": "pending",
     "notBefore": "2026-11-27"
   },
   {
-    "id": "ep148",
+    "id": "ep169",
     "kind": "episode",
     "publishAt": "2026-12-18T19:30:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep072",
+    "id": "ep139",
     "kind": "episode",
     "publishAt": "2026-12-19T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "pending"
   },
   {
-    "id": "ep073",
-    "kind": "episode",
-    "publishAt": "2026-12-19T19:30:00-06:00",
+    "id": "long-never-survive-rogue-planet",
+    "kind": "long",
+    "publishAt": "2026-12-19T18:00:00-06:00",
     "status": "pending",
-    "notBefore": "2026-11-27"
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-survive-rogue-planet.jpg"
   },
   {
-    "id": "ep074",
+    "id": "ep170",
     "kind": "episode",
     "publishAt": "2026-12-20T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "pending"
   },
   {
-    "id": "ep075",
+    "id": "ep063",
     "kind": "episode",
     "publishAt": "2026-12-20T19:30:00-06:00",
     "status": "pending",
     "notBefore": "2026-11-27"
   },
   {
-    "id": "ep076",
+    "id": "ep171",
     "kind": "episode",
     "publishAt": "2026-12-21T07:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "pending"
   },
   {
-    "id": "ep077",
+    "id": "ep140",
     "kind": "episode",
     "publishAt": "2026-12-21T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "pending"
   },
   {
-    "id": "ep078",
-    "kind": "episode",
-    "publishAt": "2026-12-21T19:30:00-06:00",
+    "id": "long-never-swim-europa-ocean",
+    "kind": "long",
+    "publishAt": "2026-12-21T18:00:00-06:00",
     "status": "pending",
-    "notBefore": "2026-11-27"
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-swim-europa-ocean.jpg"
   },
   {
-    "id": "ep079",
+    "id": "ep172",
     "kind": "episode",
     "publishAt": "2026-12-22T07:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "pending"
   },
   {
-    "id": "ep080",
+    "id": "ep064",
     "kind": "episode",
     "publishAt": "2026-12-22T13:00:00-06:00",
     "status": "pending",
     "notBefore": "2026-11-27"
   },
   {
-    "id": "ep081",
+    "id": "ep173",
     "kind": "episode",
     "publishAt": "2026-12-22T19:30:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "pending"
   },
   {
-    "id": "ep082",
+    "id": "ep141",
     "kind": "episode",
     "publishAt": "2026-12-23T07:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "pending"
   },
   {
-    "id": "ep083",
+    "id": "ep174",
     "kind": "episode",
     "publishAt": "2026-12-23T13:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "long-never-survive-proxima-b",
+    "kind": "long",
+    "publishAt": "2026-12-23T18:00:00-06:00",
     "status": "pending",
-    "notBefore": "2026-11-27"
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-survive-proxima-b.jpg"
   },
   {
     "id": "ep044",
@@ -959,135 +868,160 @@
     "status": "pending"
   },
   {
-    "id": "ep084",
+    "id": "ep154",
     "kind": "episode",
     "publishAt": "2026-12-24T13:00:00-06:00",
     "status": "pending",
-    "notBefore": "2026-11-27"
+    "notBefore": "2026-12-03"
   },
   {
-    "id": "ep085",
+    "id": "ep175",
     "kind": "episode",
     "publishAt": "2026-12-24T19:30:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "pending"
   },
   {
-    "id": "ep086",
+    "id": "ep065",
     "kind": "episode",
     "publishAt": "2026-12-25T07:00:00-06:00",
     "status": "pending",
     "notBefore": "2026-11-27"
   },
   {
-    "id": "ep089",
+    "id": "ep176",
     "kind": "episode",
     "publishAt": "2026-12-25T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "pending"
   },
   {
-    "id": "ep090",
-    "kind": "episode",
-    "publishAt": "2026-12-25T19:30:00-06:00",
+    "id": "long-never-hear-from-aliens",
+    "kind": "long",
+    "publishAt": "2026-12-25T18:00:00-06:00",
     "status": "pending",
-    "notBefore": "2026-11-27"
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-hear-from-aliens.jpg"
   },
   {
-    "id": "ep092",
+    "id": "ep142",
     "kind": "episode",
     "publishAt": "2026-12-26T07:00:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep093",
+    "id": "ep066",
     "kind": "episode",
     "publishAt": "2026-12-26T13:00:00-06:00",
+    "status": "pending",
+    "notBefore": "2026-11-27"
+  },
+  {
+    "id": "ep143",
+    "kind": "episode",
+    "publishAt": "2026-12-26T19:30:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep094",
+    "id": "ep067",
     "kind": "episode",
     "publishAt": "2026-12-27T07:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep095",
+    "id": "ep144",
     "kind": "episode",
     "publishAt": "2026-12-27T13:00:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep096",
-    "kind": "episode",
-    "publishAt": "2026-12-27T19:30:00-06:00",
-    "status": "pending"
+    "id": "long-never-survive-leaving-earth",
+    "kind": "long",
+    "publishAt": "2026-12-27T18:00:00-06:00",
+    "status": "pending",
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-survive-leaving-earth.jpg"
   },
   {
-    "id": "ep097",
+    "id": "ep155",
     "kind": "episode",
     "publishAt": "2026-12-28T07:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-12-03"
   },
   {
-    "id": "ep098",
+    "id": "ep068",
     "kind": "episode",
     "publishAt": "2026-12-28T13:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep099",
+    "id": "ep145",
     "kind": "episode",
     "publishAt": "2026-12-28T19:30:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep100",
+    "id": "ep069",
     "kind": "episode",
     "publishAt": "2026-12-29T07:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep101",
+    "id": "ep146",
     "kind": "episode",
     "publishAt": "2026-12-29T13:00:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep103",
-    "kind": "episode",
-    "publishAt": "2026-12-29T19:30:00-06:00",
-    "status": "pending"
+    "id": "long-never-survive-lava-planet",
+    "kind": "long",
+    "publishAt": "2026-12-29T18:00:00-06:00",
+    "status": "pending",
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-survive-lava-planet.jpg"
   },
   {
-    "id": "ep104",
+    "id": "ep070",
     "kind": "episode",
     "publishAt": "2026-12-30T07:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep105",
+    "id": "ep147",
     "kind": "episode",
     "publishAt": "2026-12-30T13:00:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep106",
+    "id": "ep071",
+    "kind": "episode",
+    "publishAt": "2026-12-30T19:30:00-06:00",
+    "status": "pending",
+    "notBefore": "2026-11-27"
+  },
+  {
+    "id": "ep148",
     "kind": "episode",
     "publishAt": "2026-12-31T07:00:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep107",
+    "id": "ep072",
     "kind": "episode",
     "publishAt": "2026-12-31T13:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep108",
-    "kind": "episode",
-    "publishAt": "2026-12-31T19:30:00-06:00",
-    "status": "pending"
+    "id": "long-never-reach-another-star",
+    "kind": "long",
+    "publishAt": "2026-12-31T18:00:00-06:00",
+    "status": "pending",
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-reach-another-star.jpg"
   },
   {
     "id": "ep052",
@@ -1096,16 +1030,18 @@
     "status": "pending"
   },
   {
-    "id": "ep109",
+    "id": "ep073",
     "kind": "episode",
     "publishAt": "2027-01-01T13:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep110",
+    "id": "ep074",
     "kind": "episode",
     "publishAt": "2027-01-01T19:30:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
     "id": "ep053",
@@ -1114,99 +1050,313 @@
     "status": "pending"
   },
   {
-    "id": "ep111",
+    "id": "ep075",
     "kind": "episode",
     "publishAt": "2027-01-02T13:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep112",
+    "id": "long-never-survive-sun-dying",
+    "kind": "long",
+    "publishAt": "2027-01-02T18:00:00-06:00",
+    "status": "pending",
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-survive-sun-dying.jpg"
+  },
+  {
+    "id": "ep076",
     "kind": "episode",
     "publishAt": "2027-01-03T07:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep113",
+    "id": "ep077",
     "kind": "episode",
     "publishAt": "2027-01-03T13:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep114",
+    "id": "ep078",
     "kind": "episode",
     "publishAt": "2027-01-03T19:30:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep115",
+    "id": "ep079",
     "kind": "episode",
     "publishAt": "2027-01-04T07:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep116",
+    "id": "ep080",
     "kind": "episode",
     "publishAt": "2027-01-04T13:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep117",
+    "id": "ep081",
     "kind": "episode",
     "publishAt": "2027-01-04T19:30:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep119",
+    "id": "ep082",
     "kind": "episode",
     "publishAt": "2027-01-05T07:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep120",
+    "id": "ep083",
     "kind": "episode",
     "publishAt": "2027-01-05T13:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep121",
+    "id": "ep084",
     "kind": "episode",
     "publishAt": "2027-01-05T19:30:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep122",
+    "id": "ep085",
     "kind": "episode",
     "publishAt": "2027-01-06T07:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep123",
+    "id": "ep086",
     "kind": "episode",
     "publishAt": "2027-01-06T13:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep124",
+    "id": "ep089",
+    "kind": "episode",
+    "publishAt": "2027-01-06T19:30:00-06:00",
+    "status": "pending",
+    "notBefore": "2026-11-27"
+  },
+  {
+    "id": "ep090",
     "kind": "episode",
     "publishAt": "2027-01-07T07:00:00-06:00",
-    "status": "pending"
+    "status": "pending",
+    "notBefore": "2026-11-27"
   },
   {
-    "id": "ep125",
+    "id": "ep092",
     "kind": "episode",
     "publishAt": "2027-01-07T13:00:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep126",
+    "id": "ep093",
     "kind": "episode",
     "publishAt": "2027-01-07T19:30:00-06:00",
     "status": "pending"
   },
   {
-    "id": "ep127",
+    "id": "ep094",
     "kind": "episode",
     "publishAt": "2027-01-08T07:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep095",
+    "kind": "episode",
+    "publishAt": "2027-01-08T13:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep096",
+    "kind": "episode",
+    "publishAt": "2027-01-08T19:30:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep097",
+    "kind": "episode",
+    "publishAt": "2027-01-09T07:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep098",
+    "kind": "episode",
+    "publishAt": "2027-01-09T13:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep099",
+    "kind": "episode",
+    "publishAt": "2027-01-09T19:30:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep100",
+    "kind": "episode",
+    "publishAt": "2027-01-10T07:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep101",
+    "kind": "episode",
+    "publishAt": "2027-01-10T13:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep103",
+    "kind": "episode",
+    "publishAt": "2027-01-10T19:30:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep104",
+    "kind": "episode",
+    "publishAt": "2027-01-11T07:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep105",
+    "kind": "episode",
+    "publishAt": "2027-01-11T13:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep106",
+    "kind": "episode",
+    "publishAt": "2027-01-11T19:30:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep107",
+    "kind": "episode",
+    "publishAt": "2027-01-12T07:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep108",
+    "kind": "episode",
+    "publishAt": "2027-01-12T13:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep109",
+    "kind": "episode",
+    "publishAt": "2027-01-12T19:30:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep110",
+    "kind": "episode",
+    "publishAt": "2027-01-13T07:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep111",
+    "kind": "episode",
+    "publishAt": "2027-01-13T13:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep112",
+    "kind": "episode",
+    "publishAt": "2027-01-13T19:30:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep113",
+    "kind": "episode",
+    "publishAt": "2027-01-14T07:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep114",
+    "kind": "episode",
+    "publishAt": "2027-01-14T13:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep115",
+    "kind": "episode",
+    "publishAt": "2027-01-14T19:30:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep116",
+    "kind": "episode",
+    "publishAt": "2027-01-15T07:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep117",
+    "kind": "episode",
+    "publishAt": "2027-01-15T13:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep119",
+    "kind": "episode",
+    "publishAt": "2027-01-15T19:30:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep120",
+    "kind": "episode",
+    "publishAt": "2027-01-16T07:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep121",
+    "kind": "episode",
+    "publishAt": "2027-01-16T13:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep122",
+    "kind": "episode",
+    "publishAt": "2027-01-16T19:30:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep123",
+    "kind": "episode",
+    "publishAt": "2027-01-17T07:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep124",
+    "kind": "episode",
+    "publishAt": "2027-01-17T13:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep125",
+    "kind": "episode",
+    "publishAt": "2027-01-17T19:30:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep126",
+    "kind": "episode",
+    "publishAt": "2027-01-18T07:00:00-06:00",
+    "status": "pending"
+  },
+  {
+    "id": "ep127",
+    "kind": "episode",
+    "publishAt": "2027-01-18T13:00:00-06:00",
     "status": "pending"
   },
   {

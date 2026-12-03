@@ -1,0 +1,100 @@
+{
+ "number": 169,
+ "title": "Fading Galaxies",
+ "subtitle": "One Day, You Won't Be Able to See Any Other Galaxies",
+ "next_stop": "Stop the Earth",
+ "yt_title": "One Day, You Won't Be Able to See Any Other Galaxies 🔭 #shorts",
+ "description": "One Day, You Won't Be Able to See Any Other Galaxies\n\nBecause the universe's expansion is speeding up, distant galaxies are slipping out of view. In about a hundred billion years, future astronomers in our merged galaxy may see no other galaxies at all.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#universe #galaxies #space #astronomy #shorts #science",
+ "tags": [
+  "dark energy",
+  "expanding universe",
+  "galaxies disappearing",
+  "future of the universe",
+  "milkomeda",
+  "mind blowing space",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "One day, astronomers will look into the sky and see no other galaxies at all. Just darkness.",
+   "visual": {
+    "type": "title",
+    "query": "Hubble ultra deep field high rez edit1",
+    "wiki": [
+     "Accelerating expansion of the universe"
+    ],
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   }
+  },
+  {
+   "text": "Right now, we can see billions of galaxies. But they're all moving away, and the expansion is speeding up.",
+   "visual": {
+    "type": "image",
+    "query": "Hubble ultra deep field high rez edit1",
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   },
+   "headline": "Speeding away"
+  },
+  {
+   "text": "In 1998, astronomers discovered the expansion is accelerating. They won a Nobel Prize for it.",
+   "visual": {
+    "type": "card",
+    "big": "1998",
+    "label": "the expansion speeds up"
+   }
+  },
+  {
+   "text": "Little by little, distant galaxies will slip over the horizon. Their light will never reach us again.",
+   "visual": {
+    "type": "image",
+    "query": "Laniakea Supercluster (Cropped)",
+    "commons": [
+     "Laniakea Supercluster (Cropped)"
+    ]
+   },
+   "headline": "Slipping out of view"
+  },
+  {
+   "text": "Our own galaxy will merge with Andromeda and its neighbours into one giant galaxy.",
+   "visual": {
+    "type": "image",
+    "query": "Andromeda Galaxy (with h-alpha)",
+    "commons": [
+     "Andromeda Galaxy (with h-alpha)"
+    ]
+   },
+   "headline": "One merged galaxy"
+  },
+  {
+   "text": "In about a hundred billion years, astronomers there could look out and find nothing. They might think their galaxy is the whole universe.",
+   "visual": {
+    "type": "card",
+    "big": "100 billion",
+    "label": "years from now"
+   }
+  },
+  {
+   "text": "Next stop: Stop the Earth. Are we lucky to live now, while we can still see it all? Tell me in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}

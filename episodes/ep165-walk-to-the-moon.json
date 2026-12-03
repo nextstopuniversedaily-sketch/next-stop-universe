@@ -1,0 +1,104 @@
+{
+ "number": 165,
+ "title": "Walk to the Moon",
+ "subtitle": "How Long Would It Take to Walk to the Moon?",
+ "next_stop": "The Corona Mystery",
+ "yt_title": "How Long Would It Take to Walk to the Moon? 🚶 #shorts",
+ "description": "How Long Would It Take to Walk to the Moon?\n\nIf you could walk to the Moon at 5 km/h without stopping, it would take nearly nine years. Light does the trip in about 1.3 seconds.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#moon #space #scale #astronomy #shorts #science",
+ "tags": [
+  "walk to the moon",
+  "distance to the moon",
+  "how far is the moon",
+  "space scale",
+  "moon",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "If there were a road to the Moon, how long would it take you to walk there?",
+   "visual": {
+    "type": "title",
+    "query": "Earth-Moon-edit3",
+    "wiki": [
+     "Moon"
+    ],
+    "commons": [
+     "Earth-Moon-edit3"
+    ]
+   }
+  },
+  {
+   "text": "The Moon is about three hundred and eighty-four thousand kilometers away.",
+   "visual": {
+    "type": "card",
+    "big": "384,400 km",
+    "label": "to the Moon"
+   }
+  },
+  {
+   "text": "Walking at five kilometers an hour, without sleeping, eating or stopping once, it would take you almost nine years.",
+   "visual": {
+    "type": "card",
+    "big": "8.8 years",
+    "label": "of nonstop walking"
+   }
+  },
+  {
+   "text": "Driving at a hundred kilometers an hour? About five months.",
+   "visual": {
+    "type": "card",
+    "big": "5 months",
+    "label": "by car"
+   }
+  },
+  {
+   "text": "The Apollo astronauts did it in about three days.",
+   "visual": {
+    "type": "image",
+    "query": "Earth, Moon and Lunar Module, AS11-44-6643",
+    "commons": [
+     "Earth, Moon and Lunar Module, AS11-44-6643"
+    ]
+   },
+   "headline": "3 days"
+  },
+  {
+   "text": "And light? About one point three seconds.",
+   "visual": {
+    "type": "card",
+    "big": "1.3 s",
+    "label": "at the speed of light"
+   }
+  },
+  {
+   "text": "And yet all the planets of the solar system could fit, lined up, in the gap between Earth and the Moon.",
+   "visual": {
+    "type": "image",
+    "query": "The Solar System Montage - GPN-2000-000454",
+    "commons": [
+     "The Solar System Montage - GPN-2000-000454"
+    ]
+   },
+   "headline": "All the planets fit"
+  },
+  {
+   "text": "Next stop: The Corona Mystery. Would you walk to the Moon if there were a road? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Earth, Moon and Lunar Module, AS11-44-6643",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "Earth, Moon and Lunar Module, AS11-44-6643"
+    ]
+   }
+  }
+ ]
+}
