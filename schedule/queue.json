@@ -587,20 +587,26 @@
     "id": "ep150",
     "kind": "episode",
     "publishAt": "2026-12-06T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-12-03"
+    "status": "scheduled",
+    "notBefore": "2026-12-03",
+    "postId": "cc91f4c2-402c-49b0-ba85-9ff8d437e1d4",
+    "postUrl": "https://www.youtube.com/watch?v=cK18pgYgbBs"
   },
   {
     "id": "ep158",
     "kind": "episode",
     "publishAt": "2026-12-06T19:30:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "e8c15d2d-aa0d-4bc5-9742-7adcf082847f",
+    "postUrl": "https://www.youtube.com/watch?v=KQDpoVlILsA"
   },
   {
     "id": "ep135",
     "kind": "episode",
     "publishAt": "2026-12-07T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "51a9df37-5b9e-485d-94f2-ec3ea2e0910f",
+    "postUrl": "https://www.youtube.com/watch?v=qrRKU8kb--I"
   },
   {
     "id": "ep159",
