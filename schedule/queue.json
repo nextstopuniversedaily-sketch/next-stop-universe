@@ -612,22 +612,28 @@
     "id": "ep159",
     "kind": "episode",
     "publishAt": "2026-12-07T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "a25b786b-d26c-427e-904d-1b9c1bd65e8f",
+    "postUrl": "https://www.youtube.com/watch?v=Zpj3zPuBufA"
   },
   {
     "id": "long-never-survive-nearby-supernova",
     "kind": "long",
     "publishAt": "2026-12-07T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-survive-nearby-supernova.jpg"
+    "thumbnail": "previews/thumb-never-survive-nearby-supernova.jpg",
+    "postId": "9e1b82cd-8636-458d-9541-67a184a50b84",
+    "postUrl": "https://www.youtube.com/watch?v=_WSgj48z2uo"
   },
   {
     "id": "ep151",
     "kind": "episode",
     "publishAt": "2026-12-08T07:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-12-03"
+    "status": "scheduled",
+    "notBefore": "2026-12-03",
+    "postId": "94dfae4c-bfbb-4592-9d96-3daef6fef610",
+    "postUrl": "https://www.youtube.com/watch?v=ENLjPY_JP1Q"
   },
   {
     "id": "ep160",
