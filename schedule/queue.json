@@ -639,19 +639,25 @@
     "id": "ep160",
     "kind": "episode",
     "publishAt": "2026-12-08T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "e5158c00-12f9-4c66-b276-22685ad542f7",
+    "postUrl": "https://www.youtube.com/watch?v=ImuQySchOb4"
   },
   {
     "id": "ep059",
     "kind": "episode",
     "publishAt": "2026-12-08T19:30:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "66b243fa-20c8-4905-9b3c-113d0cd3aaf5",
+    "postUrl": "https://www.youtube.com/watch?v=ld_TyzhSz4E"
   },
   {
     "id": "ep161",
     "kind": "episode",
     "publishAt": "2026-12-09T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "0655870a-b60c-486c-a147-c70a5596181e",
+    "postUrl": "https://www.youtube.com/watch?v=qx6mMCAsCSU"
   },
   {
     "id": "long-never-see-before-big-bang",
