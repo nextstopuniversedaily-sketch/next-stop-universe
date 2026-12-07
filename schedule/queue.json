@@ -663,21 +663,27 @@
     "id": "long-never-see-before-big-bang",
     "kind": "long",
     "publishAt": "2026-12-09T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-see-before-big-bang.jpg"
+    "thumbnail": "previews/thumb-never-see-before-big-bang.jpg",
+    "postId": "053b0696-651b-4a24-befd-b769e71ed556",
+    "postUrl": "https://www.youtube.com/watch?v=OqKAMoT9C8k"
   },
   {
     "id": "ep136",
     "kind": "episode",
     "publishAt": "2026-12-10T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "8d80a750-f78e-4660-9fb4-b29f520e6983",
+    "postUrl": "https://www.youtube.com/watch?v=6RJgxpR2NYU"
   },
   {
     "id": "ep162",
     "kind": "episode",
     "publishAt": "2026-12-10T19:30:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "9e5a2941-291e-418b-87ab-d1d62d2e1c8e",
+    "postUrl": "https://www.youtube.com/watch?v=s7iYifUi53Q"
   },
   {
     "id": "ep152",
