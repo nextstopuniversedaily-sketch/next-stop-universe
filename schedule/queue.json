@@ -689,22 +689,28 @@
     "id": "ep152",
     "kind": "episode",
     "publishAt": "2026-12-11T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-12-03"
+    "status": "scheduled",
+    "notBefore": "2026-12-03",
+    "postId": "5915b84d-2a28-471a-95b3-ab33c371c288",
+    "postUrl": "https://www.youtube.com/watch?v=lLqaC__5bJw"
   },
   {
     "id": "long-never-swim-on-titan",
     "kind": "long",
     "publishAt": "2026-12-11T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-swim-on-titan.jpg"
+    "thumbnail": "previews/thumb-never-swim-on-titan.jpg",
+    "postId": "5bf70db2-3144-4df9-9dbf-b538fb3bd5aa",
+    "postUrl": "https://www.youtube.com/watch?v=eYpDSXTuY2E"
   },
   {
     "id": "ep163",
     "kind": "episode",
     "publishAt": "2026-12-12T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "b8d96844-2dda-4bad-ad79-03e53fc4b582",
+    "postUrl": "https://www.youtube.com/watch?v=eXgJ-I2r7cI"
   },
   {
     "id": "ep060",
