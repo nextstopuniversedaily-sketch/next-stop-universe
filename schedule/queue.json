@@ -716,19 +716,25 @@
     "id": "ep060",
     "kind": "episode",
     "publishAt": "2026-12-12T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "59441443-a024-47cf-a7d5-2850be69f360",
+    "postUrl": "https://www.youtube.com/watch?v=19CeGu9vUvQ"
   },
   {
     "id": "ep164",
     "kind": "episode",
     "publishAt": "2026-12-12T19:30:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "d2095259-3b86-46b2-95ab-1fe6b18fa959",
+    "postUrl": "https://www.youtube.com/watch?v=jjndeIZ6vyU"
   },
   {
     "id": "ep137",
     "kind": "episode",
     "publishAt": "2026-12-13T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "17effaa9-96f0-4b6d-bea3-8bd4c42029e9",
+    "postUrl": "https://www.youtube.com/watch?v=K9slYc-YDOI"
   },
   {
     "id": "long-never-fall-through-earth",
