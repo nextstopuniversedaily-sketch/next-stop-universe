@@ -740,22 +740,28 @@
     "id": "long-never-fall-through-earth",
     "kind": "long",
     "publishAt": "2026-12-13T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-fall-through-earth.jpg"
+    "thumbnail": "previews/thumb-never-fall-through-earth.jpg",
+    "postId": "17e9235c-7e72-4d14-bada-f9b841b315d8",
+    "postUrl": "https://www.youtube.com/watch?v=vgluLmTq4ZU"
   },
   {
     "id": "ep165",
     "kind": "episode",
     "publishAt": "2026-12-14T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "83fd8a8c-b475-4593-901b-2ce7eb833f9f",
+    "postUrl": "https://www.youtube.com/watch?v=eWAZV7vd8Bc"
   },
   {
     "id": "ep153",
     "kind": "episode",
     "publishAt": "2026-12-14T19:30:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-12-03"
+    "status": "scheduled",
+    "notBefore": "2026-12-03",
+    "postId": "d5d190da-ca6a-4e47-89a4-60fd63306d55",
+    "postUrl": "https://www.youtube.com/watch?v=palAJfGykxg"
   },
   {
     "id": "ep166",
