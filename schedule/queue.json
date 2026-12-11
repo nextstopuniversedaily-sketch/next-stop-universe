@@ -767,22 +767,28 @@
     "id": "ep166",
     "kind": "episode",
     "publishAt": "2026-12-15T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "d0976823-8c01-46fc-99bf-691d8a09ace7",
+    "postUrl": "https://www.youtube.com/watch?v=vZFkLN96ym8"
   },
   {
     "id": "ep061",
     "kind": "episode",
     "publishAt": "2026-12-15T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "scheduled",
+    "notBefore": "2026-11-27",
+    "postId": "63fdba58-c01c-4ca3-8c85-aa4cee90c13b",
+    "postUrl": "https://www.youtube.com/watch?v=lBofS6ECfcQ"
   },
   {
     "id": "long-never-want-solar-superstorm",
     "kind": "long",
     "publishAt": "2026-12-15T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-want-solar-superstorm.jpg"
+    "thumbnail": "previews/thumb-never-want-solar-superstorm.jpg",
+    "postId": "b28353e8-c7ef-4aa0-9a24-7bca4de93aa1",
+    "postUrl": "https://www.youtube.com/watch?v=tp7MBXJNWSg"
   },
   {
     "id": "ep167",
