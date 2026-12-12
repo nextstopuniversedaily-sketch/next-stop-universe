@@ -794,19 +794,25 @@
     "id": "ep167",
     "kind": "episode",
     "publishAt": "2026-12-16T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "844b7056-8c68-4768-b69a-4773a0184c34",
+    "postUrl": "https://www.youtube.com/watch?v=AIEoVrFgqrY"
   },
   {
     "id": "ep138",
     "kind": "episode",
     "publishAt": "2026-12-16T19:30:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "1d384fda-03db-4abe-a799-712bbcaf6f7b",
+    "postUrl": "https://www.youtube.com/watch?v=PAEdlMgmXd8"
   },
   {
     "id": "ep168",
     "kind": "episode",
     "publishAt": "2026-12-17T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "0b700fb6-bf60-4659-9bb9-6503752e731c",
+    "postUrl": "https://www.youtube.com/watch?v=CoSyi8mGd8A"
   },
   {
     "id": "long-never-meet-another-you",
