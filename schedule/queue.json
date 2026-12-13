@@ -818,22 +818,28 @@
     "id": "long-never-meet-another-you",
     "kind": "long",
     "publishAt": "2026-12-17T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-meet-another-you.jpg"
+    "thumbnail": "previews/thumb-never-meet-another-you.jpg",
+    "postId": "becc86ff-a6c1-4ebe-8925-6a7710c08cd2",
+    "postUrl": "https://www.youtube.com/watch?v=QU1PRdptMAo"
   },
   {
     "id": "ep062",
     "kind": "episode",
     "publishAt": "2026-12-18T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "scheduled",
+    "notBefore": "2026-11-27",
+    "postId": "482899b5-2aea-436c-b975-adbdb738df5f",
+    "postUrl": "https://www.youtube.com/watch?v=U6_rD4rvvhs"
   },
   {
     "id": "ep169",
     "kind": "episode",
     "publishAt": "2026-12-18T19:30:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "cd0f25af-5ae3-4e32-85f3-e95397796b8e",
+    "postUrl": "https://www.youtube.com/watch?v=PQO96YMwIjM"
   },
   {
     "id": "ep139",
