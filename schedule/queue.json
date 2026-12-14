@@ -845,21 +845,27 @@
     "id": "ep139",
     "kind": "episode",
     "publishAt": "2026-12-19T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "1b304287-0865-47fb-ad6e-865e97217401",
+    "postUrl": "https://www.youtube.com/watch?v=Y98FHPjBImw"
   },
   {
     "id": "long-never-survive-rogue-planet",
     "kind": "long",
     "publishAt": "2026-12-19T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-survive-rogue-planet.jpg"
+    "thumbnail": "previews/thumb-never-survive-rogue-planet.jpg",
+    "postId": "09e7b1d2-6f11-4ce1-bdd3-b8613f1232a1",
+    "postUrl": "https://www.youtube.com/watch?v=dF_qKWVGUNM"
   },
   {
     "id": "ep170",
     "kind": "episode",
     "publishAt": "2026-12-20T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "4a74ca14-8bfb-493b-b278-1423600c6e87",
+    "postUrl": "https://www.youtube.com/watch?v=dL-i5E-P-Nw"
   },
   {
     "id": "ep063",
