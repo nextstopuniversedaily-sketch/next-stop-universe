@@ -871,20 +871,26 @@
     "id": "ep063",
     "kind": "episode",
     "publishAt": "2026-12-20T19:30:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "scheduled",
+    "notBefore": "2026-11-27",
+    "postId": "a311ba2a-9634-4537-9679-05f952f248c4",
+    "postUrl": "https://www.youtube.com/watch?v=DVfkBfvPi00"
   },
   {
     "id": "ep171",
     "kind": "episode",
     "publishAt": "2026-12-21T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "17f56655-0211-41e6-a9aa-55249d004cff",
+    "postUrl": "https://www.youtube.com/watch?v=N_mDFwRapwI"
   },
   {
     "id": "ep140",
     "kind": "episode",
     "publishAt": "2026-12-21T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "3c35d235-2d31-41f6-81bd-d8b6ed77966e",
+    "postUrl": "https://www.youtube.com/watch?v=JzGRrNY9_ew"
   },
   {
     "id": "long-never-swim-europa-ocean",
