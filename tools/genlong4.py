@@ -69,7 +69,7 @@ VIDEOS.append(dict(
     tags=["edge of the universe", "why you'd never reach the edge of the universe", "does the universe have an edge",
           "what is at the end of the universe", "observable universe", "how big is the universe", "is the universe infinite",
           "voyager 1", "one light-day", "most distant galaxy", "mom-z14", "expanding universe", "shape of the universe"] + COMMON_TAGS,
-    thumbnail={"wiki": ["Observable universe"], "query": "Observable universe", "white": "NO EDGE", "accent": "EVER..",
+    thumbnail={"files": [M83, STEPHAN], "query": "spiral galaxy", "white": "NO EDGE", "accent": "EVER..",
                "astronaut": [0.82, 0.74], "focus": [0.5, 0.5], "zoom": 1.0, "astronaut_size": 64},
     segments=[
         title("Pick a direction. Now fly straight, forever. Would you hit a wall? Fall off an edge? Here's the strange part. "
@@ -131,7 +131,7 @@ VIDEOS.append(dict(
             headline="Slipping away"),
 
         img("So, let's break the rules completely. Imagine I could snap my fingers and put you there, right now, at the edge of the observable "
-            "universe. Forty-six billion light-years away.", wiki=["Observable universe"], chapter="Standing at the edge", headline="Standing at the edge"),
+            "universe. Forty-six billion light-years away.", [ROSE], chapter="Standing at the edge", headline="Standing at the edge"),
         img("What would you see? A wall? A cliff? Darkness?", [B68], headline="What would you see?"),
         img("No. You'd see galaxies. In every direction. A sky that looks very much like ours.", [LENS], headline="More galaxies"),
         img("And if you turned your telescope back toward home, you wouldn't find the Earth. You wouldn't even find the Milky Way. You'd see the hot, "
@@ -162,7 +162,7 @@ VIDEOS.append(dict(
         img("And that moment didn't happen far away. It happened everywhere. Including right here, in the spot where you're sitting now.",
             [DESERT], headline="It happened right here"),
         img("So why would you never reach the edge of the universe? Because you can't fly to yesterday. You've been standing on the very place "
-            "where it all began, your whole life.", ["Night over Chajnantor (2016 04 09 ALMA Central Array Reproj-CC).jpg"], chapter="The verdict", headline="You can't fly to yesterday"),
+            "where it all began, your whole life.", ["Guisard - Milky Way.jpg"], chapter="The verdict", headline="You can't fly to yesterday"),
         question("My last question. Which impossible question should we try to answer next? Tell us in the comments.",
                  "Which question should we try next?"),
         end(OUTRO, [MW], "Milky Way night sky"),
@@ -185,11 +185,11 @@ VIDEOS.append(dict(
     tags=["why you'd never travel back in time", "is time travel possible", "time travel", "time travel to the past", "time dilation",
           "sergei krikalev", "stephen hawking time traveler party", "wormhole time machine", "grandfather paradox", "einstein relativity",
           "chronology protection", "black hole time"] + COMMON_TAGS,
-    thumbnail={"files": [TRAILS], "query": "star trails", "white": "NO WAY", "accent": "BACK..",
+    thumbnail={"files": [WORMHOLE], "query": "wormhole", "white": "NO WAY", "accent": "BACK..",
                "astronaut": [0.82, 0.74], "focus": [0.5, 0.45], "zoom": 1.0, "astronaut_size": 64},
     segments=[
         title("If you could go back to one day in your life, which one would it be? Here's the startling part. Time travel is real. People have "
-              "already done it. But only in one direction.", [TRAILS], "star trails", "One direction only"),
+              "already done it. But only in one direction.", [TRAILS2], "star trails", "One direction only"),
         img(SUB_LINE + "Today we find out why the future is open, and the past is locked. And stay to the end, for the one problem with time machines "
             "that the movies never mention.", [ISSMORN], subscribe=True),
 
@@ -200,7 +200,7 @@ VIDEOS.append(dict(
         card("So when he came home, he was about one fiftieth of a second younger than he should have been. He had landed, very slightly, "
              "in the future.", "0.02 seconds", "into his own future", "after 803 days in orbit"),
         img("It sounds like a trick. But in nineteen seventy-one, two scientists proved it with passenger planes. They bought tickets for four atomic clocks, "
-            "and flew them around the world.", [TRAILS2], headline="Clocks with plane tickets"),
+            "and flew them around the world.", [TRAILS], headline="Clocks with plane tickets"),
         img("When the clocks came home, they no longer agreed with the ones left behind. They were off by billionths of a second. "
             "Just the kind of difference Einstein had predicted.", [EINSTEIN], headline="Einstein was right"),
 
@@ -228,7 +228,7 @@ VIDEOS.append(dict(
             [SAIL], headline="Seeing is not going"),
 
         img("So could you go there? Surprisingly, the equations don't simply say no. In nineteen forty-nine, the mathematician Kurt Gödel found a "
-            "solution to Einstein's own equations, where time loops back on itself.", wiki=["Kurt Gödel"], chapter="The loophole",
+            "solution to Einstein's own equations, where time loops back on itself.", [CARINA], chapter="The loophole",
             headline="The loophole"),
         img("In his universe, you could set off on a long journey, always moving forward, and arrive before you left. There was just one "
             "problem. The whole universe had to be spinning. And as far as we can tell, ours isn't.", [M83], headline="A spinning universe"),
@@ -246,13 +246,13 @@ VIDEOS.append(dict(
                  "Which moment in the past would you visit?"),
 
         img("Now suppose you do it anyway. You go back, and by accident you stop your grandparents from ever meeting. So you're never born. So who went "
-            "back?", [CITY], chapter="The grandfather problem", headline="The grandfather problem"),
+            "back?", ["Sweden - Stockholm 36 - full moon over the city (6943506838).jpg"], chapter="The grandfather problem", headline="The grandfather problem"),
         img("Scientists have three ways out. The first says you simply can't do it. Whatever you try, something will go wrong. You'll slip. You'll miss the train. "
             "The past already includes your visit.", wiki=["Astronomical clock", "Prague astronomical clock"], headline="One: you always fail"),
         img("The second says you arrive in a different history. You change that world. But yours stays exactly as it was.", [HUDF],
             headline="Two: another history"),
         img("And the third is the simplest. Nature never lets you go. In nineteen ninety-two, Stephen Hawking proposed that the laws of physics always step "
-            "in to prevent a time machine.", ["Binary Black Hole.jpg"], headline="Three: nature says no"),
+            "in to prevent a time machine.", [BINARYBH], headline="Three: nature says no"),
         img("He joked that it keeps the universe safe for historians.", [PILLARS], headline="Safe for historians"),
 
         img("Hawking even ran an experiment. On the twenty-eighth of June, two thousand nine, he threw a party for time travellers, in Cambridge. There were balloons, "
@@ -325,7 +325,7 @@ VIDEOS.append(dict(
             "In twenty twenty-five, a new study made it a coin toss. About fifty-fifty, over the next ten billion years.", [ANTENNAE],
             headline="A 50-50 collision"),
         img("If it happens, don't worry. Stars are so far apart that almost none of them would hit each other. You'd just get a spectacular sky.",
-            [MICE], headline="A spectacular sky"),
+            [STEPHAN], headline="A spectacular sky"),
         question("My first question. If you could live forever, but you had to watch all of this happen, would you say yes? Tell us in the comments.",
                  "Would you want to live forever?", "Yes or no? Tell us in the comments."),
 
@@ -358,7 +358,7 @@ VIDEOS.append(dict(
         img("Over unthinkable ages, near misses fling most of these dead stars out of their galaxies, into the dark. The galaxy itself "
             "evaporates.", [OMEGA], headline="Galaxies evaporate"),
         img("Once in a very long while, two dead stars collide, and there's a flash. A few seconds, or a few weeks, of light. Then it's dark again for "
-            "longer than the universe has existed so far.", ["Artist's impression of a kilonova explosion.jpg"], headline="A flash in the dark"),
+            "longer than the universe has existed so far.", ["Eso1733s Artist's impression of merging neutron stars.jpg"], headline="A flash in the dark"),
 
         img("And finally, only the black holes are left. Nothing can destroy a black hole. Or so we thought.", [BH],
             chapter="The age of black holes", headline="The age of black holes"),

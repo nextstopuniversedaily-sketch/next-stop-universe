@@ -38,10 +38,11 @@
   "next stop universe"
  ],
  "thumbnail": {
-  "wiki": [
-   "Observable universe"
+  "files": [
+   "Messier83 - Heic1403a.jpg",
+   "Stephan's Quintet Hubble 2009.full.jpg"
   ],
-  "query": "Observable universe",
+  "query": "spiral galaxy",
   "white": "NO EDGE",
   "accent": "EVER..",
   "astronaut": [
@@ -347,10 +348,10 @@
    "text": "So, let's break the rules completely. Imagine I could snap my fingers and put you there, right now, at the edge of the observable universe. Forty-six billion light-years away.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "Observable universe"
+    "files": [
+     "UGC 1810 and UGC 1813 in Arp 273 (captured by the Hubble Space Telescope).jpg"
     ],
-    "query": "space"
+    "query": "UGC 1810 and UGC 1813 in Arp 273 (captured by the Hubble Space Telescope)"
    },
    "headline": "Standing at the edge"
   },
@@ -522,9 +523,9 @@
    "visual": {
     "type": "image",
     "files": [
-     "Night over Chajnantor (2016 04 09 ALMA Central Array Reproj-CC).jpg"
+     "Guisard - Milky Way.jpg"
     ],
-    "query": "Night over Chajnantor (2016 04 09 ALMA Central Array Reproj-CC)"
+    "query": "Guisard - Milky Way"
    },
    "headline": "You can't fly to yesterday"
   },

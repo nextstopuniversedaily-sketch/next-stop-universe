@@ -38,9 +38,9 @@
  ],
  "thumbnail": {
   "files": [
-   "Star Trails Above Gemini North (iotw2506a).jpg"
+   "Green Wormhole.png"
   ],
-  "query": "star trails",
+  "query": "wormhole",
   "white": "NO WAY",
   "accent": "BACK..",
   "astronaut": [
@@ -61,7 +61,7 @@
    "visual": {
     "type": "title",
     "files": [
-     "Star Trails Above Gemini North (iotw2506a).jpg"
+     "Kitt Peak National Observatory Beneath Star Trails (noirlab2512ae).jpg"
     ],
     "query": "star trails"
    }
@@ -114,9 +114,9 @@
    "visual": {
     "type": "image",
     "files": [
-     "Kitt Peak National Observatory Beneath Star Trails (noirlab2512ae).jpg"
+     "Star Trails Above Gemini North (iotw2506a).jpg"
     ],
-    "query": "Kitt Peak National Observatory Beneath Star Trails (noirlab2512ae)"
+    "query": "Star Trails Above Gemini North (iotw2506a)"
    },
    "headline": "Clocks with plane tickets"
   },
@@ -256,10 +256,10 @@
    "text": "So could you go there? Surprisingly, the equations don't simply say no. In nineteen forty-nine, the mathematician Kurt Gödel found a solution to Einstein's own equations, where time loops back on itself.",
    "visual": {
     "type": "image",
-    "wiki": [
-     "Kurt Gödel"
+    "files": [
+     "ESO - The Carina Nebula (by).jpg"
     ],
-    "query": "space"
+    "query": "ESO - The Carina Nebula (by)"
    },
    "headline": "The loophole"
   },
@@ -340,9 +340,9 @@
    "visual": {
     "type": "image",
     "files": [
-     "Earth's City Lights by DMSP, 1994-1995 (large).jpg"
+     "Sweden - Stockholm 36 - full moon over the city (6943506838).jpg"
     ],
-    "query": "Earth's City Lights by DMSP, 1994-1995 (large)"
+    "query": "Sweden - Stockholm 36 - full moon over the city (6943506838)"
    },
    "headline": "The grandfather problem"
   },
@@ -374,9 +374,9 @@
    "visual": {
     "type": "image",
     "files": [
-     "Binary Black Hole.jpg"
+     "Artist’s Impression of Heaviest Supermassive Binary Black Hole (noirlab2405a).jpg"
     ],
-    "query": "Binary Black Hole"
+    "query": "Artist’s Impression of Heaviest Supermassive Binary Black Hole (noirlab2405a)"
    },
    "headline": "Three: nature says no"
   },
