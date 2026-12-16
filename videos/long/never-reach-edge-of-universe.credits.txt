@@ -21,13 +21,12 @@ Jakub Hałun (CC BY 4.0) https://commons.wikimedia.org/wiki/File:View_of_sunset_
 Credit: NASA, ESA, and the Hubble Heritage Team (STScI/AURA)
 
 Acknowledgement: William Blair (Johns Hopkins University) (Public domain) https://commons.wikimedia.org/wiki/File:Messier83_-_Heic1403a.jpg
-Oberorka (CC0) https://commons.wikimedia.org/wiki/File:ObservableUniverseDiagram.png
+NASA, ESA, and the Hubble Heritage Team (STScI/AURA) (Public domain) https://commons.wikimedia.org/wiki/File:UGC_1810_and_UGC_1813_in_Arp_273_(captured_by_the_Hubble_Space_Telescope).jpg
 ESO (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Barnard_68.jpg
 NASA, ESA, the Hubble SM4 ERO Team and ST-ECF (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Gravitational_lensing_in_the_galaxy_cluster_Abell_370_(captured_by_the_Hubble_Space_Telescope).jpg
 ESA and the Planck Collaboration (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Cosmic_Microwave_Background_(CMB).jpeg
 P. Horálek/ESO (CC BY 4.0) https://commons.wikimedia.org/wiki/File:A_Dark_Sky_Full_of_Light_(horalek-vst-milky-way).jpg
 Colormebadd2025 (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Indian_Ocean_Tide.jpg
-NASA, ESA, and the Hubble Heritage Team (STScI/AURA) (Public domain) https://commons.wikimedia.org/wiki/File:Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg
 NASA/Apollo 17 crew; taken by either Harrison Schmitt or Ron Evans (Public domain) https://commons.wikimedia.org/wiki/File:The_Earth_seen_from_Apollo_17.jpg
 geckzilla (CC BY 2.0) https://commons.wikimedia.org/wiki/File:More_Galaxies_of_the_Shapley_Supercluster_(28330672719).png
 NASA images by Reto Stöckli, based on data from NASA and NOAA. Instrument: Terra - MODIS (Public domain) https://commons.wikimedia.org/wiki/File:Blue_Marble_Western_Hemisphere.jpg
@@ -35,4 +34,5 @@ International Gemini Observatory/NOIRLab/NSF/AURA/T. Matsopoulos (CC BY 4.0) htt
 NASA / WMAP Science Team (Public domain) https://commons.wikimedia.org/wiki/File:WMAP_2008.png
 ESO/IDA/Danish 1.5 m/R.Gendler, J-E. Ovaldsen, C. Thöne, and C. Feron. (CC BY 4.0) https://commons.wikimedia.org/wiki/File:ESO_-_The_Carina_Nebula_(by).jpg
 Tyson Dudley ty_dudley (CC0) https://commons.wikimedia.org/wiki/File:Desert_Sky_(Unsplash).jpg
+ESO/S. Guisard (www.eso.org/~sguisard) (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Guisard_-_Milky_Way.jpg
 GlacierNPS (Public domain) https://commons.wikimedia.org/wiki/File:Milky_Way_over_Big_Prairie_(16631110890).jpg

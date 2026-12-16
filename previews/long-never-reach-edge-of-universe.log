@@ -1,4 +1,4 @@
-[0;93m2026-12-16 20:47:22.031814596 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-16 21:29:11.041725823 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Long-form: Why You'd Never Reach the Edge of the Universe
   audio 473.7s (7.90 min)
   WIKI File:Webb's First Deep Field.jpg (Public domain)
@@ -49,7 +49,7 @@
   segment 26/46 [image] 8.2s
   WIKI File:Messier83 - Heic1403a.jpg (Public domain)
   segment 27/46 [image] 7.5s
-  WIKI File:ObservableUniverseDiagram.png (CC0)
+  WIKI File:UGC 1810 and UGC 1813 in Arp 273 (captured by the Hubble Space Telescope).jpg (Public domain)
   segment 28/46 [image] 13.5s
   WIKI File:Barnard 68.jpg (CC BY 4.0)
   segment 29/46 [image] 3.7s
@@ -79,11 +79,11 @@
   segment 42/46 [image] 8.6s
   WIKI File:Desert Sky (Unsplash).jpg (CC0)
   segment 43/46 [image] 8.3s
-  WIKI File:Night over Chajnantor (2016 04 09 ALMA Central Array Reproj-CC).jpg (CC BY 4.0)
+  WIKI File:Guisard - Milky Way.jpg (CC BY 4.0)
   segment 44/46 [image] 11.3s
   segment 45/46 [question] 7.1s
   WIKI File:Milky Way over Big Prairie (16631110890).jpg (Public domain)
   segment 46/46 [end] 17.0s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/long/never-reach-edge-of-universe.mp4 (53.8 MB, 7.90 min)
-  WIKI File:ObservableUniverseDiagram.png (CC0)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/long/never-reach-edge-of-universe.mp4 (52.0 MB, 7.90 min)
+  WIKI File:Messier83 - Heic1403a.jpg (Public domain)
 thumbnail -> /home/runner/work/next-stop-universe/next-stop-universe/previews/thumb-never-reach-edge-of-universe.jpg
