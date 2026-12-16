@@ -1,0 +1,86 @@
+[0;93m2026-12-16 20:34:58.499263115 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Long-form: Why You'd Never Outlive the Universe
+  audio 519.1s (8.65 min)
+  WIKI File:Looking at the Cat’s Eye Nebula with Hubble (potm2602b).jpg (CC BY 4.0)
+  segment 1/45 [title] 15.0s
+  WIKI File:Good Morning From the International Space Station.jpg (Public domain)
+  segment 2/45 [image] 20.0s
+  WIKI File:A New View of the Tarantula Nebula.jpg (Public domain)
+  segment 3/45 [image] 8.1s
+  segment 4/45 [card] 10.7s
+  WIKI File:Orion Nebula - Hubble 2006 mosaic 18000.jpg (Public domain)
+  segment 5/45 [image] 12.6s
+  WIKI File:Artist’s impression of the red supergiant star Antares.jpg (CC BY 4.0)
+  segment 6/45 [image] 14.0s
+  WIKI File:Hubble reveals the Ring Nebula’s true shape.jpg (Public domain)
+  segment 7/45 [image] 8.2s
+  WIKI File:Icy Earth-mass Rogue Planet (SVS14380).jpg (Public domain)
+  segment 8/45 [image] 4.1s
+  WIKI File:Antennae galaxies xl.jpg (Public domain)
+  segment 9/45 [image] 16.9s
+  WIKI File:The Mice (NGC 4676)- Colliding Galaxies With Tails of Stars and Gas (2002-11-1191).jpg (Public domain)
+  segment 10/45 [image] 9.6s
+  segment 11/45 [question] 8.6s
+  WIKI File:Hubble ultra deep field high rez edit1.jpg (Public domain)
+  segment 12/45 [image] 8.4s
+  WIKI File:Gravitational lensing in the galaxy cluster Abell 370 (captured by the Hubble Space Telescope).jpg (CC BY 4.0)
+  segment 13/45 [image] 9.5s
+  WIKI File:Central regions Perseus galaxy cluster.jpg (Public domain)
+  segment 14/45 [image] 11.0s
+  WIKI File:Milky Way over Avenue of Baobabs (ann22042n).jpg (CC BY 4.0)
+  segment 15/45 [image] 15.1s
+  WIKI File:A Dark Sky Full of Light (horalek-vst-milky-way).jpg (CC BY 4.0)
+  segment 16/45 [image] 11.3s
+  WIKI File:Flaring red dwarf star (artist's impression) (opo1102a).jpg (CC BY 4.0)
+  segment 17/45 [image] 9.8s
+  WIKI File:New shot of Proxima Centauri, our nearest neighbour.jpg (CC BY 4.0)
+  segment 18/45 [image] 17.0s
+  segment 19/45 [card] 8.9s
+  segment 20/45 [card] 10.9s
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
+  segment 21/45 [image] 10.8s
+  WIKI File:Barnard 68.jpg (CC BY 4.0)
+  segment 22/45 [image] 8.8s
+  WIKI File:Artist’s impression of debris around a white dwarf star.jpg (CC BY 4.0)
+  segment 23/45 [image] 9.0s
+  WIKI File:Omega Centauri by ESO.jpg (CC BY 4.0)
+  segment 24/45 [image] 11.0s
+  WIKI File:Artist's impression of a kilonova explosion.jpg (CC BY 4.0)
+  segment 25/45 [image] 13.5s
+  WIKI File:Artist's impression of a black hole and accretion disk (Black-Hole-5K).jpg (CC BY 4.0)
+  segment 26/45 [image] 7.2s
+  WIKI File:Black hole - Messier 87 crop max res.jpg (CC BY 4.0)
+  segment 27/45 [image] 9.8s
+  segment 28/45 [card] 10.9s
+  segment 29/45 [card] 7.5s
+  WIKI File:Artist’s impression of quasar J0313-1806.jpg (CC BY 4.0)
+  segment 30/45 [image] 12.1s
+  WIKI File:Earth, Moon and Lunar Module, AS11-44-6643.jpg (Public domain)
+  segment 31/45 [image] 15.7s
+  segment 32/45 [card] 13.4s
+  WIKI File:Cosmic Microwave Background (CMB).jpeg (CC BY 4.0)
+  segment 33/45 [image] 13.1s
+  WIKI File:Webb's First Deep Field.jpg (Public domain)
+  segment 34/45 [image] 11.1s
+  WIKI File:UGC 1810 and UGC 1813 in Arp 273 (captured by the Hubble Space Telescope).jpg (Public domain)
+  segment 35/45 [image] 10.4s
+  WIKI File:ESO - The Carina Nebula (by).jpg (CC BY 4.0)
+  segment 36/45 [image] 13.6s
+  segment 37/45 [question] 8.9s
+  WIKI File:Kitt Peak National Observatory Beneath Star Trails (noirlab2512ae).jpg (CC BY 4.0)
+  segment 38/45 [image] 15.7s
+  WIKI File:Laniakea Supercluster (Cropped).png (CC BY 4.0)
+  segment 39/45 [image] 13.5s
+  segment 40/45 [card] 15.4s
+  WIKI File:Hubble Sees a Horsehead of a Different Color.jpg (CC BY 4.0)
+  segment 41/45 [image] 12.3s
+  WIKI File:Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg (Public domain)
+  segment 42/45 [image] 9.9s
+  WIKI File:Sailing beneath a sea of stars (potw2530a).jpg (CC BY 4.0)
+  segment 43/45 [image] 11.9s
+  segment 44/45 [question] 7.1s
+  WIKI File:Milky Way over Big Prairie (16631110890).jpg (Public domain)
+  segment 45/45 [end] 17.0s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/long/never-outlive-the-universe.mp4 (48.7 MB, 8.65 min)
+  WIKI File:Artist's impression of a black hole and accretion disk (Black-Hole-5K).jpg (CC BY 4.0)
+thumbnail -> /home/runner/work/next-stop-universe/next-stop-universe/previews/thumb-never-outlive-the-universe.jpg
