@@ -1,0 +1,89 @@
+[0;93m2026-12-16 20:47:22.031814596 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Long-form: Why You'd Never Reach the Edge of the Universe
+  audio 473.7s (7.90 min)
+  WIKI File:Webb's First Deep Field.jpg (Public domain)
+  segment 1/46 [title] 13.5s
+  WIKI File:Good Morning From the International Space Station.jpg (Public domain)
+  segment 2/46 [image] 17.8s
+  WIKI File:Voyager spacecraft.jpg (Public domain)
+  segment 3/46 [image] 14.4s
+  segment 4/46 [card] 11.2s
+  WIKI File:New shot of Proxima Centauri, our nearest neighbour.jpg (CC BY 4.0)
+  segment 5/46 [image] 11.9s
+  WIKI File:Milky way in Elbrus.jpg (CC BY 4.0)
+  segment 6/46 [image] 12.6s
+  WIKI File:SpaceX Starship ignition during IFT-5.jpg (CC BY 2.0)
+  segment 7/46 [image] 2.7s
+  WIKI File:Laser Towards Milky Ways Centre.jpg (CC BY 4.0)
+  segment 8/46 [image] 12.5s
+  WIKI File:Albert Einstein Head cleaned.jpg (Public domain)
+  segment 9/46 [image] 12.6s
+  WIKI File:Milky Way over Avenue of Baobabs (ann22042n).jpg (CC BY 4.0)
+  segment 10/46 [image] 12.2s
+  segment 11/46 [card] 12.0s
+  WIKI File:Earthset (art002e009288).jpg (Public domain)
+  segment 12/46 [image] 11.1s
+  segment 13/46 [question] 11.0s
+  WIKI File:Andromeda Galaxy (with h-alpha).jpg (CC BY 2.0)
+  segment 14/46 [image] 9.8s
+  WIKI File:Coma Cluster (noirlab2420a).jpg (CC BY 4.0)
+  segment 15/46 [image] 6.7s
+  WIKI File:Laniakea Supercluster (Cropped).png (CC BY 4.0)
+  segment 16/46 [image] 14.3s
+  WIKI File:Hubble ultra deep field high rez edit1.jpg (Public domain)
+  segment 17/46 [image] 9.1s
+  segment 18/46 [card] 11.6s
+  WIKI File:James Webb Space Telescope Artist Conception - 50489833002.jpg (CC BY 2.0)
+  segment 19/46 [image] 3.6s
+  WIKI File:Sailing beneath a sea of stars (potw2530a).jpg (CC BY 4.0)
+  segment 20/46 [image] 4.9s
+  WIKI File:Hot Air Balloon Ride by Sky Waltz.jpg (Public domain)
+  segment 21/46 [image] 13.0s
+  WIKI File:Stephan's Quintet Hubble 2009.full.jpg (Public domain)
+  segment 22/46 [image] 9.3s
+  WIKI File:Central regions Perseus galaxy cluster.jpg (Public domain)
+  segment 23/46 [image] 14.5s
+  segment 24/46 [card] 11.2s
+  segment 25/46 [card] 13.2s
+  WIKI File:View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028.jpg (CC BY 4.0)
+  segment 26/46 [image] 8.2s
+  WIKI File:Messier83 - Heic1403a.jpg (Public domain)
+  segment 27/46 [image] 7.5s
+  WIKI File:ObservableUniverseDiagram.png (CC0)
+  segment 28/46 [image] 13.5s
+  WIKI File:Barnard 68.jpg (CC BY 4.0)
+  segment 29/46 [image] 3.7s
+  WIKI File:Gravitational lensing in the galaxy cluster Abell 370 (captured by the Hubble Space Telescope).jpg (CC BY 4.0)
+  segment 30/46 [image] 6.7s
+  WIKI File:Cosmic Microwave Background (CMB).jpeg (CC BY 4.0)
+  segment 31/46 [image] 11.4s
+  WIKI File:A Dark Sky Full of Light (horalek-vst-milky-way).jpg (CC BY 4.0)
+  segment 32/46 [image] 8.0s
+  WIKI File:Indian Ocean Tide.jpg (CC BY 4.0)
+  segment 33/46 [image] 12.6s
+  WIKI File:Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg (Public domain)
+  segment 34/46 [image] 4.6s
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
+  segment 35/46 [image] 11.7s
+  WIKI File:More Galaxies of the Shapley Supercluster (28330672719).png (CC BY 2.0)
+  segment 36/46 [image] 8.9s
+  segment 37/46 [card] 10.4s
+  WIKI File:Blue Marble Western Hemisphere.jpg (Public domain)
+  segment 38/46 [image] 12.5s
+  segment 39/46 [question] 8.7s
+  WIKI File:Star Trails Above Gemini North (iotw2506a).jpg (CC BY 4.0)
+  segment 40/46 [image] 3.7s
+  WIKI File:WMAP 2008.png (Public domain)
+  segment 41/46 [image] 13.0s
+  WIKI File:ESO - The Carina Nebula (by).jpg (CC BY 4.0)
+  segment 42/46 [image] 8.6s
+  WIKI File:Desert Sky (Unsplash).jpg (CC0)
+  segment 43/46 [image] 8.3s
+  WIKI File:Night over Chajnantor (2016 04 09 ALMA Central Array Reproj-CC).jpg (CC BY 4.0)
+  segment 44/46 [image] 11.3s
+  segment 45/46 [question] 7.1s
+  WIKI File:Milky Way over Big Prairie (16631110890).jpg (Public domain)
+  segment 46/46 [end] 17.0s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/long/never-reach-edge-of-universe.mp4 (53.8 MB, 7.90 min)
+  WIKI File:ObservableUniverseDiagram.png (CC0)
+thumbnail -> /home/runner/work/next-stop-universe/next-stop-universe/previews/thumb-never-reach-edge-of-universe.jpg
