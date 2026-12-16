@@ -1,4 +1,4 @@
-[0;93m2026-12-16 20:34:58.499263115 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-16 21:17:45.762568179 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Long-form: Why You'd Never Outlive the Universe
   audio 519.1s (8.65 min)
   WIKI File:Looking at the Cat’s Eye Nebula with Hubble (potm2602b).jpg (CC BY 4.0)
@@ -18,7 +18,7 @@
   segment 8/45 [image] 4.1s
   WIKI File:Antennae galaxies xl.jpg (Public domain)
   segment 9/45 [image] 16.9s
-  WIKI File:The Mice (NGC 4676)- Colliding Galaxies With Tails of Stars and Gas (2002-11-1191).jpg (Public domain)
+  WIKI File:Stephan's Quintet Hubble 2009.full.jpg (Public domain)
   segment 10/45 [image] 9.6s
   segment 11/45 [question] 8.6s
   WIKI File:Hubble ultra deep field high rez edit1.jpg (Public domain)
@@ -45,7 +45,7 @@
   segment 23/45 [image] 9.0s
   WIKI File:Omega Centauri by ESO.jpg (CC BY 4.0)
   segment 24/45 [image] 11.0s
-  WIKI File:Artist's impression of a kilonova explosion.jpg (CC BY 4.0)
+  WIKI File:Eso1733s Artist's impression of merging neutron stars.jpg (CC BY 4.0)
   segment 25/45 [image] 13.5s
   WIKI File:Artist's impression of a black hole and accretion disk (Black-Hole-5K).jpg (CC BY 4.0)
   segment 26/45 [image] 7.2s
@@ -81,6 +81,6 @@
   segment 44/45 [question] 7.1s
   WIKI File:Milky Way over Big Prairie (16631110890).jpg (Public domain)
   segment 45/45 [end] 17.0s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/long/never-outlive-the-universe.mp4 (48.7 MB, 8.65 min)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/long/never-outlive-the-universe.mp4 (48.6 MB, 8.65 min)
   WIKI File:Artist's impression of a black hole and accretion disk (Black-Hole-5K).jpg (CC BY 4.0)
 thumbnail -> /home/runner/work/next-stop-universe/next-stop-universe/previews/thumb-never-outlive-the-universe.jpg
