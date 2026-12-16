@@ -896,22 +896,28 @@
     "id": "long-never-swim-europa-ocean",
     "kind": "long",
     "publishAt": "2026-12-21T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-swim-europa-ocean.jpg"
+    "thumbnail": "previews/thumb-never-swim-europa-ocean.jpg",
+    "postId": "6c828f74-26af-446f-98fa-c30d144cd064",
+    "postUrl": "https://www.youtube.com/watch?v=nV7JM_9-kVo"
   },
   {
     "id": "ep172",
     "kind": "episode",
     "publishAt": "2026-12-22T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "655fc53d-a6d7-4514-b730-d906df45593c",
+    "postUrl": "https://www.youtube.com/watch?v=ZFYyGlS1Us4"
   },
   {
     "id": "ep064",
     "kind": "episode",
     "publishAt": "2026-12-22T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "scheduled",
+    "notBefore": "2026-11-27",
+    "postId": "a17c6c8a-03b3-456d-b462-bd5aa475791e",
+    "postUrl": "https://www.youtube.com/watch?v=u9Sdwer-KZs"
   },
   {
     "id": "ep173",
