@@ -1,0 +1,551 @@
+{
+ "slug": "never-reach-edge-of-universe",
+ "series": "Why You'd Never",
+ "kicker": "WHY YOU'D NEVER...",
+ "title": "Why You'd Never Reach the Edge of the Universe",
+ "screen_title": "Why You'd Never Reach the Edge of the Universe",
+ "subtitle": "A journey that gets longer as you travel",
+ "yt_title": "Why You'd Never Reach the Edge of the Universe",
+ "intro": "If you flew in a straight line forever, would you hit a wall, fall off an edge, or come back to where you started? We leave Earth, pass Voyager 1, cross the Milky Way, and chase the most distant galaxy ever confirmed, to find out why the edge of the universe is a place you can point at, but never arrive.",
+ "questions": [
+  "If you could ride a light beam anywhere, where would you go?",
+  "Does the universe go on forever, or does it end somewhere?",
+  "Which impossible question should we try to answer next?"
+ ],
+ "hashtags": "#universe #space #astronomy #cosmology #science",
+ "tags": [
+  "edge of the universe",
+  "why you'd never reach the edge of the universe",
+  "does the universe have an edge",
+  "what is at the end of the universe",
+  "observable universe",
+  "how big is the universe",
+  "is the universe infinite",
+  "voyager 1",
+  "one light-day",
+  "most distant galaxy",
+  "mom-z14",
+  "expanding universe",
+  "shape of the universe",
+  "space documentary",
+  "space facts",
+  "science explained",
+  "astronomy for beginners",
+  "space",
+  "universe",
+  "astronomy",
+  "nasa",
+  "next stop universe"
+ ],
+ "thumbnail": {
+  "wiki": [
+   "Observable universe"
+  ],
+  "query": "Observable universe",
+  "white": "NO EDGE",
+  "accent": "EVER..",
+  "astronaut": [
+   0.82,
+   0.74
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "astronaut_size": 64
+ },
+ "segments": [
+  {
+   "chapter": "Fly straight, forever",
+   "text": "Pick a direction. Now fly straight, forever. Would you hit a wall? Fall off an edge? Here's the strange part. Every second you travel, the finish line moves away from you, faster than light.",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Webb's First Deep Field.jpg"
+    ],
+    "query": "Webb First Deep Field"
+   }
+  },
+  {
+   "text": "Welcome to Next Stop: Universe. If you enjoy calm, easy-to-follow journeys through space, tap subscribe. Tonight we try to reach the edge of the universe. And stay to the end, because by then you'll know where the edge really is. It's not where you think.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Good Morning From the International Space Station.jpg"
+    ],
+    "query": "Good Morning From the International Space Station"
+   },
+   "subscribe": true
+  },
+  {
+   "chapter": "Our best attempt so far",
+   "text": "Let's start with the farthest thing we've ever sent. Voyager 1. It left Earth in nineteen seventy-seven, and it has been flying outward ever since, at about seventeen kilometers every second.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Voyager spacecraft.jpg"
+    ],
+    "query": "Voyager spacecraft"
+   },
+   "headline": "Our best attempt"
+  },
+  {
+   "text": "In November twenty twenty-six, it finally reached one light-day from Earth. That means light covers in a single day what took Voyager forty-nine years.",
+   "visual": {
+    "type": "card",
+    "big": "1 light-day",
+    "label": "after 49 years of flying",
+    "sub": "Voyager 1, November 2026"
+   }
+  },
+  {
+   "text": "The next star, Proxima Centauri, is more than four light-years away. At Voyager's speed, that's about seventy-five thousand years. And that's just next door.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "New shot of Proxima Centauri, our nearest neighbour.jpg"
+    ],
+    "query": "New shot of Proxima Centauri, our nearest neighbour"
+   },
+   "headline": "Next door: 75,000 years"
+  },
+  {
+   "text": "So what about the edge of everything we can see? At that speed, you'd need more than eight hundred trillion years. The universe itself isn't even fourteen billion years old.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Milky way in Elbrus.jpg"
+    ],
+    "query": "Milky way in Elbrus"
+   },
+   "headline": "800 trillion years"
+  },
+  {
+   "text": "Clearly, we need a faster ship.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "SpaceX Starship ignition during IFT-5.jpg"
+    ],
+    "query": "SpaceX Starship ignition during IFT-5"
+   },
+   "headline": "We need a faster ship"
+  },
+  {
+   "chapter": "The perfect spaceship",
+   "text": "So let's cheat. Imagine an engine that never runs out, pushing you gently, all the time. Just strong enough that you feel your normal weight, as if you were standing on Earth.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Laser Towards Milky Ways Centre.jpg"
+    ],
+    "query": "Laser Towards Milky Ways Centre"
+   },
+   "headline": "The perfect spaceship"
+  },
+  {
+   "text": "After a year, you'd be doing about three quarters of the speed of light. And now Einstein steps in. The faster you go, the slower your clock ticks compared to the clocks at home.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Albert Einstein Head cleaned.jpg"
+    ],
+    "query": "Albert Einstein Head cleaned"
+   },
+   "headline": "Your clock slows down"
+  },
+  {
+   "text": "The centre of our galaxy is about twenty-six thousand light-years away. On your ship, you'd get there in around twenty years. You'd still recognise yourself in the mirror.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Milky Way over Avenue of Baobabs (ann22042n).jpg"
+    ],
+    "query": "Milky Way over Avenue of Baobabs (ann22042n)"
+   },
+   "headline": "20 years to the galaxy's centre"
+  },
+  {
+   "text": "And the Andromeda galaxy, two and a half million light-years away? About twenty-eight years of your life. You could leave as a young adult, and arrive before you retire.",
+   "visual": {
+    "type": "card",
+    "big": "28 years",
+    "label": "to the Andromeda galaxy",
+    "sub": "measured on your own clock"
+   }
+  },
+  {
+   "text": "But look back. On Earth, two and a half million years have gone by. Everyone you ever knew, every city, every language, is gone. There's no one left to tell.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earthset (art002e009288).jpg"
+    ],
+    "query": "Earthset (art002e009288)"
+   },
+   "headline": "2.5 million years at home"
+  },
+  {
+   "text": "So here's my first question. If you could ride that ship anywhere, knowing you could never come home to the same world, where would you go? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Where would you go, if you could never return?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "Leaving the neighbourhood",
+   "text": "Andromeda is still our own neighbourhood. Beyond it are galaxies in every direction. Hundreds of billions of them, maybe trillions.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Andromeda Galaxy (with h-alpha).jpg"
+    ],
+    "query": "Andromeda Galaxy (with h-alpha)"
+   },
+   "headline": "Galaxies everywhere"
+  },
+  {
+   "text": "They gather in clusters, with hundreds or thousands of galaxies bound together by gravity.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Coma Cluster (noirlab2420a).jpg"
+    ],
+    "query": "Coma Cluster (noirlab2420a)"
+   },
+   "headline": "Clusters"
+  },
+  {
+   "text": "And the clusters link up into giant threads and walls. This is our own supercluster, Laniakea. Its name means immense heaven in Hawaiian, and the Milky Way is one tiny dot inside it.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Laniakea Supercluster (Cropped).png"
+    ],
+    "query": "Laniakea Supercluster (Cropped)"
+   },
+   "headline": "Laniakea: immense heaven"
+  },
+  {
+   "text": "And the deeper you look, the younger everything gets. Because light takes time to travel, far away also means long ago.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hubble ultra deep field high rez edit1.jpg"
+    ],
+    "query": "Hubble ultra deep field high rez edit1"
+   },
+   "headline": "Far away means long ago"
+  },
+  {
+   "text": "The most distant galaxy confirmed so far is called Mom z fourteen. We see it as it was just two hundred and eighty million years after the Big Bang.",
+   "visual": {
+    "type": "card",
+    "big": "MoM-z14",
+    "label": "the most distant galaxy confirmed so far",
+    "sub": "found by the Webb telescope"
+   }
+  },
+  {
+   "text": "So surely that's the edge? Let's fly there.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "James Webb Space Telescope Artist Conception - 50489833002.jpg"
+    ],
+    "query": "James Webb Space Telescope Artist Conception - 50489833002"
+   },
+   "headline": "Is that the edge?"
+  },
+  {
+   "chapter": "The road gets longer",
+   "text": "And this is where the journey breaks. Because space itself is stretching.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Sailing beneath a sea of stars (potw2530a).jpg"
+    ],
+    "query": "Sailing beneath a sea of stars (potw2530a)"
+   },
+   "headline": "Space is stretching"
+  },
+  {
+   "text": "Picture dots on a balloon. Blow it up, and every dot moves away from every other dot. No dot is in the middle. None of them is moving across the rubber. The rubber itself grows.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hot Air Balloon Ride by Sky Waltz.jpg"
+    ],
+    "query": "Hot Air Balloon Ride by Sky Waltz"
+   },
+   "headline": "Dots on a balloon"
+  },
+  {
+   "text": "Galaxies are like that. And the farther away one is, the more space there is in between to stretch. So it recedes faster.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Stephan's Quintet Hubble 2009.full.jpg"
+    ],
+    "query": "Stephan's Quintet Hubble 2009.full"
+   },
+   "headline": "Farther means faster"
+  },
+  {
+   "text": "Beyond about fourteen and a half billion light-years, galaxies are receding from us faster than light. They're not breaking Einstein's rules. Nothing is racing through space. It's the space that's growing.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Central regions Perseus galaxy cluster.jpg"
+    ],
+    "query": "Central regions Perseus galaxy cluster"
+   },
+   "headline": "Faster than light"
+  },
+  {
+   "text": "So there's a line out there, about eighteen billion light-years away. Anything past it, you can never reach. Not even if you left today, at the speed of light.",
+   "visual": {
+    "type": "card",
+    "big": "18 billion",
+    "label": "light-years: the point of no arrival"
+   }
+  },
+  {
+   "text": "And here's the number that keeps me up at night. Around ninety-four percent of the galaxies we could see are already past that line. Their old light still reaches us. But we can never go to them.",
+   "visual": {
+    "type": "card",
+    "big": "94%",
+    "label": "of visible galaxies are already out of reach"
+   }
+  },
+  {
+   "text": "It's like seeing a lighthouse from a ship that's drifting out to sea. You can see the light. You'll just never reach the shore.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028.jpg"
+    ],
+    "query": "View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028"
+   },
+   "headline": "A light you can't reach"
+  },
+  {
+   "text": "And it gets lonelier. Every year, roughly another galaxy's worth of stars slips over that line, forever.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Messier83 - Heic1403a.jpg"
+    ],
+    "query": "Messier83 - Heic1403a"
+   },
+   "headline": "Slipping away"
+  },
+  {
+   "chapter": "Standing at the edge",
+   "text": "So, let's break the rules completely. Imagine I could snap my fingers and put you there, right now, at the edge of the observable universe. Forty-six billion light-years away.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Observable universe"
+    ],
+    "query": "space"
+   },
+   "headline": "Standing at the edge"
+  },
+  {
+   "text": "What would you see? A wall? A cliff? Darkness?",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Barnard 68.jpg"
+    ],
+    "query": "Barnard 68"
+   },
+   "headline": "What would you see?"
+  },
+  {
+   "text": "No. You'd see galaxies. In every direction. A sky that looks very much like ours.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Gravitational lensing in the galaxy cluster Abell 370 (captured by the Hubble Space Telescope).jpg"
+    ],
+    "query": "Gravitational lensing in the galaxy cluster Abell 370 (captured by the Hubble Space Telescope)"
+   },
+   "headline": "More galaxies"
+  },
+  {
+   "text": "And if you turned your telescope back toward home, you wouldn't find the Earth. You wouldn't even find the Milky Way. You'd see the hot, glowing fog of the young universe.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Cosmic Microwave Background (CMB).jpeg"
+    ],
+    "query": "Cosmic Microwave Background (CMB)"
+   },
+   "headline": "Looking back at home"
+  },
+  {
+   "text": "Because from there, we are the edge. Someone out there could be looking at us right now, wondering what lies beyond.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way).jpg"
+    ],
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)"
+   },
+   "headline": "We are someone's edge"
+  },
+  {
+   "text": "The edge of the observable universe is like the horizon at sea. It's real. You can point at it. But it isn't a place. It's only how far you can see from where you're standing.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Indian Ocean Tide.jpg"
+    ],
+    "query": "Indian Ocean Tide"
+   },
+   "headline": "It's a horizon"
+  },
+  {
+   "chapter": "Is there a real edge?",
+   "text": "So what's beyond that horizon? Is there a real edge, somewhere?",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg"
+    ],
+    "query": "Pillars of creation 2014 HST WFC3-UVIS full-res denoised"
+   },
+   "headline": "Is there a real edge?"
+  },
+  {
+   "text": "Scientists have tried to measure the shape of space itself. If it were curved like the surface of a ball, you could fly straight, and eventually come back to where you began.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Earth seen from Apollo 17.jpg"
+    ],
+    "query": "The Earth seen from Apollo 17"
+   },
+   "headline": "Could you come back around?"
+  },
+  {
+   "text": "But as far as we can tell, space is flat, to within less than one percent. That hints it may simply go on. Perhaps forever.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "More Galaxies of the Shapley Supercluster (28330672719).png"
+    ],
+    "query": "More Galaxies of the Shapley Supercluster (28330672719)"
+   },
+   "headline": "As flat as we can measure"
+  },
+  {
+   "text": "One study in twenty eleven worked out that the whole universe should be at least two hundred and fifty times bigger than the part we can see. And that's the minimum.",
+   "visual": {
+    "type": "card",
+    "big": "250 times",
+    "label": "bigger than what we can see",
+    "sub": "at least, says one 2011 estimate"
+   }
+  },
+  {
+   "text": "And if it's finite, it still doesn't need a wall. Think of an ant walking on a ball. It can walk forever and never find an edge. The ball isn't endless. It just has no end.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Blue Marble Western Hemisphere.jpg"
+    ],
+    "query": "Blue Marble Western Hemisphere"
+   },
+   "headline": "No end, but not endless"
+  },
+  {
+   "text": "So here's my second question. Do you think the universe goes on forever? Or does it stop somewhere? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Does the universe go on forever?",
+    "sub": "Yes or no? Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "Where the edge really is",
+   "text": "Now, as promised. Where is the edge, really?",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Star Trails Above Gemini North (iotw2506a).jpg"
+    ],
+    "query": "Star Trails Above Gemini North (iotw2506a)"
+   },
+   "headline": "Where is the edge?"
+  },
+  {
+   "text": "When we look as far as we possibly can, we don't reach a place. We reach a time. The oldest light there is, set free about three hundred and eighty thousand years after the beginning.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "WMAP 2008.png"
+    ],
+    "query": "WMAP 2008"
+   },
+   "headline": "Not a place. A time."
+  },
+  {
+   "text": "So the edge of the universe isn't out there, in space. It's back there, in the past. It's the moment when everything began.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ESO - The Carina Nebula (by).jpg"
+    ],
+    "query": "ESO - The Carina Nebula (by)"
+   },
+   "headline": "The edge is in the past"
+  },
+  {
+   "text": "And that moment didn't happen far away. It happened everywhere. Including right here, in the spot where you're sitting now.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Desert Sky (Unsplash).jpg"
+    ],
+    "query": "Desert Sky (Unsplash)"
+   },
+   "headline": "It happened right here"
+  },
+  {
+   "chapter": "The verdict",
+   "text": "So why would you never reach the edge of the universe? Because you can't fly to yesterday. You've been standing on the very place where it all began, your whole life.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Night over Chajnantor (2016 04 09 ALMA Central Array Reproj-CC).jpg"
+    ],
+    "query": "Night over Chajnantor (2016 04 09 ALMA Central Array Reproj-CC)"
+   },
+   "headline": "You can't fly to yesterday"
+  },
+  {
+   "text": "My last question. Which impossible question should we try to answer next? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Which question should we try next?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "text": "If this one bent your brain a little, give it a like, and share it with someone who asks big questions. Subscribe for more in this series. And tell us in the comments which question we should try to answer next. See you there.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Milky Way over Big Prairie (16631110890).jpg"
+    ],
+    "query": "Milky Way night sky",
+    "big": "THANKS FOR WATCHING"
+   }
+  }
+ ]
+}

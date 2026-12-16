@@ -1,0 +1,534 @@
+{
+ "slug": "never-travel-back-in-time",
+ "series": "Why You'd Never",
+ "kicker": "WHY YOU'D NEVER...",
+ "title": "Why You'd Never Travel Back in Time",
+ "screen_title": "Why You'd Never Travel Back in Time",
+ "subtitle": "The future is open. The past is locked.",
+ "yt_title": "Why You'd Never Travel Back in Time (But You Can Go Forward)",
+ "intro": "Time travel to the future is real, and people have already done it. So why can't you go back? We meet the cosmonaut who lives in his own future, the party Stephen Hawking threw for time travellers, wormholes, paradoxes, and one problem the movies never mention: the Earth won't be there when you arrive.",
+ "questions": [
+  "Would you take a one-way trip to the future?",
+  "Which moment in the past would you visit?",
+  "Which impossible question should we try to answer next?"
+ ],
+ "hashtags": "#timetravel #space #physics #einstein #science",
+ "tags": [
+  "why you'd never travel back in time",
+  "is time travel possible",
+  "time travel",
+  "time travel to the past",
+  "time dilation",
+  "sergei krikalev",
+  "stephen hawking time traveler party",
+  "wormhole time machine",
+  "grandfather paradox",
+  "einstein relativity",
+  "chronology protection",
+  "black hole time",
+  "space documentary",
+  "space facts",
+  "science explained",
+  "astronomy for beginners",
+  "space",
+  "universe",
+  "astronomy",
+  "nasa",
+  "next stop universe"
+ ],
+ "thumbnail": {
+  "files": [
+   "Star Trails Above Gemini North (iotw2506a).jpg"
+  ],
+  "query": "star trails",
+  "white": "NO WAY",
+  "accent": "BACK..",
+  "astronaut": [
+   0.82,
+   0.74
+  ],
+  "focus": [
+   0.5,
+   0.45
+  ],
+  "zoom": 1.0,
+  "astronaut_size": 64
+ },
+ "segments": [
+  {
+   "chapter": "One direction only",
+   "text": "If you could go back to one day in your life, which one would it be? Here's the startling part. Time travel is real. People have already done it. But only in one direction.",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Star Trails Above Gemini North (iotw2506a).jpg"
+    ],
+    "query": "star trails"
+   }
+  },
+  {
+   "text": "Welcome to Next Stop: Universe. If you enjoy calm, easy-to-follow journeys through space, tap subscribe. Today we find out why the future is open, and the past is locked. And stay to the end, for the one problem with time machines that the movies never mention.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Good Morning From the International Space Station.jpg"
+    ],
+    "query": "Good Morning From the International Space Station"
+   },
+   "subscribe": true
+  },
+  {
+   "chapter": "A real time traveller",
+   "text": "Meet a real time traveller. His name is Sergei Krikalev. He's a cosmonaut, and he spent eight hundred and three days in orbit.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The station pictured from the SpaceX Crew Dragon 5.jpg"
+    ],
+    "query": "The station pictured from the SpaceX Crew Dragon 5"
+   },
+   "headline": "A real time traveller"
+  },
+  {
+   "text": "Up there, he circled the Earth at more than seven and a half kilometers every second. And when you move that fast, your time runs a little slower than everyone else's.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola.jpg"
+    ],
+    "query": "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola"
+   },
+   "headline": "Fast means slow"
+  },
+  {
+   "text": "So when he came home, he was about one fiftieth of a second younger than he should have been. He had landed, very slightly, in the future.",
+   "visual": {
+    "type": "card",
+    "big": "0.02 seconds",
+    "label": "into his own future",
+    "sub": "after 803 days in orbit"
+   }
+  },
+  {
+   "text": "It sounds like a trick. But in nineteen seventy-one, two scientists proved it with passenger planes. They bought tickets for four atomic clocks, and flew them around the world.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Kitt Peak National Observatory Beneath Star Trails (noirlab2512ae).jpg"
+    ],
+    "query": "Kitt Peak National Observatory Beneath Star Trails (noirlab2512ae)"
+   },
+   "headline": "Clocks with plane tickets"
+  },
+  {
+   "text": "When the clocks came home, they no longer agreed with the ones left behind. They were off by billionths of a second. Just the kind of difference Einstein had predicted.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Albert Einstein Head cleaned.jpg"
+    ],
+    "query": "Albert Einstein Head cleaned"
+   },
+   "headline": "Einstein was right"
+  },
+  {
+   "chapter": "Your feet are younger",
+   "text": "Gravity does it too. The stronger the gravity, the slower time passes. That means your feet are ageing more slowly than your head.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Moon over Horizon - ISS - August 30 2026 (55502157806).jpg"
+    ],
+    "query": "Moon over Horizon - ISS - August 30 2026 (55502157806)"
+   },
+   "headline": "Your feet are younger"
+  },
+  {
+   "text": "That's not a joke. In twenty ten, scientists raised one very precise clock just thirty-three centimeters above another. The higher one ticked faster.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Pocket watch of William S. Haynes.jpg"
+    ],
+    "query": "Pocket watch of William S. Haynes"
+   },
+   "headline": "33 centimeters was enough"
+  },
+  {
+   "text": "The satellites that guide your phone have to correct for both effects, every single day. Without that, your map would drift by kilometers.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "GPS satellite constellation.jpg"
+    ],
+    "query": "GPS satellite constellation"
+   },
+   "headline": "Your phone knows"
+  },
+  {
+   "text": "So the recipe for travelling to the future is simple. Go very fast, or get very close to something very heavy.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist's impression of a black hole and accretion disk (Black-Hole-5K).jpg"
+    ],
+    "query": "Artist's impression of a black hole and accretion disk (Black-Hole-5K)"
+   },
+   "headline": "The recipe"
+  },
+  {
+   "text": "Park near the edge of a giant black hole, and one hour for you could be years for everyone at home. Come back, and you've skipped ahead. No magic. Just physics.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Black hole - Messier 87 crop max res.jpg"
+    ],
+    "query": "Black hole - Messier 87 crop max res"
+   },
+   "headline": "Skipping ahead"
+  },
+  {
+   "text": "So here's my first question. If someone offered you a one-way trip, a thousand years into the future, would you go? Yes or no? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "One-way trip to the year 3027: would you go?",
+    "sub": "Yes or no? Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "You can see the past",
+   "text": "Now let's turn around. What about the past? In one way, you see it all the time.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way).jpg"
+    ],
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)"
+   },
+   "headline": "You can see the past"
+  },
+  {
+   "text": "The Moon you see is a little over a second old. The Sun, about eight minutes.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earth, Moon and Lunar Module, AS11-44-6643.jpg"
+    ],
+    "query": "Earth, Moon and Lunar Module, AS11-44-6643"
+   },
+   "headline": "The Moon, one second ago"
+  },
+  {
+   "text": "And the Andromeda galaxy, the farthest thing most people can see with their own eyes? That light left two and a half million years ago, long before there was anyone like us to look up.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Andromeda Galaxy (with h-alpha).jpg"
+    ],
+    "query": "Andromeda Galaxy (with h-alpha)"
+   },
+   "headline": "2.5 million years ago"
+  },
+  {
+   "text": "Turn that around. If someone sixty-six million light-years away had an impossibly good telescope, they could be watching the last dinosaurs. Right now.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Tyrannosaurus Rex (Zhengzhou).jpg"
+    ],
+    "query": "Tyrannosaurus Rex (Zhengzhou)"
+   },
+   "headline": "Someone could watch the dinosaurs"
+  },
+  {
+   "text": "So the past isn't gone. Its light is still out there, flying through space. But seeing it is not the same as going there.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Sailing beneath a sea of stars (potw2530a).jpg"
+    ],
+    "query": "Sailing beneath a sea of stars (potw2530a)"
+   },
+   "headline": "Seeing is not going"
+  },
+  {
+   "chapter": "The loophole",
+   "text": "So could you go there? Surprisingly, the equations don't simply say no. In nineteen forty-nine, the mathematician Kurt Gödel found a solution to Einstein's own equations, where time loops back on itself.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Kurt Gödel"
+    ],
+    "query": "space"
+   },
+   "headline": "The loophole"
+  },
+  {
+   "text": "In his universe, you could set off on a long journey, always moving forward, and arrive before you left. There was just one problem. The whole universe had to be spinning. And as far as we can tell, ours isn't.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Messier83 - Heic1403a.jpg"
+    ],
+    "query": "Messier83 - Heic1403a"
+   },
+   "headline": "A spinning universe"
+  },
+  {
+   "text": "Then, in nineteen eighty-eight, Kip Thorne and his colleagues found another idea. A wormhole. A tunnel with two mouths, connecting two places in space.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Green Wormhole.png"
+    ],
+    "query": "Green Wormhole"
+   },
+   "headline": "A tunnel through space"
+  },
+  {
+   "text": "Take one mouth on a very fast trip, and bring it back. Its clock has fallen behind. Now the two ends of the tunnel sit at two different times. Walk through it, and you step into yesterday.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Gravitational lensing in the galaxy cluster Abell 370 (captured by the Hubble Space Telescope).jpg"
+    ],
+    "query": "Gravitational lensing in the galaxy cluster Abell 370 (captured by the Hubble Space Telescope)"
+   },
+   "headline": "Step into yesterday"
+  },
+  {
+   "text": "But to hold it open, you'd need something called exotic matter, with negative energy. Nobody knows how to make enough of it. And nobody has ever seen a wormhole.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Barnard 68.jpg"
+    ],
+    "query": "Barnard 68"
+   },
+   "headline": "Nobody has ever seen one"
+  },
+  {
+   "text": "And there's a catch that almost no film tells you. Even if you built one, you could never travel back to before the machine was switched on.",
+   "visual": {
+    "type": "card",
+    "big": "Day one",
+    "label": "is as far back as you could go"
+   }
+  },
+  {
+   "text": "So no dinosaurs. No pyramids being built. If the first time machine is switched on next Tuesday, then next Tuesday is the earliest day anyone will ever visit.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hourglass with sand.jpg"
+    ],
+    "query": "Hourglass with sand"
+   },
+   "headline": "No dinosaurs for you"
+  },
+  {
+   "text": "My second question. If that rule didn't exist, which moment in the past would you visit? Just to watch. Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Which moment in the past would you visit?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "The grandfather problem",
+   "text": "Now suppose you do it anyway. You go back, and by accident you stop your grandparents from ever meeting. So you're never born. So who went back?",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earth's City Lights by DMSP, 1994-1995 (large).jpg"
+    ],
+    "query": "Earth's City Lights by DMSP, 1994-1995 (large)"
+   },
+   "headline": "The grandfather problem"
+  },
+  {
+   "text": "Scientists have three ways out. The first says you simply can't do it. Whatever you try, something will go wrong. You'll slip. You'll miss the train. The past already includes your visit.",
+   "visual": {
+    "type": "image",
+    "wiki": [
+     "Astronomical clock",
+     "Prague astronomical clock"
+    ],
+    "query": "space"
+   },
+   "headline": "One: you always fail"
+  },
+  {
+   "text": "The second says you arrive in a different history. You change that world. But yours stays exactly as it was.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hubble ultra deep field high rez edit1.jpg"
+    ],
+    "query": "Hubble ultra deep field high rez edit1"
+   },
+   "headline": "Two: another history"
+  },
+  {
+   "text": "And the third is the simplest. Nature never lets you go. In nineteen ninety-two, Stephen Hawking proposed that the laws of physics always step in to prevent a time machine.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Binary Black Hole.jpg"
+    ],
+    "query": "Binary Black Hole"
+   },
+   "headline": "Three: nature says no"
+  },
+  {
+   "text": "He joked that it keeps the universe safe for historians.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg"
+    ],
+    "query": "Pillars of creation 2014 HST WFC3-UVIS full-res denoised"
+   },
+   "headline": "Safe for historians"
+  },
+  {
+   "chapter": "The party",
+   "text": "Hawking even ran an experiment. On the twenty-eighth of June, two thousand nine, he threw a party for time travellers, in Cambridge. There were balloons, champagne, and little snacks, all laid out and ready.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Bratislava New Year Fireworks.jpg"
+    ],
+    "query": "Bratislava New Year Fireworks"
+   },
+   "headline": "The party"
+  },
+  {
+   "text": "Then he waited. And nobody came. Only the next day did he send out the invitations, so that only someone from the future could have known.",
+   "visual": {
+    "type": "card",
+    "big": "0 guests",
+    "label": "at Hawking's party",
+    "sub": "June 28, 2009"
+   }
+  },
+  {
+   "text": "Maybe that's proof. Or maybe they came, and were simply too polite to say so.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hot Air Balloon Ride by Sky Waltz.jpg"
+    ],
+    "query": "Hot Air Balloon Ride by Sky Waltz"
+   },
+   "headline": "Or too polite?"
+  },
+  {
+   "chapter": "Where is the Earth?",
+   "text": "Now, as promised. The problem the movies never mention. Let's say your machine works. You press the button, and jump back exactly one day.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Laser Towards Milky Ways Centre.jpg"
+    ],
+    "query": "Laser Towards Milky Ways Centre"
+   },
+   "headline": "One day back"
+  },
+  {
+   "text": "Where was the Earth yesterday? Not here. It's racing around the Sun at about thirty kilometers every second.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Blue Marble Western Hemisphere.jpg"
+    ],
+    "query": "Blue Marble Western Hemisphere"
+   },
+   "headline": "Yesterday, Earth was elsewhere"
+  },
+  {
+   "text": "And the Sun is circling the galaxy, at more than two hundred kilometers every second, and it takes all its planets along.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ESO - Milky Way.jpg"
+    ],
+    "query": "ESO - Milky Way"
+   },
+   "headline": "The Sun is moving too"
+  },
+  {
+   "text": "Measured against the oldest light in the universe, we're all moving at about three hundred and seventy kilometers a second. In a single day, that's thirty-two million kilometers.",
+   "visual": {
+    "type": "card",
+    "big": "32 million km",
+    "label": "how far you travel every day",
+    "sub": "more than 80 trips to the Moon"
+   }
+  },
+  {
+   "text": "So unless your machine somehow stays tied to the Earth, you'd step out into black, empty space. Yesterday's Earth would be a small blue dot, millions of kilometers away.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earthset (art002e009288).jpg"
+    ],
+    "query": "Earthset (art002e009288)"
+   },
+   "headline": "Stepping out into nothing"
+  },
+  {
+   "text": "Every time machine has to be a spaceship too.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "SpaceX Starship ignition during IFT-5.jpg"
+    ],
+    "query": "SpaceX Starship ignition during IFT-5"
+   },
+   "headline": "You'd need a spaceship, too"
+  },
+  {
+   "chapter": "The verdict",
+   "text": "So why would you never travel back in time? Because every door we've found is either closed, or opens only after it's built. Or leads to empty space.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Looking at the Cat’s Eye Nebula with Hubble (potm2602b).jpg"
+    ],
+    "query": "Looking at the Cat’s Eye Nebula with Hubble (potm2602b)"
+   },
+   "headline": "The verdict"
+  },
+  {
+   "text": "But here's a comforting thought. You are travelling through time, right now. One second per second, with everyone you love coming along. And this moment is the past that someone in the future would give anything to visit.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028.jpg"
+    ],
+    "query": "View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028"
+   },
+   "headline": "You're in someone's past"
+  },
+  {
+   "text": "My last question. Which impossible question should we try to answer next? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Which question should we try next?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "text": "If this one bent your brain a little, give it a like, and share it with someone who asks big questions. Subscribe for more in this series. And tell us in the comments which question we should try to answer next. See you there.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Milky Way over Big Prairie (16631110890).jpg"
+    ],
+    "query": "Milky Way night sky",
+    "big": "THANKS FOR WATCHING"
+   }
+  }
+ ]
+}

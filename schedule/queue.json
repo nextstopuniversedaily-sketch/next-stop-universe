@@ -1178,6 +1178,14 @@
     "notBefore": "2026-11-27"
   },
   {
+    "id": "long-never-reach-edge-of-universe",
+    "kind": "long",
+    "publishAt": "2027-01-04T18:00:00-06:00",
+    "status": "pending",
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-reach-edge-of-universe.jpg"
+  },
+  {
     "id": "ep081",
     "kind": "episode",
     "publishAt": "2027-01-05T07:00:00-06:00",
@@ -1213,6 +1221,14 @@
     "notBefore": "2026-11-27"
   },
   {
+    "id": "long-never-travel-back-in-time",
+    "kind": "long",
+    "publishAt": "2027-01-06T18:00:00-06:00",
+    "status": "pending",
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-travel-back-in-time.jpg"
+  },
+  {
     "id": "ep086",
     "kind": "episode",
     "publishAt": "2027-01-07T07:00:00-06:00",
@@ -1244,6 +1260,14 @@
     "kind": "episode",
     "publishAt": "2027-01-08T13:00:00-06:00",
     "status": "pending"
+  },
+  {
+    "id": "long-never-outlive-the-universe",
+    "kind": "long",
+    "publishAt": "2027-01-08T18:00:00-06:00",
+    "status": "pending",
+    "series": "Why You'd Never",
+    "thumbnail": "previews/thumb-never-outlive-the-universe.jpg"
   },
   {
     "id": "ep094",

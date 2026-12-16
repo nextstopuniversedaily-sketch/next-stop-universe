@@ -1,0 +1,539 @@
+{
+ "slug": "never-outlive-the-universe",
+ "series": "Why You'd Never",
+ "kicker": "WHY YOU'D NEVER...",
+ "title": "Why You'd Never Outlive the Universe",
+ "screen_title": "Why You'd Never Outlive the Universe",
+ "subtitle": "What you'd see if you could live forever",
+ "yt_title": "Why You'd Never Outlive the Universe (Even If You Lived Forever)",
+ "intro": "Suppose you could never die. What would you watch happen? We jump forward through billions, trillions and googols of years: the sky that goes empty, the last star that ever shines, the age of black holes, and the three ways scientists think everything could end, including one that new data has put back on the table.",
+ "questions": [
+  "Would you want to live forever, if you had to watch it all end?",
+  "Big freeze, big crunch or big rip: which ending would you choose?",
+  "Which impossible question should we try to answer next?"
+ ],
+ "hashtags": "#universe #space #cosmology #blackholes #science",
+ "tags": [
+  "end of the universe",
+  "how will the universe end",
+  "why you'd never outlive the universe",
+  "heat death of the universe",
+  "big crunch",
+  "big rip",
+  "last star in the universe",
+  "black hole era",
+  "hawking radiation",
+  "dark energy",
+  "desi dark energy",
+  "far future",
+  "what if you lived forever",
+  "red dwarf",
+  "space documentary",
+  "space facts",
+  "science explained",
+  "astronomy for beginners",
+  "space",
+  "universe",
+  "astronomy",
+  "nasa",
+  "next stop universe"
+ ],
+ "thumbnail": {
+  "files": [
+   "Artist's impression of a black hole and accretion disk (Black-Hole-5K).jpg"
+  ],
+  "query": "black hole accretion disk",
+  "white": "THE LAST",
+  "accent": "LIGHT..",
+  "astronaut": [
+   0.14,
+   0.8
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "astronaut_size": 64
+ },
+ "segments": [
+  {
+   "chapter": "If you could never die",
+   "text": "Imagine you could never die. You'd watch the Sun go out. Then every star in the sky, one by one, until the very last one. And here's the unsettling part. After that, the universe has barely started.",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Looking at the Cat’s Eye Nebula with Hubble (potm2602b).jpg"
+    ],
+    "query": "Cat's Eye Nebula"
+   }
+  },
+  {
+   "text": "Welcome to Next Stop: Universe. If you enjoy calm, easy-to-follow journeys through space, tap subscribe. Tonight, you're immortal. We're going to watch the universe all the way to its end. And stay until the last chapter, because new data may have changed how the story finishes.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Good Morning From the International Space Station.jpg"
+    ],
+    "query": "Good Morning From the International Space Station"
+   },
+   "subscribe": true
+  },
+  {
+   "chapter": "The party is nearly over",
+   "text": "First, a surprise. The party is already winding down. The universe made most of its stars long ago.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A New View of the Tarantula Nebula.jpg"
+    ],
+    "query": "A New View of the Tarantula Nebula"
+   },
+   "headline": "The party is nearly over"
+  },
+  {
+   "text": "Astronomers who measured it found that new stars are being born at about one thirtieth of the rate of the good old days, some eleven billion years ago.",
+   "visual": {
+    "type": "card",
+    "big": "Down 97%",
+    "label": "the birth rate of stars",
+    "sub": "compared with the peak"
+   }
+  },
+  {
+   "text": "If that decline continues, the universe may only ever make about five percent more stars than it has already. You were born late to the party, but while the lights are still on.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Orion Nebula - Hubble 2006 mosaic 18000.jpg"
+    ],
+    "query": "Orion Nebula - Hubble 2006 mosaic 18000"
+   },
+   "headline": "The lights are still on"
+  },
+  {
+   "chapter": "Five billion years",
+   "text": "Now, jump. Five billion years. Our Sun runs low on fuel, and swells into a red giant. Mercury and Venus are swallowed. The Earth is, at the very least, burned to a crisp.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist’s impression of the red supergiant star Antares.jpg"
+    ],
+    "query": "Artist’s impression of the red supergiant star Antares"
+   },
+   "headline": "5 billion years"
+  },
+  {
+   "text": "Then the Sun puffs away its outer layers, and shrinks to a glowing ember. A white dwarf, about the size of the Earth.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hubble reveals the Ring Nebula’s true shape.jpg"
+    ],
+    "query": "Hubble reveals the Ring Nebula’s true shape"
+   },
+   "headline": "A glowing ember"
+  },
+  {
+   "text": "You'd better have moved by then. Luckily, you have time.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Icy Earth-mass Rogue Planet (SVS14380).jpg"
+    ],
+    "query": "Icy Earth-mass Rogue Planet (SVS14380)"
+   },
+   "headline": "Time to move"
+  },
+  {
+   "text": "Meanwhile, our neighbour Andromeda may be coming closer. For years, scientists were sure it would crash into the Milky Way. In twenty twenty-five, a new study made it a coin toss. About fifty-fifty, over the next ten billion years.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Antennae galaxies xl.jpg"
+    ],
+    "query": "Antennae galaxies xl"
+   },
+   "headline": "A 50-50 collision"
+  },
+  {
+   "text": "If it happens, don't worry. Stars are so far apart that almost none of them would hit each other. You'd just get a spectacular sky.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Mice (NGC 4676)- Colliding Galaxies With Tails of Stars and Gas (2002-11-1191).jpg"
+    ],
+    "query": "The Mice (NGC 4676)- Colliding Galaxies With Tails of Stars and Gas (2002-11-1191)"
+   },
+   "headline": "A spectacular sky"
+  },
+  {
+   "text": "My first question. If you could live forever, but you had to watch all of this happen, would you say yes? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Would you want to live forever?",
+    "sub": "Yes or no? Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "The sky goes empty",
+   "text": "Jump again. More than a hundred billion years. And now something truly eerie happens. The galaxies disappear.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hubble ultra deep field high rez edit1.jpg"
+    ],
+    "query": "Hubble ultra deep field high rez edit1"
+   },
+   "headline": "100 billion years"
+  },
+  {
+   "text": "They're not destroyed. Space keeps stretching, and carries them away, until their light can no longer reach you. One by one, they fade out.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Gravitational lensing in the galaxy cluster Abell 370 (captured by the Hubble Space Telescope).jpg"
+    ],
+    "query": "Gravitational lensing in the galaxy cluster Abell 370 (captured by the Hubble Space Telescope)"
+   },
+   "headline": "They fade away"
+  },
+  {
+   "text": "All that's left is our own little group of galaxies, probably merged into one giant one. Outside it, nothing. Perfect black, in every direction.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Central regions Perseus galaxy cluster.jpg"
+    ],
+    "query": "Central regions Perseus galaxy cluster"
+   },
+   "headline": "One island in the dark"
+  },
+  {
+   "text": "Now imagine an astronomer born in that age. She looks out and sees one galaxy, alone in an endless void. There's no sign that anything else ever existed. No clue that there was a Big Bang.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Milky Way over Avenue of Baobabs (ann22042n).jpg"
+    ],
+    "query": "Milky Way over Avenue of Baobabs (ann22042n)"
+   },
+   "headline": "No clue left"
+  },
+  {
+   "text": "She might be brilliant. She might do everything right. And she'd still get the wrong answer. Which makes you wonder. What clues have already vanished, that we'll never know about?",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way).jpg"
+    ],
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)"
+   },
+   "headline": "What have we missed?"
+  },
+  {
+   "chapter": "The last star",
+   "text": "Jump again. Not billions now. Trillions of years. All the bright stars are long gone. What's left are the small ones. Red dwarfs.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Flaring red dwarf star (artist's impression) (opo1102a).jpg"
+    ],
+    "query": "Flaring red dwarf star (artist's impression) (opo1102a)"
+   },
+   "headline": "Trillions of years"
+  },
+  {
+   "text": "They're dim, and they sip their fuel so slowly that the smallest can shine for about ten trillion years. Our nearest neighbour, Proxima Centauri, is one of them. It will still be burning when the Sun has been dead for trillions of years.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "New shot of Proxima Centauri, our nearest neighbour.jpg"
+    ],
+    "query": "New shot of Proxima Centauri, our nearest neighbour"
+   },
+   "headline": "The slow burners"
+  },
+  {
+   "text": "But even they run out. Around one hundred trillion years from now, the gas is used up, and the last stars go dark.",
+   "visual": {
+    "type": "card",
+    "big": "100 trillion",
+    "label": "years until the last stars go out"
+   }
+  },
+  {
+   "text": "Let's put that on a human scale. If the whole age of stars were one long life of eighty years, then today the universe would be just four days old.",
+   "visual": {
+    "type": "card",
+    "big": "4 days old",
+    "label": "the universe today",
+    "sub": "if the age of stars were an 80-year life"
+   }
+  },
+  {
+   "text": "Think about that. Everything that ever happened. Every dinosaur, every empire, every song. It all fits in the first few days of a newborn's life.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Earth seen from Apollo 17.jpg"
+    ],
+    "query": "The Earth seen from Apollo 17"
+   },
+   "headline": "A newborn universe"
+  },
+  {
+   "chapter": "The long dark",
+   "text": "And then, one day, somewhere, the last star flickers out. And if you're still there, it's dark. But it's not over. Not even close.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Barnard 68.jpg"
+    ],
+    "query": "Barnard 68"
+   },
+   "headline": "It's not over"
+  },
+  {
+   "text": "What remains are the leftovers. White dwarfs, slowly cooling. Neutron stars. Frozen planets. And black holes.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist’s impression of debris around a white dwarf star.jpg"
+    ],
+    "query": "Artist’s impression of debris around a white dwarf star"
+   },
+   "headline": "The leftovers"
+  },
+  {
+   "text": "Over unthinkable ages, near misses fling most of these dead stars out of their galaxies, into the dark. The galaxy itself evaporates.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Omega Centauri by ESO.jpg"
+    ],
+    "query": "Omega Centauri by ESO"
+   },
+   "headline": "Galaxies evaporate"
+  },
+  {
+   "text": "Once in a very long while, two dead stars collide, and there's a flash. A few seconds, or a few weeks, of light. Then it's dark again for longer than the universe has existed so far.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist's impression of a kilonova explosion.jpg"
+    ],
+    "query": "Artist's impression of a kilonova explosion"
+   },
+   "headline": "A flash in the dark"
+  },
+  {
+   "chapter": "The age of black holes",
+   "text": "And finally, only the black holes are left. Nothing can destroy a black hole. Or so we thought.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist's impression of a black hole and accretion disk (Black-Hole-5K).jpg"
+    ],
+    "query": "Artist's impression of a black hole and accretion disk (Black-Hole-5K)"
+   },
+   "headline": "The age of black holes"
+  },
+  {
+   "text": "In the nineteen seventies, Stephen Hawking worked out that black holes must glow, ever so faintly. And as they glow, they shrink.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Black hole - Messier 87 crop max res.jpg"
+    ],
+    "query": "Black hole - Messier 87 crop max res"
+   },
+   "headline": "Black holes leak"
+  },
+  {
+   "text": "A black hole as heavy as the Sun would need about ten to the power of sixty-seven years to vanish. That's a one with sixty-seven zeros behind it.",
+   "visual": {
+    "type": "card",
+    "big": "1 + 67 zeros",
+    "label": "years, for a small black hole"
+   }
+  },
+  {
+   "text": "And the biggest ones? Around ten to the power of one hundred years. That number has a name. A googol.",
+   "visual": {
+    "type": "card",
+    "big": "A googol",
+    "label": "years, for the biggest black holes",
+    "sub": "a 1 with 100 zeros"
+   }
+  },
+  {
+   "text": "Right at the end, the last black hole doesn't fade quietly. In its final second, it explodes in a burst of light. Perhaps the last light the universe will ever make.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist’s impression of quasar J0313-1806.jpg"
+    ],
+    "query": "Artist’s impression of quasar J0313-1806"
+   },
+   "headline": "The last light"
+  },
+  {
+   "text": "And you, floating there, immortal? Not so fast. In twenty twenty-five, three scientists in the Netherlands calculated that this kind of slow evaporation may affect everything. Even the Moon. Even a human body.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earth, Moon and Lunar Module, AS11-44-6643.jpg"
+    ],
+    "query": "Earth, Moon and Lunar Module, AS11-44-6643"
+   },
+   "headline": "Even you"
+  },
+  {
+   "text": "Their estimate for you is around ten to the power of ninety years. So no, you would not outlive the last black holes. Even an immortal body would slowly glow away into nothing.",
+   "visual": {
+    "type": "card",
+    "big": "1 + 90 zeros",
+    "label": "years, until you evaporate",
+    "sub": "a theoretical estimate, 2025"
+   }
+  },
+  {
+   "chapter": "Three endings",
+   "text": "After that, there's only a thin, cold mist of particles, drifting farther and farther apart. Nothing happens. And it goes on not happening, forever. This is called the Big Freeze.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Cosmic Microwave Background (CMB).jpeg"
+    ],
+    "query": "Cosmic Microwave Background (CMB)"
+   },
+   "headline": "Ending one: the Big Freeze"
+  },
+  {
+   "text": "It's what most scientists expect. But it isn't the only ending. Everything depends on dark energy, the mysterious something that's pushing space apart.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Webb's First Deep Field.jpg"
+    ],
+    "query": "Webb's First Deep Field"
+   },
+   "headline": "It depends on dark energy"
+  },
+  {
+   "text": "If it grew stronger, it could one day tear apart galaxies, then stars, then planets, and at last, atoms themselves. That's the Big Rip.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "UGC 1810 and UGC 1813 in Arp 273 (captured by the Hubble Space Telescope).jpg"
+    ],
+    "query": "UGC 1810 and UGC 1813 in Arp 273 (captured by the Hubble Space Telescope)"
+   },
+   "headline": "Ending two: the Big Rip"
+  },
+  {
+   "text": "And if it weakened, and then reversed? Gravity would win. Space would stop growing, and fall back in. Everything would come back together, hotter and hotter, in one final blaze. The Big Crunch.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ESO - The Carina Nebula (by).jpg"
+    ],
+    "query": "ESO - The Carina Nebula (by)"
+   },
+   "headline": "Ending three: the Big Crunch"
+  },
+  {
+   "text": "Here's my second question. If you had to choose, which ending would you pick? Freeze, rip, or crunch? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Freeze, rip, or crunch?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "What changed",
+   "text": "Now, as promised. The new data. In Arizona, an instrument called DESI has been building the biggest three D map of the universe ever made. It now holds more than forty-seven million galaxies and quasars.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Kitt Peak National Observatory Beneath Star Trails (noirlab2512ae).jpg"
+    ],
+    "query": "Kitt Peak National Observatory Beneath Star Trails (noirlab2512ae)"
+   },
+   "headline": "47 million galaxies"
+  },
+  {
+   "text": "And it found a hint that dark energy may be getting weaker. It isn't proof. The signal has gone up and down as the data were rechecked. The full results are expected in twenty twenty-seven.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Laniakea Supercluster (Cropped).png"
+    ],
+    "query": "Laniakea Supercluster (Cropped)"
+   },
+   "headline": "A hint, not proof"
+  },
+  {
+   "text": "One physicist at Cornell worked out what could follow, if the hint is real. In his model, the universe stops growing in about eleven billion years. And ends in a crunch, about twenty billion years from now.",
+   "visual": {
+    "type": "card",
+    "big": "20 billion",
+    "label": "years left, in one new model"
+   }
+  },
+  {
+   "text": "If he's right, there would be no long dark. No googol years. No last star. The universe would be near the middle of its life right now. Middle-aged, just like some of us.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hubble Sees a Horsehead of a Different Color.jpg"
+    ],
+    "query": "Hubble Sees a Horsehead of a Different Color"
+   },
+   "headline": "Middle-aged?"
+  },
+  {
+   "chapter": "The verdict",
+   "text": "So why would you never outlive the universe? Because even if you never died, the thing you're made of would. You aren't separate from it. You're a piece of it.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg"
+    ],
+    "query": "Pillars of creation 2014 HST WFC3-UVIS full-res denoised"
+   },
+   "headline": "You're a piece of it"
+  },
+  {
+   "text": "But look at when you happen to live. Out of all those endless dark ages, you're here in the brief, bright moment when there are stars to look at. And someone to look at them with.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Sailing beneath a sea of stars (potw2530a).jpg"
+    ],
+    "query": "Sailing beneath a sea of stars (potw2530a)"
+   },
+   "headline": "The bright moment"
+  },
+  {
+   "text": "My last question. Which impossible question should we try to answer next? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Which question should we try next?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "text": "If this one bent your brain a little, give it a like, and share it with someone who asks big questions. Subscribe for more in this series. And tell us in the comments which question we should try to answer next. See you there.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Milky Way over Big Prairie (16631110890).jpg"
+    ],
+    "query": "Milky Way night sky",
+    "big": "THANKS FOR WATCHING"
+   }
+  }
+ ]
+}
