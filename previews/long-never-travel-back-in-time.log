@@ -1,7 +1,7 @@
-[0;93m2026-12-16 20:58:35.295934986 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[0;93m2026-12-16 21:39:11.174633545 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Long-form: Why You'd Never Travel Back in Time
   audio 471.8s (7.86 min)
-  WIKI File:Star Trails Above Gemini North (iotw2506a).jpg (CC BY 4.0)
+  WIKI File:Kitt Peak National Observatory Beneath Star Trails (noirlab2512ae).jpg (CC BY 4.0)
   segment 1/44 [title] 11.8s
   WIKI File:Good Morning From the International Space Station.jpg (Public domain)
   segment 2/44 [image] 19.1s
@@ -10,7 +10,7 @@
   WIKI File:ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola.jpg (Public domain)
   segment 4/44 [image] 11.3s
   segment 5/44 [card] 9.6s
-  WIKI File:Kitt Peak National Observatory Beneath Star Trails (noirlab2512ae).jpg (CC BY 4.0)
+  WIKI File:Star Trails Above Gemini North (iotw2506a).jpg (CC BY 4.0)
   segment 6/44 [image] 12.3s
   WIKI File:Albert Einstein Head cleaned.jpg (Public domain)
   segment 7/44 [image] 11.7s
@@ -35,8 +35,7 @@
   segment 17/44 [image] 11.8s
   WIKI File:Sailing beneath a sea of stars (potw2530a).jpg (CC BY 4.0)
   segment 18/44 [image] 8.8s
-  - skip File:Kurt_gödel.jpg: looks like a chart/blank
-  NASA 'space' -> international-space-station-mockup-training_52233924879_o: International Space Station mockup training
+  WIKI File:ESO - The Carina Nebula (by).jpg (CC BY 4.0)
   segment 19/44 [image] 15.2s
   WIKI File:Messier83 - Heic1403a.jpg (Public domain)
   segment 20/44 [image] 14.8s
@@ -50,14 +49,14 @@
   WIKI File:Hourglass with sand.jpg (CC BY 2.0)
   segment 25/44 [image] 12.1s
   segment 26/44 [question] 9.1s
-  WIKI File:Earth's City Lights by DMSP, 1994-1995 (large).jpg (Public domain)
+  WIKI File:Sweden - Stockholm 36 - full moon over the city (6943506838).jpg (CC BY 2.0)
   segment 27/44 [image] 10.3s
   - skip File:Astronomical_clock_by_Novello_Dondi_Padova_XV_century.jpg: license 'CC BY-SA 4.0'
   WIKI File:Astronomical_Clock_(8341899828).jpg (CC BY 2.0)
   segment 28/44 [image] 13.0s
   WIKI File:Hubble ultra deep field high rez edit1.jpg (Public domain)
   segment 29/44 [image] 8.0s
-  WIKI File:Binary Black Hole.jpg (CC BY 4.0)
+  WIKI File:Artist’s Impression of Heaviest Supermassive Binary Black Hole (noirlab2405a).jpg (CC BY 4.0)
   segment 30/44 [image] 12.9s
   WIKI File:Pillars of creation 2014 HST WFC3-UVIS full-res denoised.jpg (Public domain)
   segment 31/44 [image] 4.1s
@@ -84,6 +83,6 @@
   segment 43/44 [question] 7.1s
   WIKI File:Milky Way over Big Prairie (16631110890).jpg (Public domain)
   segment 44/44 [end] 17.0s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/long/never-travel-back-in-time.mp4 (55.7 MB, 7.86 min)
-  WIKI File:Star Trails Above Gemini North (iotw2506a).jpg (CC BY 4.0)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/long/never-travel-back-in-time.mp4 (54.5 MB, 7.86 min)
+  WIKI File:Green Wormhole.png (CC0)
 thumbnail -> /home/runner/work/next-stop-universe/next-stop-universe/previews/thumb-never-travel-back-in-time.jpg

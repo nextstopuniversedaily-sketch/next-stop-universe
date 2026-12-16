@@ -1,8 +1,8 @@
-International Gemini Observatory/NOIRLab/NSF/AURA/T. Matsopoulos (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Star_Trails_Above_Gemini_North_(iotw2506a).jpg
+DESI Collaboration/DOE/KPNO/NOIRLab/NSF/AURA/L. Tyas (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Kitt_Peak_National_Observatory_Beneath_Star_Trails_(noirlab2512ae).jpg
 Scott Kelly (Public domain) https://commons.wikimedia.org/wiki/File:Good_Morning_From_the_International_Space_Station.jpg
 NASA (Public domain) https://commons.wikimedia.org/wiki/File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg
 NASA/Nicole Mann (Public domain) https://commons.wikimedia.org/wiki/File:ISS-68_NASA_astronaut_Frank_Rubio_peers_through_a_window_in_the_cupola.jpg
-DESI Collaboration/DOE/KPNO/NOIRLab/NSF/AURA/L. Tyas (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Kitt_Peak_National_Observatory_Beneath_Star_Trails_(noirlab2512ae).jpg
+International Gemini Observatory/NOIRLab/NSF/AURA/T. Matsopoulos (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Star_Trails_Above_Gemini_North_(iotw2506a).jpg
 Oren Jack Turner (Public domain) https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg
 Kevin M. Gill (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Moon_over_Horizon_-_ISS_-_August_30_2026_(55502157806).jpg
 Eden Aviv (CC0) https://commons.wikimedia.org/wiki/File:Pocket_watch_of_William_S._Haynes.jpg
@@ -14,6 +14,7 @@ NASA / Apollo 11 (Public domain) https://commons.wikimedia.org/wiki/File:Earth,_
 Adam Evans (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Andromeda_Galaxy_(with_h-alpha).jpg
 Gary Todd (CC0) https://commons.wikimedia.org/wiki/File:Tyrannosaurus_Rex_(Zhengzhou).jpg
 P. Romaniuk/ESO (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Sailing_beneath_a_sea_of_stars_(potw2530a).jpg
+ESO/IDA/Danish 1.5 m/R.Gendler, J-E. Ovaldsen, C. Thöne, and C. Feron. (CC BY 4.0) https://commons.wikimedia.org/wiki/File:ESO_-_The_Carina_Nebula_(by).jpg
 Credit: NASA, ESA, and the Hubble Heritage Team (STScI/AURA)
 
 Acknowledgement: William Blair (Johns Hopkins University) (Public domain) https://commons.wikimedia.org/wiki/File:Messier83_-_Heic1403a.jpg
@@ -21,10 +22,10 @@ JohnsonMartin (CC0) https://commons.wikimedia.org/wiki/File:Green_Wormhole.png
 NASA, ESA, the Hubble SM4 ERO Team and ST-ECF (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Gravitational_lensing_in_the_galaxy_cluster_Abell_370_(captured_by_the_Hubble_Space_Telescope).jpg
 ESO (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Barnard_68.jpg
 John Morgan (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Hourglass_with_sand.jpg
-Data: Marc Imhoff/NASA GSFC, Christopher Elvidge/NOAA NGDC; Image: Craig Mayhew and Robert Simmon/NASA GSFC (Public domain) https://commons.wikimedia.org/wiki/File:Earth%27s_City_Lights_by_DMSP,_1994-1995_(large).jpg
+McKay Savage from London, UK (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Sweden_-_Stockholm_36_-_full_moon_over_the_city_(6943506838).jpg
 Steve Collis from Melbourne, Australia (CC BY 2.0) https://commons.wikimedia.org/wiki/File:Astronomical_Clock_(8341899828).jpg
 NASA and the European Space Agency. Edited by Noodle snacks (Public domain) https://commons.wikimedia.org/wiki/File:Hubble_ultra_deep_field_high_rez_edit1.jpg
-Jeremy Schnittman (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Binary_Black_Hole.jpg
+NOIRLab/NSF/AURA/J. daSilva/M. Zamani (CC BY 4.0) https://commons.wikimedia.org/wiki/File:Artist%E2%80%99s_Impression_of_Heaviest_Supermassive_Binary_Black_Hole_(noirlab2405a).jpg
 NASA, ESA, and the Hubble Heritage Team (STScI/AURA) (Public domain) https://commons.wikimedia.org/wiki/File:Pillars_of_creation_2014_HST_WFC3-UVIS_full-res_denoised.jpg
 Ondrejk (Public domain) https://commons.wikimedia.org/wiki/File:Bratislava_New_Year_Fireworks.jpg
 Meeta (Public domain) https://commons.wikimedia.org/wiki/File:Hot_Air_Balloon_Ride_by_Sky_Waltz.jpg
