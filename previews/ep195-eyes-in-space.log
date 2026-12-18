@@ -1,19 +1,14 @@
-[0;93m2026-12-18 09:28:22.128039590 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 195: Space Eyes
   audio 42.0s
   WIKI File:STS-41_IOP_Test.jpg (Public domain)
   segment 1/6 [title] 4.0s
-  ! commons search failed The Earth seen from Apollo 17 'query'
-  NASA 'The Earth seen from Apollo 17' -> ast-005-290: Astronaut Donald Slayton in hatchway between Apollo and Soyuz spacecra
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
   segment 2/6 [image] 4.4s
-  ! commons search failed Good Morning From the International Space Station 'query'
-  ! no usable NASA image for 'Good Morning From the International Space Station'
+  WIKI File:Good Morning From the International Space Station.jpg (Public domain)
   segment 3/6 [image] 8.5s
   segment 4/6 [card] 6.5s
-  ! commons search failed MarsSunset 'query'
-  ! no usable NASA image for 'MarsSunset'
+  WIKI File:MarsSunset.jpg (Public domain)
   segment 5/6 [image] 8.5s
-  ! commons search failed The Earth seen from Apollo 17 'query'
-  NASA 'The Earth seen from Apollo 17' -> ast-005-290: Astronaut Donald Slayton in hatchway between Apollo and Soyuz spacecra
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
   segment 6/6 [end] 10.1s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep195.mp4 (6.8 MB)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep195.mp4 (10.0 MB)
