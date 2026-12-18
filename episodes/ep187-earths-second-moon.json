@@ -1,0 +1,91 @@
+{
+ "number": 187,
+ "title": "Second Moon",
+ "subtitle": "Did You Know Earth Sometimes Has a Second Moon?",
+ "next_stop": "The Quadrantids",
+ "yt_title": "Did You Know Earth Sometimes Has a Second Moon? 🌒 #shorts",
+ "description": "Did You Know Earth Sometimes Has a Second Moon?\n\nIn 2024 a small asteroid called 2024 PT5 was temporarily caught by Earth's gravity for about two months. Another rock, Kamoʻoalewa, follows Earth around the Sun and may be a piece of our Moon.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#moon #asteroid #space #astronomy #shorts #science",
+ "tags": [
+  "second moon",
+  "mini moon",
+  "2024 pt5",
+  "kamooalewa",
+  "quasi moon",
+  "space mystery",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "For two months in 2024, Earth had a second moon. Did you notice?",
+   "visual": {
+    "type": "title",
+    "query": "Moon over Horizon - ISS - August 30 2026 (55502157806)",
+    "wiki": [
+     "2024 PT5"
+    ],
+    "commons": [
+     "Moon over Horizon - ISS - August 30 2026 (55502157806)"
+    ]
+   }
+  },
+  {
+   "text": "It was a tiny asteroid, about ten meters wide, called 2024 PT5.",
+   "visual": {
+    "type": "image",
+    "query": "Bennu mosaic OSIRIS-REx (square)",
+    "commons": [
+     "Bennu mosaic OSIRIS-REx (square)"
+    ]
+   },
+   "headline": "A 10-meter moon"
+  },
+  {
+   "text": "Earth's gravity caught it at the end of September, and it looped around us until late November. Then it escaped.",
+   "visual": {
+    "type": "card",
+    "big": "~2 months",
+    "label": "as a mini-moon"
+   }
+  },
+  {
+   "text": "Mini-moons like this come and go. They're just too small and dark to see without big telescopes.",
+   "visual": {
+    "type": "image",
+    "query": "Star Trails Above Gemini North (iotw2506a)",
+    "commons": [
+     "Star Trails Above Gemini North (iotw2506a)"
+    ]
+   },
+   "headline": "They come and go"
+  },
+  {
+   "text": "And there's another rock, Kamo'oalewa, that travels around the Sun alongside Earth. It might even be a broken-off piece of our Moon.",
+   "visual": {
+    "type": "image",
+    "query": "Earth, Moon and Lunar Module, AS11-44-6643",
+    "commons": [
+     "Earth, Moon and Lunar Module, AS11-44-6643"
+    ]
+   },
+   "headline": "A piece of the Moon?"
+  },
+  {
+   "text": "Next stop: The Quadrantids. Should a mini-moon get a name when it visits? Comment your idea below, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Moon over Horizon - ISS - August 30 2026 (55502157806)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "Moon over Horizon - ISS - August 30 2026 (55502157806)"
+    ]
+   }
+  }
+ ]
+}

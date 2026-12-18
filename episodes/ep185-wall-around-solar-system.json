@@ -1,0 +1,88 @@
+{
+ "number": 185,
+ "title": "The Wall",
+ "subtitle": "There's an Invisible Wall Around Our Solar System",
+ "next_stop": "HD 189733b",
+ "yt_title": "There's an Invisible Wall Around Our Solar System 🧱 #shorts",
+ "description": "There's an Invisible Wall Around Our Solar System\n\nFar beyond Pluto, the Sun's wind slams into the gas between the stars, forming a boundary called the heliopause. Voyager 1 crossed it in 2012 and found a 'wall' of extremely hot, thin plasma.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#voyager #space #solarsystem #astronomy #shorts #science",
+ "tags": [
+  "heliopause",
+  "voyager 1",
+  "edge of the solar system",
+  "interstellar space",
+  "heliosphere",
+  "space mystery",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "There's an invisible wall around our solar system. Only two spacecraft have ever gone through it.",
+   "visual": {
+    "type": "title",
+    "query": "Voyager spacecraft",
+    "wiki": [
+     "Heliosphere"
+    ],
+    "commons": [
+     "Voyager spacecraft"
+    ]
+   }
+  },
+  {
+   "text": "The Sun blows out a constant wind of particles, in every direction, at more than a million kilometers per hour.",
+   "visual": {
+    "type": "image",
+    "query": "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819",
+    "commons": [
+     "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819"
+    ]
+   },
+   "headline": "The solar wind"
+  },
+  {
+   "text": "Far beyond Pluto, that wind crashes into the thin gas between the stars, and stops. That boundary is called the heliopause.",
+   "visual": {
+    "type": "image",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   },
+   "headline": "Where the Sun's wind stops"
+  },
+  {
+   "text": "In 2012, Voyager 1 crossed it and entered interstellar space. Voyager 2 followed in 2018.",
+   "visual": {
+    "type": "card",
+    "big": "2012",
+    "label": "first crossing"
+   }
+  },
+  {
+   "text": "They found the region beyond is incredibly hot, tens of thousands of degrees. But so thin, you'd feel nothing.",
+   "visual": {
+    "type": "card",
+    "big": "30,000°C+",
+    "label": "but almost empty"
+   }
+  },
+  {
+   "text": "Next stop: HD 189733b. Would you ride Voyager through the wall? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Voyager spacecraft",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "Voyager spacecraft"
+    ]
+   }
+  }
+ ]
+}

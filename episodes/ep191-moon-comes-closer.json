@@ -1,0 +1,92 @@
+{
+ "number": 191,
+ "title": "Too Close",
+ "subtitle": "What If the Moon Came Much Closer to Earth?",
+ "next_stop": "Time Dilation",
+ "yt_title": "What If the Moon Came Much Closer to Earth? 🌕 #shorts",
+ "description": "What If the Moon Came Much Closer to Earth?\n\nIf the Moon drifted to within about 18,000 km of Earth, our gravity would pull harder on its near side than its far side and tear it apart into rings.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#moon #whatif #space #astronomy #shorts #science",
+ "tags": [
+  "moon closer",
+  "roche limit",
+  "what if",
+  "tides",
+  "planetary rings",
+  "space what if",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "What if the Moon came much closer to Earth? It wouldn't crash. It would be ripped apart.",
+   "visual": {
+    "type": "title",
+    "query": "Moon over Horizon - ISS - August 30 2026 (55502157806)",
+    "wiki": [
+     "Roche limit"
+    ],
+    "commons": [
+     "Moon over Horizon - ISS - August 30 2026 (55502157806)"
+    ]
+   }
+  },
+  {
+   "text": "The closer the Moon came, the bigger it would look, and the higher the tides would rise.",
+   "visual": {
+    "type": "image",
+    "query": "Earth, Moon and Lunar Module, AS11-44-6643",
+    "commons": [
+     "Earth, Moon and Lunar Module, AS11-44-6643"
+    ]
+   },
+   "headline": "Giant tides"
+  },
+  {
+   "text": "Earth pulls harder on the Moon's near side than its far side. Up close, that difference becomes a tug of war.",
+   "visual": {
+    "type": "image",
+    "query": "Earthset (art002e009288)",
+    "commons": [
+     "Earthset (art002e009288)"
+    ]
+   },
+   "headline": "A tug of war"
+  },
+  {
+   "text": "Around eighteen thousand kilometers away, the Moon would start to break apart. This distance is called the Roche limit.",
+   "visual": {
+    "type": "card",
+    "big": "~18,000 km",
+    "label": "the Roche limit"
+   }
+  },
+  {
+   "text": "Its pieces would spread out into a giant ring around Earth, like Saturn's.",
+   "visual": {
+    "type": "image",
+    "query": "Saturn during Equinox",
+    "commons": [
+     "Saturn during Equinox"
+    ]
+   },
+   "headline": "Rings around Earth"
+  },
+  {
+   "text": "Next stop: Time Dilation. Would you want rings around Earth? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Moon over Horizon - ISS - August 30 2026 (55502157806)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "Moon over Horizon - ISS - August 30 2026 (55502157806)"
+    ]
+   }
+  }
+ ]
+}

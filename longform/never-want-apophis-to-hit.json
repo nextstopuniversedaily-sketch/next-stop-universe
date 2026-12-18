@@ -1,0 +1,479 @@
+{
+ "slug": "never-want-apophis-to-hit",
+ "series": "Why You'd Never",
+ "kicker": "WHY YOU'D NEVER...",
+ "title": "Why You'd Never Want Apophis to Hit Earth",
+ "screen_title": "Why You'd Never Want Apophis to Hit Earth",
+ "subtitle": "The asteroid that will skim past Earth on Friday, April 13, 2029",
+ "yt_title": "The Asteroid Coming Closer Than Our Satellites in 2029 (Apophis)",
+ "intro": "On Friday, April 13, 2029, a 340-meter asteroid called Apophis will pass closer to Earth than some of our satellites, bright enough to see without a telescope. Once, it was the most dangerous asteroid ever found. We follow its story, what would happen if it hit, and how we'd stop one. Stay to the end to find out where you'll be able to see it.",
+ "questions": [
+  "Did you know an asteroid is coming this close in 2029?",
+  "If we could stop it, would you trust a spacecraft to push it away?",
+  "Which space danger should we look at next?"
+ ],
+ "hashtags": "#apophis #asteroid #space #nasa #planetarydefense",
+ "tags": [
+  "apophis",
+  "asteroid apophis",
+  "apophis 2029",
+  "asteroid close approach",
+  "asteroid impact",
+  "planetary defense",
+  "dart mission",
+  "osiris-apex",
+  "near earth asteroid",
+  "why you'd never",
+  "space documentary",
+  "space facts",
+  "science explained",
+  "astronomy for beginners",
+  "space",
+  "universe",
+  "astronomy",
+  "nasa",
+  "next stop universe"
+ ],
+ "thumbnail": {
+  "files": [
+   "Bennu mosaic OSIRIS-REx (square).png"
+  ],
+  "query": "asteroid",
+  "white": "APRIL 13",
+  "accent": "2029..",
+  "astronaut": [
+   0.82,
+   0.74
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "astronaut_size": 64
+ },
+ "segments": [
+  {
+   "chapter": "Friday the 13th",
+   "text": "On Friday, April the thirteenth, twenty twenty-nine, a mountain-sized rock will fly past Earth, closer than the satellites that beam TV to your home. You'll be able to see it with your own eyes. And for a while, scientists thought it might hit us.",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Bennu mosaic OSIRIS-REx (square).png"
+    ],
+    "query": "asteroid"
+   }
+  },
+  {
+   "text": "Welcome to Next Stop: Universe. If you enjoy calm, easy-to-follow journeys through space, tap subscribe. Today, we meet the asteroid called Apophis. So, let's go.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Good Morning From the International Space Station.jpg"
+    ],
+    "query": "Good Morning From the International Space Station"
+   },
+   "subscribe": true
+  },
+  {
+   "text": "Stay to the end, because I'll tell you exactly where on Earth you'll be able to see it.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Meteor Shower (NHQ202508030001).jpg"
+    ],
+    "query": "Meteor Shower (NHQ202508030001)"
+   },
+   "headline": "Where to watch"
+  },
+  {
+   "chapter": "The most dangerous asteroid",
+   "text": "Apophis was discovered in June twenty oh four, by astronomers at Kitt Peak, in Arizona.",
+   "visual": {
+    "type": "card",
+    "big": "2004",
+    "label": "Apophis is discovered"
+   }
+  },
+  {
+   "text": "It's about three hundred and forty meters across. Taller than the Eiffel Tower, if you stood it on end.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "PIA02475 Eros' Bland Butterscotch Colors.jpg"
+    ],
+    "query": "PIA02475 Eros' Bland Butterscotch Colors"
+   },
+   "headline": "340 meters wide"
+  },
+  {
+   "text": "In December twenty oh four, the calculations came in: a two point seven percent chance of hitting Earth in twenty twenty-nine. No asteroid this big had ever scored that high.",
+   "visual": {
+    "type": "card",
+    "big": "2.7%",
+    "label": "chance of impact in 2029"
+   }
+  },
+  {
+   "text": "It was named after Apophis, the ancient Egyptian serpent of chaos and darkness.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Star Trails Above Gemini North (iotw2506a).jpg"
+    ],
+    "query": "Star Trails Above Gemini North (iotw2506a)"
+   },
+   "headline": "The god of chaos"
+  },
+  {
+   "text": "Then, as more observations came in, the danger shrank, and the twenty twenty-nine impact was ruled out. But a small chance remained for later visits.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Green Bank Telescope NRAO (cropped).jpg"
+    ],
+    "query": "Green Bank Telescope NRAO (cropped)"
+   },
+   "headline": "Ruled out... for 2029"
+  },
+  {
+   "chapter": "Pushed by sunlight",
+   "text": "Then came a twist. In twenty twenty, astronomers noticed Apophis was drifting from its predicted path, by about a hundred and seventy meters a year.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "PIA02475 Eros' Bland Butterscotch Colors.jpg"
+    ],
+    "query": "PIA02475 Eros' Bland Butterscotch Colors"
+   },
+   "headline": "A tiny drift"
+  },
+  {
+   "text": "The cause: sunlight. Apophis soaks up heat on its daytime side, and gives it off as it turns. That warmth acts like a very weak rocket engine. It's called the Yarkovsky effect.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg"
+    ],
+    "query": "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819"
+   },
+   "headline": "The Yarkovsky effect"
+  },
+  {
+   "text": "A drift that small sounds harmless. But over decades, it can decide whether an asteroid hits or misses. For a while, it kept a small chance of impact in twenty sixty-eight alive.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Bennu mosaic OSIRIS-REx (square).png"
+    ],
+    "query": "Bennu mosaic OSIRIS-REx (square)"
+   },
+   "headline": "Small pushes, big effects"
+  },
+  {
+   "text": "Only precise radar measurements in twenty twenty-one finally settled it: Apophis is safe for at least a century.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Green Bank Telescope NRAO (cropped).jpg"
+    ],
+    "query": "Green Bank Telescope NRAO (cropped)"
+   },
+   "headline": "Settled by radar"
+  },
+  {
+   "text": "First question. Did you know an asteroid is coming this close in twenty twenty-nine? Yes or no in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Did you know about Apophis?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "Closer than our satellites",
+   "text": "It will pass about thirty-two thousand kilometers above Earth's surface.",
+   "visual": {
+    "type": "card",
+    "big": "~32,000 km",
+    "label": "from Earth's surface"
+   }
+  },
+  {
+   "text": "That's closer than the satellites in geostationary orbit, the ones that carry weather data and TV, which sit about thirty-six thousand kilometers up.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-20 Thunderstorms on the Brazilian Horizon.jpg"
+    ],
+    "query": "ISS-20 Thunderstorms on the Brazilian Horizon"
+   },
+   "headline": "Inside the satellite ring"
+  },
+  {
+   "text": "And it'll be bright: a moving point of light, visible without a telescope from dark places. It's extremely rare for an asteroid this big to come this close.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Meteor Shower (NHQ202508030001).jpg"
+    ],
+    "query": "Meteor Shower (NHQ202508030001)"
+   },
+   "headline": "Visible to the naked eye"
+  },
+  {
+   "text": "Earth's gravity will tug on it as it passes. It may change its spin, shake its surface, and even trigger tiny landslides.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "PIA02475 Eros' Bland Butterscotch Colors.jpg"
+    ],
+    "query": "PIA02475 Eros' Bland Butterscotch Colors"
+   },
+   "headline": "Earth shakes it up"
+  },
+  {
+   "chapter": "The ones we miss",
+   "text": "A space rock doesn't need to be big to hurt us. On February fifteenth, twenty thirteen, a rock about twenty meters wide exploded over the Russian city of Chelyabinsk. Nobody had seen it coming.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Meteor Shower (NHQ202508030001).jpg"
+    ],
+    "query": "Meteor Shower (NHQ202508030001)"
+   },
+   "headline": "Chelyabinsk"
+  },
+  {
+   "text": "The blast shattered windows across the city. About fifteen hundred people were injured, mostly by flying glass.",
+   "visual": {
+    "type": "card",
+    "big": "~1,500",
+    "label": "people injured"
+   }
+  },
+  {
+   "text": "In nineteen oh eight, a bigger object exploded over Tunguska, in Siberia, and flattened about eighty million trees over two thousand square kilometers.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Tunguska Ereignis-1.jpg"
+    ],
+    "query": "Tunguska Ereignis-1"
+   },
+   "headline": "Tunguska"
+  },
+  {
+   "text": "That's why astronomers keep watch. Telescopes have now found tens of thousands of near-Earth asteroids, including almost all the giant ones big enough to end civilization.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Green Bank Telescope NRAO (cropped).jpg"
+    ],
+    "query": "Green Bank Telescope NRAO (cropped)"
+   },
+   "headline": "Keeping watch"
+  },
+  {
+   "text": "But many of the medium-sized ones, big enough to wipe out a city, are still unfound. NASA is building a new space telescope, NEO Surveyor, to hunt for them in infrared light.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Night sky through Rubin dome (rubin-Nightsky-through-dome).jpg"
+    ],
+    "query": "Night sky through Rubin dome (rubin-Nightsky-through-dome)"
+   },
+   "headline": "Still hunting"
+  },
+  {
+   "chapter": "If it hit",
+   "text": "So what if it did hit? Apophis wouldn't end the world. But it would destroy a region.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Chicxulub impact - artist impression.jpg"
+    ],
+    "query": "Chicxulub impact - artist impression"
+   },
+   "headline": "Not the end of the world"
+  },
+  {
+   "text": "An impact would release energy equal to more than a thousand megatons of TNT. Tens of thousands of times the bomb that destroyed Hiroshima.",
+   "visual": {
+    "type": "card",
+    "big": "1,000+",
+    "label": "megatons of energy"
+   }
+  },
+  {
+   "text": "Hitting land, it would carve a crater several kilometers wide, and flatten everything for many kilometers around.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Tunguska Ereignis-1.jpg"
+    ],
+    "query": "Tunguska Ereignis-1"
+   },
+   "headline": "A city-sized blast"
+  },
+  {
+   "text": "Hitting the ocean, it could cause tsunamis that reach faraway coasts. That's why scientists track every asteroid like this one.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-20 Thunderstorms on the Brazilian Horizon.jpg"
+    ],
+    "query": "ISS-20 Thunderstorms on the Brazilian Horizon"
+   },
+   "headline": "Or a tsunami"
+  },
+  {
+   "chapter": "How we'd stop one",
+   "text": "If we ever found one heading our way, could we stop it? In twenty twenty-two, NASA tested it.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "DART and MUBLCOM.jpg"
+    ],
+    "query": "DART and MUBLCOM"
+   },
+   "headline": "Can we stop one?"
+  },
+  {
+   "text": "The DART spacecraft flew straight into a small asteroid moon called Dimorphos, at about twenty-two thousand kilometers an hour.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Didymos dimorphos 2309 092622.png"
+    ],
+    "query": "Didymos dimorphos 2309 092622"
+   },
+   "headline": "DART hits Dimorphos"
+  },
+  {
+   "text": "It worked. The crash shortened Dimorphos's orbit by thirty-two minutes, far more than expected.",
+   "visual": {
+    "type": "card",
+    "big": "32 min",
+    "label": "orbit changed"
+   }
+  },
+  {
+   "text": "For an asteroid like Apophis, we'd need years of warning, so a small push could make it miss by thousands of kilometers.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Twin Tail Revealed in New Hubble Image of Didymos-Dimorphos System Following DART Impact (opo22056a).jpg"
+    ],
+    "query": "Twin Tail Revealed in New Hubble Image of Didymos-Dimorphos System Following DART Impact (opo22056a)"
+   },
+   "headline": "Years of warning"
+  },
+  {
+   "text": "Second question. If an asteroid was coming, would you trust a spacecraft to push it away? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Would you trust it?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "Meeting Apophis",
+   "text": "For Apophis, scientists aren't trying to stop it. They want to study it up close.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Bennu mosaic OSIRIS-REx (square).png"
+    ],
+    "query": "Bennu mosaic OSIRIS-REx (square)"
+   },
+   "headline": "A visit, not a fight"
+  },
+  {
+   "text": "NASA's OSIRIS-APEX spacecraft, the same one that brought back pieces of asteroid Bennu, is on its way to meet Apophis right after the flyby.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Bennu mosaic OSIRIS-REx (square).png"
+    ],
+    "query": "Bennu mosaic OSIRIS-REx (square)"
+   },
+   "headline": "OSIRIS-APEX"
+  },
+  {
+   "text": "Europe is planning its own mission, called Ramses, to watch the flyby. Together they'll show how Earth's gravity changes an asteroid in real time.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Dimorphos North-Up Image Composition reduced bloom.png"
+    ],
+    "query": "Dimorphos North-Up Image Composition reduced bloom"
+   },
+   "headline": "Ramses"
+  },
+  {
+   "chapter": "Where to watch",
+   "text": "And where can you see it? On the evening of April the thirteenth, twenty twenty-nine, it will be visible from Europe, Africa and western Asia, moving across the sky over a few hours.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Meteor Shower (NHQ202508030001).jpg"
+    ],
+    "query": "Meteor Shower (NHQ202508030001)"
+   },
+   "headline": "Europe, Africa, western Asia"
+  },
+  {
+   "text": "It will look like a slowly moving star. No telescope needed, just a dark sky.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way).jpg"
+    ],
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)"
+   },
+   "headline": "Look up"
+  },
+  {
+   "chapter": "The verdict",
+   "text": "So why would you never want Apophis to hit Earth? Because a single rock, only a few hundred meters wide, would carry the energy of thousands of nuclear bombs.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Chicxulub impact - artist impression.jpg"
+    ],
+    "query": "Chicxulub impact - artist impression"
+   },
+   "headline": "The verdict"
+  },
+  {
+   "text": "But this time, it won't. Instead, it gives us a once-in-thousands-of-years show, and a free lesson in how to protect our planet.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Earth seen from Apollo 17.jpg"
+    ],
+    "query": "The Earth seen from Apollo 17"
+   },
+   "headline": "A free lesson"
+  },
+  {
+   "text": "My last question. Which space danger should we look at next? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Which danger next?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "text": "If this one bent your brain a little, give it a like, and share it with someone who asks big questions. Subscribe for more in this series. And tell us in the comments which question we should try to answer next. See you there.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "The Earth seen from Apollo 17.jpg"
+    ],
+    "query": "Earth from space",
+    "big": "THANKS FOR WATCHING"
+   }
+  }
+ ]
+}

@@ -1,0 +1,485 @@
+{
+ "slug": "never-find-planet-nine",
+ "series": "Why You'd Never",
+ "kicker": "WHY YOU'D NEVER...",
+ "title": "Why You'd Never Find Planet Nine (Even If It's There)",
+ "screen_title": "Why You'd Never Find Planet Nine",
+ "subtitle": "The hidden planet at the edge of our solar system",
+ "yt_title": "Is There a Hidden Planet in Our Solar System? (Why You'd Never Find It)",
+ "intro": "Something far beyond Neptune is pulling on the most distant objects in our solar system, and nobody can see it. Astronomers call it Planet Nine: a world maybe five to ten times heavier than Earth, hiding in the dark for ten thousand years at a time. We follow the clues, the hunt, and the strangest explanation of all. Stay to the end for the telescope that might finally find it.",
+ "questions": [
+  "Do you think Planet Nine is real?",
+  "If it's found, what should we name it?",
+  "Which mystery should we investigate next?"
+ ],
+ "hashtags": "#planetnine #solarsystem #space #astronomy #mystery",
+ "tags": [
+  "planet nine",
+  "planet 9",
+  "hidden planet",
+  "planet x",
+  "kuiper belt",
+  "sedna",
+  "vera rubin observatory",
+  "outer solar system",
+  "space mystery",
+  "why you'd never",
+  "space documentary",
+  "space facts",
+  "science explained",
+  "astronomy for beginners",
+  "space",
+  "universe",
+  "astronomy",
+  "nasa",
+  "next stop universe"
+ ],
+ "thumbnail": {
+  "files": [
+   "Icy Earth-mass Rogue Planet (SVS14380).jpg"
+  ],
+  "query": "rogue planet",
+  "white": "HIDDEN",
+  "accent": "PLANET?",
+  "astronaut": [
+   0.82,
+   0.74
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "astronaut_size": 64
+ },
+ "segments": [
+  {
+   "chapter": "Something in the dark",
+   "text": "Somewhere far beyond Neptune, something big is moving through the dark. It's pulling on the farthest objects we know, bending their paths around the Sun. But when we point our telescopes at the sky, there's nothing there.",
+   "visual": {
+    "type": "title",
+    "files": [
+     "Icy Earth-mass Rogue Planet (SVS14380).jpg"
+    ],
+    "query": "rogue planet"
+   }
+  },
+  {
+   "text": "Welcome to Next Stop: Universe. If you enjoy calm, easy-to-follow journeys through space, tap subscribe. Today, we go hunting for a planet nobody has ever seen. So, let's go.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Good Morning From the International Space Station.jpg"
+    ],
+    "query": "Good Morning From the International Space Station"
+   },
+   "subscribe": true
+  },
+  {
+   "text": "Astronomers call it Planet Nine. And if it's real, it could be the biggest discovery in our solar system in almost two hundred years. Stay to the end, because there's a telescope switching on right now that might finally find it.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Neptune Full.jpg"
+    ],
+    "query": "Neptune Full"
+   },
+   "headline": "Planet Nine"
+  },
+  {
+   "chapter": "We've done this before",
+   "text": "Hunting for hidden planets isn't new. In the eighteen forties, Uranus wasn't moving quite where it should. Something unseen was tugging on it.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Neptune Full.jpg"
+    ],
+    "query": "Neptune Full"
+   },
+   "headline": "A planet found with math"
+  },
+  {
+   "text": "Two mathematicians worked out where that something should be. In eighteen forty-six, astronomers looked there, and found Neptune, within about one degree of the prediction.",
+   "visual": {
+    "type": "card",
+    "big": "1846",
+    "label": "Neptune found by math"
+   }
+  },
+  {
+   "text": "Then, in nineteen thirty, the hunt for another planet found Pluto. Today, Pluto is called a dwarf planet. But the idea of a ninth planet never went away.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Pluto in True Color - High-Res.png"
+    ],
+    "query": "Pluto in True Color - High-Res"
+   },
+   "headline": "Then came Pluto"
+  },
+  {
+   "chapter": "The strange clues",
+   "text": "Beyond Neptune lies the Kuiper Belt: a huge ring of icy worlds, from tiny snowballs to dwarf planets like Pluto and Eris.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist’s Impression of a Kuiper Belt Object.jpg"
+    ],
+    "query": "Artist’s Impression of a Kuiper Belt Object"
+   },
+   "headline": "The Kuiper Belt"
+  },
+  {
+   "text": "And far beyond that, astronomers found something odd. A handful of icy objects on enormous, stretched-out orbits, swinging out hundreds of times farther from the Sun than Earth.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Sedna mystery deepens as Hubble offers best look at farthest planetoid (artist's impression) (opo0414e).jpg"
+    ],
+    "query": "Sedna mystery deepens as Hubble offers best look at farthest planetoid (artist's impression) (opo0414e)"
+   },
+   "headline": "Distant, stretched orbits"
+  },
+  {
+   "text": "The most famous is Sedna. One trip around the Sun takes it more than ten thousand years.",
+   "visual": {
+    "type": "card",
+    "big": "10,000+",
+    "label": "years for one Sedna orbit"
+   }
+  },
+  {
+   "text": "Here's the clue. These far-flung objects should point in random directions. Instead, many of their orbits seem to be bunched together, tilted the same way, like the hands of clocks all pointing at the same time.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Rubin Oort Cloud and Kuiper Belt Illustration (rubin-Oort-Cloud-and-Kuiper-Belt).jpg"
+    ],
+    "query": "Rubin Oort Cloud and Kuiper Belt Illustration (rubin-Oort-Cloud-and-Kuiper-Belt)"
+   },
+   "headline": "Bunched together"
+  },
+  {
+   "text": "In twenty sixteen, astronomers Konstantin Batygin and Mike Brown calculated what could cause that: a hidden planet.",
+   "visual": {
+    "type": "card",
+    "big": "2016",
+    "label": "Planet Nine is proposed"
+   }
+  },
+  {
+   "text": "Here's my first question for you. Do you think Planet Nine is real? Yes or no in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Is Planet Nine real?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "What it might be like",
+   "text": "Their best estimate: a planet about five to ten times heavier than Earth, probably a small ice giant, like a mini Neptune.",
+   "visual": {
+    "type": "card",
+    "big": "5–10×",
+    "label": "the mass of Earth"
+   }
+  },
+  {
+   "text": "It would orbit hundreds of times farther away than Earth. One year there could last ten thousand to twenty thousand of ours.",
+   "visual": {
+    "type": "card",
+    "big": "10,000+",
+    "label": "Earth years per orbit"
+   }
+  },
+  {
+   "text": "From out there, the Sun would look like just a very bright star. The planet's surface, or clouds, would be colder than two hundred degrees below zero.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Star Trails Above Gemini North (iotw2506a).jpg"
+    ],
+    "query": "Star Trails Above Gemini North (iotw2506a)"
+   },
+   "headline": "A Sun like a star"
+  },
+  {
+   "text": "Where did it come from? Maybe it formed near Jupiter and Saturn, and got flung outward when the young planets were shuffling around. Or maybe our Sun stole it from another star.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Icy Earth-mass Rogue Planet (SVS14380).jpg"
+    ],
+    "query": "Icy Earth-mass Rogue Planet (SVS14380)"
+   },
+   "headline": "A stolen planet?"
+  },
+  {
+   "chapter": "Why you'd never see it",
+   "text": "So why haven't we just seen it? Because finding it is unbelievably hard. Planets don't make their own light. They only shine by reflecting sunlight.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Milky Way over Big Prairie (16631110890).jpg"
+    ],
+    "query": "Milky Way over Big Prairie (16631110890)"
+   },
+   "headline": "It doesn't shine"
+  },
+  {
+   "text": "Out there, sunlight is more than ten thousand times weaker than here. And the reflected light has to travel all the way back to us.",
+   "visual": {
+    "type": "card",
+    "big": "Very dim",
+    "label": "far fainter than Pluto"
+   }
+  },
+  {
+   "text": "On top of that, we don't know exactly where to look. The predicted area covers a huge patch of sky, and the planet barely moves from night to night.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Night sky through Rubin dome (rubin-Nightsky-through-dome).jpg"
+    ],
+    "query": "Night sky through Rubin dome (rubin-Nightsky-through-dome)"
+   },
+   "headline": "A needle in the sky"
+  },
+  {
+   "text": "And part of its likely path crosses the Milky Way, where it would be lost among millions of stars.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way).jpg"
+    ],
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)"
+   },
+   "headline": "Lost among the stars"
+  },
+  {
+   "chapter": "Where it isn't",
+   "text": "Astronomers have already searched. A NASA telescope called WISE scanned the whole sky in infrared light, looking for the faint warmth of hidden worlds.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Night sky through Rubin dome (rubin-Nightsky-through-dome).jpg"
+    ],
+    "query": "Night sky through Rubin dome (rubin-Nightsky-through-dome)"
+   },
+   "headline": "Searching in infrared"
+  },
+  {
+   "text": "It found no Saturn-sized planet anywhere out to about ten thousand times Earth's distance from the Sun, and no Jupiter-sized one much farther than that. So if Planet Nine exists, it's smaller and colder.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Eris and Dysnomia (captured by the Hubble Space Telescope).jpg"
+    ],
+    "query": "Eris and Dysnomia (captured by the Hubble Space Telescope)"
+   },
+   "headline": "Not a giant"
+  },
+  {
+   "text": "Every search that comes up empty isn't a failure. It crosses off another patch of sky, and narrows down where it can still be hiding.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way).jpg"
+    ],
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)"
+   },
+   "headline": "Crossing off the sky"
+  },
+  {
+   "text": "In twenty twenty-five, one team combed through decades-old infrared images and flagged a possible faint candidate. It hasn't been confirmed, but the hunt is very much alive.",
+   "visual": {
+    "type": "card",
+    "big": "2025",
+    "label": "a possible candidate"
+   }
+  },
+  {
+   "text": "Some astronomers even suggest a second, smaller hidden world, about Earth's size or smaller, tilting the outer Kuiper Belt. The outer solar system might hold more surprises than one planet.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist’s Impression of a Kuiper Belt Object.jpg"
+    ],
+    "query": "Artist’s Impression of a Kuiper Belt Object"
+   },
+   "headline": "More than one?"
+  },
+  {
+   "chapter": "The strangest idea",
+   "text": "Some scientists have an even stranger idea. What if Planet Nine isn't a planet at all?",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Hubble ultra deep field high rez edit1.jpg"
+    ],
+    "query": "Hubble ultra deep field high rez edit1"
+   },
+   "headline": "Not a planet?"
+  },
+  {
+   "text": "In twenty nineteen, two physicists suggested it could be a tiny black hole, with five to ten times Earth's mass, but no bigger than a grapefruit.",
+   "visual": {
+    "type": "card",
+    "big": "Grapefruit",
+    "label": "a black hole that size?"
+   }
+  },
+  {
+   "text": "It wouldn't reflect light at all. We'd only notice it by its pull, or by the occasional flash when it swallowed a passing comet. It's a long shot, but it can't be ruled out yet.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Icy Earth-mass Rogue Planet (SVS14380).jpg"
+    ],
+    "query": "Icy Earth-mass Rogue Planet (SVS14380)"
+   },
+   "headline": "Invisible"
+  },
+  {
+   "chapter": "Or nothing at all?",
+   "text": "And some astronomers doubt there's anything there at all. They think the bunching of those orbits could be a fluke, caused by where our telescopes happened to look.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Artist’s Impression of a Kuiper Belt Object.jpg"
+    ],
+    "query": "Artist’s Impression of a Kuiper Belt Object"
+   },
+   "headline": "A fluke?"
+  },
+  {
+   "text": "That's what makes it such a fascinating mystery. Smart scientists, looking at the same evidence, disagree.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Sedna mystery deepens as Hubble offers best look at farthest planetoid (artist's impression) (opo0414e).jpg"
+    ],
+    "query": "Sedna mystery deepens as Hubble offers best look at farthest planetoid (artist's impression) (opo0414e)"
+   },
+   "headline": "The debate"
+  },
+  {
+   "text": "Second question. If Planet Nine is found, what should we name it? Give us your best name in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "What should we name it?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "The telescope that could find it",
+   "text": "So how will we know? Meet the Vera C. Rubin Observatory, high in the mountains of Chile.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Vera C Rubin Observatory in the Snow (IMG 0315-CC).jpg"
+    ],
+    "query": "Vera C Rubin Observatory in the Snow (IMG 0315-CC)"
+   },
+   "headline": "The Rubin Observatory"
+  },
+  {
+   "text": "It has the largest digital camera ever built for astronomy, and it photographs the whole southern sky every few nights, over and over, for ten years.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Night sky through Rubin dome (rubin-Nightsky-through-dome).jpg"
+    ],
+    "query": "Night sky through Rubin dome (rubin-Nightsky-through-dome)"
+   },
+   "headline": "The whole sky, again and again"
+  },
+  {
+   "text": "That's exactly what you need to catch a faint, slow-moving world. If Planet Nine is out there and bright enough, Rubin has a real chance of spotting it within the next few years.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Rubin Oort Cloud and Kuiper Belt Illustration (rubin-Oort-Cloud-and-Kuiper-Belt).jpg"
+    ],
+    "query": "Rubin Oort Cloud and Kuiper Belt Illustration (rubin-Oort-Cloud-and-Kuiper-Belt)"
+   },
+   "headline": "A real chance"
+  },
+  {
+   "chapter": "If we find it",
+   "text": "Imagine the day it's found. A real planet, not a dwarf, the first since Neptune in eighteen forty-six.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Voyager 2 Neptune and Triton.jpg"
+    ],
+    "query": "Voyager 2 Neptune and Triton"
+   },
+   "headline": "The first in 180 years"
+  },
+  {
+   "text": "Space agencies would start planning a mission right away. But with today's rockets, a probe could take decades to get there. New Horizons took nine and a half years just to reach Pluto.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "New Horizons spacecraft model 1.png"
+    ],
+    "query": "New Horizons spacecraft model 1"
+   },
+   "headline": "Decades to get there"
+  },
+  {
+   "text": "And it would tell us how our solar system was built: which planets moved, which ones got thrown out, and whether our Sun once traded planets with a neighbouring star.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Rubin Oort Cloud and Kuiper Belt Illustration (rubin-Oort-Cloud-and-Kuiper-Belt).jpg"
+    ],
+    "query": "Rubin Oort Cloud and Kuiper Belt Illustration (rubin-Oort-Cloud-and-Kuiper-Belt)"
+   },
+   "headline": "How our solar system was built"
+  },
+  {
+   "chapter": "The verdict",
+   "text": "So why would you never find Planet Nine? Because it's farther away, darker, and slower than anything we've ever discovered in our solar system. It might be a planet, a black hole, or nothing at all.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Icy Earth-mass Rogue Planet (SVS14380).jpg"
+    ],
+    "query": "Icy Earth-mass Rogue Planet (SVS14380)"
+   },
+   "headline": "The verdict"
+  },
+  {
+   "text": "But you might live to see the day someone does. And if they do, school textbooks will change again: one more planet, hiding in the dark the whole time.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Voyager 2 Neptune and Triton.jpg"
+    ],
+    "query": "Voyager 2 Neptune and Triton"
+   },
+   "headline": "One more planet?"
+  },
+  {
+   "text": "My last question. Which space mystery should we investigate next? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Which mystery next?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "text": "If this one bent your brain a little, give it a like, and share it with someone who asks big questions. Subscribe for more in this series. And tell us in the comments which question we should try to answer next. See you there.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "Milky Way over Big Prairie (16631110890).jpg"
+    ],
+    "query": "Milky Way night sky",
+    "big": "THANKS FOR WATCHING"
+   }
+  }
+ ]
+}

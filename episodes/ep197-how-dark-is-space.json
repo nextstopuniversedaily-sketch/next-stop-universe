@@ -1,0 +1,88 @@
+{
+ "number": 197,
+ "title": "Darkest Dark",
+ "subtitle": "If You Turned Off the Sun, How Dark Would Space Be?",
+ "next_stop": "Cosmic Rays",
+ "yt_title": "If You Turned Off the Sun, How Dark Would Space Be? 🌑 #shorts",
+ "description": "If You Turned Off the Sun, How Dark Would Space Be?\n\nBetween galaxies, far from any star, space is darker than anything on Earth. Yet it still glows faintly with the leftover heat of the Big Bang, at about −270 °C.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#space #universe #mindblown #astronomy #shorts #science",
+ "tags": [
+  "darkest place in the universe",
+  "how dark is space",
+  "cosmic microwave background",
+  "intergalactic space",
+  "mind blowing space",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Where is the darkest place in the universe? And would you see anything there at all?",
+   "visual": {
+    "type": "title",
+    "query": "Hubble ultra deep field high rez edit1",
+    "wiki": [
+     "Outer space"
+    ],
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   }
+  },
+  {
+   "text": "Near Earth, space is lit by the Sun. Even at night, stars fill the sky.",
+   "visual": {
+    "type": "image",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   },
+   "headline": "Not truly dark"
+  },
+  {
+   "text": "But between galaxies, millions of light-years from any star, you'd see only a few faint smudges of light.",
+   "visual": {
+    "type": "image",
+    "query": "Hubble ultra deep field high rez edit1",
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   },
+   "headline": "Between the galaxies"
+  },
+  {
+   "text": "Even there, space isn't perfectly cold or dark. It still glows with the leftover heat of the Big Bang.",
+   "visual": {
+    "type": "card",
+    "big": "-270°C",
+    "label": "the glow of the Big Bang"
+   }
+  },
+  {
+   "text": "That glow is invisible to your eyes. To you, it would be the deepest black there is.",
+   "visual": {
+    "type": "card",
+    "big": "Black",
+    "label": "deeper than any night"
+   }
+  },
+  {
+   "text": "Next stop: Cosmic Rays. Would you float in the darkest place in the universe for one minute? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Hubble ultra deep field high rez edit1",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   }
+  }
+ ]
+}

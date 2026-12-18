@@ -1,0 +1,88 @@
+{
+ "number": 179,
+ "title": "Taller in Space",
+ "subtitle": "Why Do Astronauts Get Taller in Space?",
+ "next_stop": "51 Pegasi b",
+ "yt_title": "Why Do Astronauts Get Taller in Space? 📏 #shorts",
+ "description": "Why Do Astronauts Get Taller in Space?\n\nWithout gravity squeezing your spine, the discs between your vertebrae expand. Astronauts can grow up to about 3%, around 5 cm, and shrink back after landing.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#astronaut #space #science #astronomy #shorts #science",
+ "tags": [
+  "taller in space",
+  "astronaut height",
+  "spine in space",
+  "iss",
+  "astronaut life",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Go to space for a few months, and you come back up to five centimeters taller. For a while.",
+   "visual": {
+    "type": "title",
+    "query": "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola",
+    "wiki": [
+     "Effect of spaceflight on the human body"
+    ],
+    "commons": [
+     "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola"
+    ]
+   }
+  },
+  {
+   "text": "On Earth, gravity squeezes your spine all day long. You're actually a little shorter in the evening than in the morning.",
+   "visual": {
+    "type": "image",
+    "query": "View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028",
+    "commons": [
+     "View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028"
+    ]
+   },
+   "headline": "Gravity squeezes you"
+  },
+  {
+   "text": "In space, the squeeze is gone. The soft discs between your bones stretch out, and you can grow up to about three percent taller.",
+   "visual": {
+    "type": "card",
+    "big": "Up to 3%",
+    "label": "taller in orbit"
+   }
+  },
+  {
+   "text": "Spacesuits and seats have to be made with room to grow. Some astronauts get back pain from the stretching.",
+   "visual": {
+    "type": "image",
+    "query": "Ed White First American Spacewalker - GPN-2000-001180",
+    "commons": [
+     "Ed White First American Spacewalker - GPN-2000-001180"
+    ]
+   },
+   "headline": "Room to grow"
+  },
+  {
+   "text": "And the bad news: back on Earth, gravity squeezes you back down within days.",
+   "visual": {
+    "type": "card",
+    "big": "Gone",
+    "label": "within days on Earth"
+   }
+  },
+  {
+   "text": "Next stop: 51 Pegasi b. Would you go to space just to be taller for a while? Comment below, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "The Earth seen from Apollo 17",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   }
+  }
+ ]
+}

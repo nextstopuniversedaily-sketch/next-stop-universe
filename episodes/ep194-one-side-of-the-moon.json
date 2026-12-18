@@ -1,0 +1,88 @@
+{
+ "number": 194,
+ "title": "Locked",
+ "subtitle": "Why Do We Only See One Side of the Moon?",
+ "next_stop": "Barnard 68",
+ "yt_title": "Why Do We Only See One Side of the Moon? 🌖 #shorts",
+ "description": "Why Do We Only See One Side of the Moon?\n\nThe Moon spins exactly once for every trip around Earth, because Earth's gravity slowed its spin long ago. It's called tidal locking.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#moon #space #science #astronomy #shorts #science",
+ "tags": [
+  "tidal locking",
+  "one side of the moon",
+  "moon rotation",
+  "far side of the moon",
+  "moon facts",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "The Moon spins. So why do we always see the same face?",
+   "visual": {
+    "type": "title",
+    "query": "Moon over Horizon - ISS - August 30 2026 (55502157806)",
+    "wiki": [
+     "Tidal locking"
+    ],
+    "commons": [
+     "Moon over Horizon - ISS - August 30 2026 (55502157806)"
+    ]
+   }
+  },
+  {
+   "text": "Because it spins exactly once every time it goes around Earth, about every twenty-seven days.",
+   "visual": {
+    "type": "card",
+    "big": "27.3 days",
+    "label": "one spin = one orbit"
+   }
+  },
+  {
+   "text": "Long ago, the Moon spun faster. But Earth's gravity tugged on it, stretching it slightly, and acted like a brake.",
+   "visual": {
+    "type": "image",
+    "query": "Earth, Moon and Lunar Module, AS11-44-6643",
+    "commons": [
+     "Earth, Moon and Lunar Module, AS11-44-6643"
+    ]
+   },
+   "headline": "Earth hit the brakes"
+  },
+  {
+   "text": "Eventually, its spin matched its orbit, and one face locked toward us. This is called tidal locking.",
+   "visual": {
+    "type": "image",
+    "query": "Earthset (art002e009288)",
+    "commons": [
+     "Earthset (art002e009288)"
+    ]
+   },
+   "headline": "Tidal locking"
+  },
+  {
+   "text": "A slight wobble lets us see a little more than half: about fifty-nine percent of its surface.",
+   "visual": {
+    "type": "card",
+    "big": "59%",
+    "label": "of the Moon we can see"
+   }
+  },
+  {
+   "text": "Next stop: Barnard 68. Did you know the Moon spins? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Moon over Horizon - ISS - August 30 2026 (55502157806)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "Moon over Horizon - ISS - August 30 2026 (55502157806)"
+    ]
+   }
+  }
+ ]
+}

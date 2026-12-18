@@ -1,0 +1,478 @@
+{
+ "slug": "never-stay-same-in-space",
+ "series": "Why You'd Never",
+ "kicker": "WHY YOU'D NEVER...",
+ "title": "Why You'd Never Come Back the Same After a Year in Space",
+ "screen_title": "Why You'd Never Come Back the Same",
+ "subtitle": "What a year in orbit does to the human body",
+ "yt_title": "What Happens to Your Body After a Year in Space? (Why You'd Never Be the Same)",
+ "intro": "You'd grow taller, your face would puff up, your eyes could change shape, and you'd see flashes of light with your eyes closed. We follow one year in orbit, from launch to the moment you're carried out of the capsule, to see what space really does to a human body. Stay to the end for what happened to the astronaut whose twin stayed on Earth.",
+ "questions": [
+  "Would you spend a year in space?",
+  "Which change would scare you the most?",
+  "What should we explore next?"
+ ],
+ "hashtags": "#astronaut #space #iss #science #nasa",
+ "tags": [
+  "year in space",
+  "what happens to your body in space",
+  "scott kelly",
+  "twins study",
+  "astronaut life",
+  "international space station",
+  "effects of spaceflight",
+  "muscle loss in space",
+  "space radiation",
+  "why you'd never",
+  "space documentary",
+  "space facts",
+  "science explained",
+  "astronomy for beginners",
+  "space",
+  "universe",
+  "astronomy",
+  "nasa",
+  "next stop universe"
+ ],
+ "thumbnail": {
+  "files": [
+   "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola.jpg"
+  ],
+  "query": "ISS cupola astronaut",
+  "white": "1 YEAR",
+  "accent": "IN SPACE..",
+  "astronaut": [
+   0.82,
+   0.74
+  ],
+  "focus": [
+   0.5,
+   0.5
+  ],
+  "zoom": 1.0,
+  "astronaut_size": 64
+ },
+ "segments": [
+  {
+   "chapter": "One year in orbit",
+   "text": "Imagine spending a whole year in space. When you come home, you're taller, your heart has changed shape, your eyes see differently, and you can't stand up on your own. What happened to you up there?",
+   "visual": {
+    "type": "title",
+    "files": [
+     "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola.jpg"
+    ],
+    "query": "ISS cupola"
+   }
+  },
+  {
+   "text": "Welcome to Next Stop: Universe. If you enjoy calm, easy-to-follow journeys through space, tap subscribe. Today, you're going to live in space for a year. So, let's go.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Good Morning From the International Space Station.jpg"
+    ],
+    "query": "Good Morning From the International Space Station"
+   },
+   "subscribe": true
+  },
+  {
+   "text": "This isn't science fiction. Astronauts really do it. And stay to the end, because NASA ran a unique experiment: one astronaut went to space for almost a year, while his identical twin brother stayed on Earth.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "STS-135 final flyaround of ISS 1.jpg"
+    ],
+    "query": "STS-135 final flyaround of ISS 1"
+   },
+   "headline": "A real experiment"
+  },
+  {
+   "chapter": "The first days",
+   "text": "Day one. The engines cut off, and suddenly, everything floats. Your pen, your hair, your stomach.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The station pictured from the SpaceX Crew Dragon 5.jpg"
+    ],
+    "query": "The station pictured from the SpaceX Crew Dragon 5"
+   },
+   "headline": "Everything floats"
+  },
+  {
+   "text": "Your inner ear, which tells you which way is up, panics. Many astronauts feel sick for the first few days. They call it space adaptation syndrome.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola.jpg"
+    ],
+    "query": "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola"
+   },
+   "headline": "Space sickness"
+  },
+  {
+   "text": "Then something strange happens to your face. Without gravity pulling your blood and fluids down, they drift up toward your head.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "NASA astronaut Jessica Meir’s reflection is captured in a spacesuit helmet visor (iss074e0336282).jpg"
+    ],
+    "query": "NASA astronaut Jessica Meir’s reflection is captured in a spacesuit helmet visor (iss074e0336282)"
+   },
+   "headline": "Fluids float up"
+  },
+  {
+   "text": "Your face gets puffy, your legs get thin. Astronauts have a name for it: puffy face, bird legs.",
+   "visual": {
+    "type": "card",
+    "big": "Puffy face",
+    "label": "bird legs"
+   }
+  },
+  {
+   "text": "Your nose feels blocked, like a cold that never ends. Food tastes bland, so many astronauts start loving hot sauce.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Astronaut Jessica Watkins is pictured eating a meal.jpg"
+    ],
+    "query": "Astronaut Jessica Watkins is pictured eating a meal"
+   },
+   "headline": "Food tastes bland"
+  },
+  {
+   "chapter": "Your body changes",
+   "text": "Within weeks, you get taller. With no gravity squeezing your spine, the discs between your bones stretch. You can grow up to about three percent, around five centimeters.",
+   "visual": {
+    "type": "card",
+    "big": "+5 cm",
+    "label": "taller in orbit"
+   }
+  },
+  {
+   "text": "Your muscles start shrinking, because they don't have to hold you up. And your bones lose about one percent of their strength every month.",
+   "visual": {
+    "type": "card",
+    "big": "~1%",
+    "label": "bone loss per month"
+   }
+  },
+  {
+   "text": "So astronauts exercise about two hours every day, strapped to a treadmill with bungee cords, and lifting weights on a special vacuum machine. Even then, they lose some.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola.jpg"
+    ],
+    "query": "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola"
+   },
+   "headline": "Two hours a day"
+  },
+  {
+   "text": "Even your heart changes. It doesn't have to pump blood uphill anymore, so it becomes rounder in shape.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Good Morning From the International Space Station.jpg"
+    ],
+    "query": "Good Morning From the International Space Station"
+   },
+   "headline": "A rounder heart"
+  },
+  {
+   "text": "First question for you. Would you spend a whole year in space? Yes or no in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Would you spend a year in space?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "Eyes, flashes and tears",
+   "text": "Now, your eyes. On long missions, the extra fluid in your head can press on the back of your eyeballs, and slightly flatten them.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "NASA astronaut Jessica Meir’s reflection is captured in a spacesuit helmet visor (iss074e0336282).jpg"
+    ],
+    "query": "NASA astronaut Jessica Meir’s reflection is captured in a spacesuit helmet visor (iss074e0336282)"
+   },
+   "headline": "Changing eyes"
+  },
+  {
+   "text": "Many astronauts on long trips bring glasses with different strengths, because their vision changes in orbit. NASA is still working out how to prevent it before anyone goes to Mars.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "MarsSunset.jpg"
+    ],
+    "query": "MarsSunset"
+   },
+   "headline": "A problem for Mars"
+  },
+  {
+   "text": "And when you close your eyes to sleep, you might see flashes of light. Those are cosmic rays: particles from deep space shooting straight through your eye.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Aurora Australis From ISS.JPG"
+    ],
+    "query": "Aurora Australis From ISS"
+   },
+   "headline": "Flashes in the dark"
+  },
+  {
+   "text": "If you cry, your tears won't fall. They gather into a wobbly ball of water on your eye, and they sting.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola.jpg"
+    ],
+    "query": "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola"
+   },
+   "headline": "Tears that won't fall"
+  },
+  {
+   "chapter": "Everyday life up there",
+   "text": "Daily life gets strange too. There's no shower. You wash your hair with a bubble of water and a shampoo that doesn't need rinsing.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola.jpg"
+    ],
+    "query": "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola"
+   },
+   "headline": "No shower"
+  },
+  {
+   "text": "Bread is banned, because crumbs float into equipment. Tortillas are the favourite. Drinks come in pouches with straws.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Astronaut Jessica Watkins is pictured eating a meal.jpg"
+    ],
+    "query": "Astronaut Jessica Watkins is pictured eating a meal"
+   },
+   "headline": "No crumbs"
+  },
+  {
+   "text": "The toilet uses fans to pull everything away, like a gentle vacuum cleaner. And the station recycles about ninety-eight percent of its water, including sweat and urine, back into clean drinking water.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "STS-135 final flyaround of ISS 1.jpg"
+    ],
+    "query": "STS-135 final flyaround of ISS 1"
+   },
+   "headline": "Recycled water"
+  },
+  {
+   "text": "When astronauts come back inside after a spacewalk, their suits carry a strange smell. They describe it as seared steak, or hot metal.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "STS-116 spacewalk 1.jpg"
+    ],
+    "query": "STS-116 spacewalk 1"
+   },
+   "headline": "The smell of space"
+  },
+  {
+   "text": "And then there's the view. Many astronauts describe a deep change in how they see our planet: one thin, fragile blue line of air, with no borders visible from above. It's called the overview effect.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "The Earth seen from Apollo 17.jpg"
+    ],
+    "query": "The Earth seen from Apollo 17"
+   },
+   "headline": "The overview effect"
+  },
+  {
+   "text": "But the loneliness is real too. You're far from family for months, with the same few people, in a space the size of a large house. Astronauts are trained to handle it, and they get regular video calls home.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earthset (art002e009288).jpg"
+    ],
+    "query": "Earthset (art002e009288)"
+   },
+   "headline": "Far from home"
+  },
+  {
+   "chapter": "Invisible dangers",
+   "text": "Every day in orbit, you absorb far more radiation than on the ground. Over a year, it adds up to dozens of times what you'd normally get on Earth.",
+   "visual": {
+    "type": "card",
+    "big": "Dozens ×",
+    "label": "more radiation"
+   }
+  },
+  {
+   "text": "Earth's magnetic field still protects the station a lot. Out past the Moon, on the way to Mars, there's much less protection.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Aurora Australis From ISS.JPG"
+    ],
+    "query": "Aurora Australis From ISS"
+   },
+   "headline": "Earth's shield helps"
+  },
+  {
+   "text": "Your immune system also gets confused. Some astronauts have had old, sleeping viruses, like the ones that cause cold sores, wake up again in space.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "STS-135 final flyaround of ISS 1.jpg"
+    ],
+    "query": "STS-135 final flyaround of ISS 1"
+   },
+   "headline": "A confused immune system"
+  },
+  {
+   "text": "And sleep is hard. You'll see about sixteen sunrises every day. Astronauts sleep in small booths, zipped into sleeping bags tied to the wall so they don't float around.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Moon over Horizon - ISS - August 30 2026 (55502157806).jpg"
+    ],
+    "query": "Moon over Horizon - ISS - August 30 2026 (55502157806)"
+   },
+   "headline": "Sixteen sunrises a day"
+  },
+  {
+   "chapter": "The twin experiment",
+   "text": "In twenty fifteen, NASA astronaut Scott Kelly launched for a mission of three hundred and forty days. His identical twin, Mark Kelly, a former astronaut, stayed on Earth.",
+   "visual": {
+    "type": "card",
+    "big": "340 days",
+    "label": "Scott Kelly in space"
+   }
+  },
+  {
+   "text": "Scientists compared the two brothers before, during and after the mission: their blood, their genes, their memory, even the bacteria in their guts.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Blue Marble Western Hemisphere.jpg"
+    ],
+    "query": "Blue Marble Western Hemisphere"
+   },
+   "headline": "Comparing twins"
+  },
+  {
+   "text": "Some of the results were surprising. The protective caps on the ends of Scott's chromosomes, called telomeres, got longer in space. Then, back on Earth, many of them shortened again.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Good Morning From the International Space Station.jpg"
+    ],
+    "query": "Good Morning From the International Space Station"
+   },
+   "headline": "Strange genetic changes"
+  },
+  {
+   "text": "Most of the changes faded within months of coming home. A few lingered. The study showed the body can mostly bounce back from a year, but not without a cost.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Earthset (art002e009288).jpg"
+    ],
+    "query": "Earthset (art002e009288)"
+   },
+   "headline": "Mostly back to normal"
+  },
+  {
+   "text": "Second question. Which change would scare you the most: your eyes, your bones, or the radiation? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "Which change scares you most?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "chapter": "Coming home",
+   "text": "And then comes the trip home. You strap into the capsule, fall through the atmosphere wrapped in fire, and hit the ground with a jolt.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "ISS-46 Soyuz TMA-17M reentry.jpg"
+    ],
+    "query": "ISS-46 Soyuz TMA-17M reentry"
+   },
+   "headline": "Falling home"
+  },
+  {
+   "text": "After a year, gravity feels crushing. Your arms feel like lead, the room spins, and standing up can make you dizzy or sick.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Expedition 64 Soyuz Landing (NHQ202104170149).jpg"
+    ],
+    "query": "Expedition 64 Soyuz Landing (NHQ202104170149)"
+   },
+   "headline": "Gravity is back"
+  },
+  {
+   "text": "That's why astronauts are often lifted out of the capsule and helped into chairs. Walking normally can take days. Rebuilding bone can take years.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "Expedition 64 Soyuz Landing (NHQ202104170149).jpg"
+    ],
+    "query": "Expedition 64 Soyuz Landing (NHQ202104170149)"
+   },
+   "headline": "Carried out"
+  },
+  {
+   "text": "The record for the longest single spaceflight is held by cosmonaut Valeri Polyakov: four hundred and thirty-seven days, in the nineteen nineties.",
+   "visual": {
+    "type": "card",
+    "big": "437 days",
+    "label": "the longest stay"
+   }
+  },
+  {
+   "chapter": "The verdict",
+   "text": "So why would you never come back the same after a year in space? Because every part of you adapts to a world without weight, and then has to learn gravity all over again.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "STS-135 final flyaround of ISS 1.jpg"
+    ],
+    "query": "STS-135 final flyaround of ISS 1"
+   },
+   "headline": "The verdict"
+  },
+  {
+   "text": "A trip to Mars and back could take more than two years. Everything we learn from these astronauts is how we'll keep the first Mars explorers alive.",
+   "visual": {
+    "type": "image",
+    "files": [
+     "MarsSunset.jpg"
+    ],
+    "query": "MarsSunset"
+   },
+   "headline": "The road to Mars"
+  },
+  {
+   "text": "My last question. What should we explore next? Tell us in the comments.",
+   "visual": {
+    "type": "question",
+    "q": "What should we explore next?",
+    "sub": "Tell us in the comments."
+   }
+  },
+  {
+   "text": "If this one bent your brain a little, give it a like, and share it with someone who asks big questions. Subscribe for more in this series. And tell us in the comments which question we should try to answer next. See you there.",
+   "visual": {
+    "type": "end",
+    "files": [
+     "The Earth seen from Apollo 17.jpg"
+    ],
+    "query": "Earth from space",
+    "big": "THANKS FOR WATCHING"
+   }
+  }
+ ]
+}

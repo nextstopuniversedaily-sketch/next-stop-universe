@@ -1,0 +1,89 @@
+{
+ "number": 186,
+ "title": "The Other Side",
+ "subtitle": "What's on the Side of the Moon You Never See?",
+ "next_stop": "One Trip Around the Sun",
+ "yt_title": "What's on the Side of the Moon You Never See? 🌑 #shorts",
+ "description": "What's on the Side of the Moon You Never See?\n\nWe always see the same face of the Moon. The far side, first photographed in 1959, looks completely different: almost no dark seas, just craters. China landed there first, in 2019.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#moon #space #science #astronomy #shorts #science",
+ "tags": [
+  "far side of the moon",
+  "dark side of the moon",
+  "chang'e 4",
+  "chang'e 6",
+  "luna 3",
+  "moon facts",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "There's a side of the Moon you will never see from Earth. And it looks like a different world.",
+   "visual": {
+    "type": "title",
+    "query": "Moon over Horizon - ISS - August 30 2026 (55502157806)",
+    "wiki": [
+     "Far side of the Moon"
+    ],
+    "commons": [
+     "Moon over Horizon - ISS - August 30 2026 (55502157806)"
+    ]
+   }
+  },
+  {
+   "text": "The Moon spins exactly once every time it circles us, so the same face always points our way.",
+   "visual": {
+    "type": "image",
+    "query": "Earth, Moon and Lunar Module, AS11-44-6643",
+    "commons": [
+     "Earth, Moon and Lunar Module, AS11-44-6643"
+    ]
+   },
+   "headline": "Always the same face"
+  },
+  {
+   "text": "Nobody saw the other side until 1959, when a Soviet probe sent back the first blurry photo.",
+   "visual": {
+    "type": "card",
+    "big": "1959",
+    "label": "first look"
+   }
+  },
+  {
+   "text": "It's covered in craters, with almost none of the dark patches we see on the near side.",
+   "visual": {
+    "type": "image",
+    "query": "Far side of the Moon",
+    "wiki": [
+     "Far side of the Moon"
+    ]
+   },
+   "headline": "Craters everywhere"
+  },
+  {
+   "text": "And it's not dark. It gets just as much sunlight. In 2019, China landed the first rover there, and in 2024 brought back the first rocks.",
+   "visual": {
+    "type": "card",
+    "big": "2019",
+    "label": "first landing"
+   }
+  },
+  {
+   "text": "Next stop: One Trip Around the Sun. Did you think it was called the dark side because it's dark? Tell me in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Moon over Horizon - ISS - August 30 2026 (55502157806)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "Moon over Horizon - ISS - August 30 2026 (55502157806)"
+    ]
+   }
+  }
+ ]
+}

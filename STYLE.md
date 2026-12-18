@@ -6,6 +6,7 @@
 - Winning ingredients: (1) an unbelievable number or a "what would happen to YOU" scenario, (2) 45–60 seconds, (3) a debate question at the end ("Would you want them to answer? Yes or no").
 - Long videos get almost no views yet (5–46 each): a new channel's long videos need subscribers first, and those come from Shorts. Shorts are the growth engine.
 - Dec 2026 format: "easy to ask, hard to digest" — a question a child could ask (What's outside the universe? What was before the Big Bang? Is there another you?) with an answer that bends the mind. These are the biggest space Shorts on YouTube. Mix them in with the what-ifs and mysteries.
+- Dec 18 update: top Shorts so far — "What If We Heard an Alien Signal Tonight?" (1,032), "Is There a Hidden Planet You've Never Seen?" (1,015, 95% watched), "What Happens If You Cry in Space?" (973). On other space channels, astronaut 'why' questions about everyday life in space (swallowing, landing, hair) and famous photos with a twist are breaking out, often at 20–40 s. Mix these in.
 - Topics to favour: aliens & first contact, mysteries nobody has solved, "what if" disasters (Sun disappears, Earth stops), body-in-space ("what happens if you cry in space"), extreme planets (hotter than a star, glass rain), insane numbers.
 
 Based on what worked: Ep 11 "What If You Fell Into a Black Hole?" reached 300 views with a ~78% average watch rate.

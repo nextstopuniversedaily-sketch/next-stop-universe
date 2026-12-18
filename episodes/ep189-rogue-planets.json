@@ -1,0 +1,90 @@
+{
+ "number": 189,
+ "title": "Lost in the Dark",
+ "subtitle": "Are There Planets Drifting Alone in the Dark?",
+ "next_stop": "The Speed of Light",
+ "yt_title": "Are There Planets Drifting Alone in the Dark? 🌑 #shorts",
+ "description": "Are There Planets Drifting Alone in the Dark?\n\nRogue planets have no star. Kicked out of their solar systems, they drift through the galaxy in total darkness, and there may be more of them than stars.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#planets #space #mystery #astronomy #shorts #science",
+ "tags": [
+  "rogue planets",
+  "free floating planets",
+  "nancy grace roman telescope",
+  "exoplanets",
+  "space mystery",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Out in the galaxy, there are planets with no sun at all. Drifting alone, in total darkness.",
+   "visual": {
+    "type": "title",
+    "query": "Icy Earth-mass Rogue Planet (SVS14380)",
+    "wiki": [
+     "Rogue planet"
+    ],
+    "commons": [
+     "Icy Earth-mass Rogue Planet (SVS14380)"
+    ]
+   }
+  },
+  {
+   "text": "They're called rogue planets. Many were probably kicked out of their solar systems when they were young.",
+   "visual": {
+    "type": "image",
+    "query": "Icy Earth-mass Rogue Planet (SVS14380)",
+    "commons": [
+     "Icy Earth-mass Rogue Planet (SVS14380)"
+    ]
+   },
+   "headline": "Kicked out"
+  },
+  {
+   "text": "No sunrise, ever. Their surfaces would be frozen to hundreds of degrees below zero.",
+   "visual": {
+    "type": "image",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   },
+   "headline": "Eternal night"
+  },
+  {
+   "text": "They're very hard to spot. But scientists think there could be more rogue planets in our galaxy than stars.",
+   "visual": {
+    "type": "card",
+    "big": "Billions?",
+    "label": "drifting alone"
+   }
+  },
+  {
+   "text": "Some might even hide warm oceans under thick ice, heated from inside.",
+   "visual": {
+    "type": "image",
+    "query": "Icy Earth-mass Rogue Planet (SVS14380)",
+    "commons": [
+     "Icy Earth-mass Rogue Planet (SVS14380)"
+    ]
+   },
+   "headline": "Oceans under ice?"
+  },
+  {
+   "text": "Next stop: The Speed of Light. Would you visit a planet with no sun? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}

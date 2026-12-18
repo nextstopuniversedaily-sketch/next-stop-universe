@@ -1,0 +1,88 @@
+{
+ "number": 182,
+ "title": "Sideways to Space",
+ "subtitle": "Why Do Rockets Turn Sideways After Launch?",
+ "next_stop": "TRAPPIST-1",
+ "yt_title": "Why Do Rockets Turn Sideways After Launch? 🚀 #shorts",
+ "description": "Why Do Rockets Turn Sideways After Launch?\n\nReaching space is easy; staying there is hard. To orbit you need to go sideways at about 7.8 km/s, so rockets tip over soon after launch.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#rocket #space #spacex #astronomy #shorts #science",
+ "tags": [
+  "rocket launch",
+  "orbit explained",
+  "gravity turn",
+  "orbital speed",
+  "spacex",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Watch a rocket launch closely. It goes up, and then it turns sideways. Why?",
+   "visual": {
+    "type": "title",
+    "query": "SpaceX Starship ignition during IFT-5",
+    "wiki": [
+     "Gravity turn"
+    ],
+    "commons": [
+     "SpaceX Starship ignition during IFT-5"
+    ]
+   }
+  },
+  {
+   "text": "Going up to space is the easy part. Space starts just a hundred kilometers above you.",
+   "visual": {
+    "type": "card",
+    "big": "100 km",
+    "label": "up to space"
+   }
+  },
+  {
+   "text": "But if you only went up, you'd fall straight back down. To stay up there, you need to go sideways, very, very fast.",
+   "visual": {
+    "type": "image",
+    "query": "The station pictured from the SpaceX Crew Dragon 5",
+    "commons": [
+     "The station pictured from the SpaceX Crew Dragon 5"
+    ]
+   },
+   "headline": "Up isn't enough"
+  },
+  {
+   "text": "About seven point eight kilometers every second. That's fast enough that you keep falling around the Earth, and never hit it.",
+   "visual": {
+    "type": "card",
+    "big": "7.8 km/s",
+    "label": "sideways to stay up"
+   }
+  },
+  {
+   "text": "So rockets go up through the thick air first, then tip over and spend most of their fuel going sideways.",
+   "visual": {
+    "type": "image",
+    "query": "SpaceX Starship ignition during IFT-5",
+    "commons": [
+     "SpaceX Starship ignition during IFT-5"
+    ]
+   },
+   "headline": "Most fuel goes sideways"
+  },
+  {
+   "text": "Next stop: TRAPPIST-1. Did you think rockets just went straight up? Tell me in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "The Earth seen from Apollo 17",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,91 @@
+{
+ "number": 180,
+ "title": "Flashes in the Dark",
+ "subtitle": "Why Do Astronauts See Flashes With Their Eyes Closed?",
+ "next_stop": "Seeing the Beginning",
+ "yt_title": "Why Do Astronauts See Flashes With Their Eyes Closed? ✨ #shorts",
+ "description": "Why Do Astronauts See Flashes With Their Eyes Closed?\n\nSince Apollo 11, astronauts have reported flashes of light with their eyes closed. They're caused by cosmic-ray particles shooting through their eyes and brain.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#astronaut #space #science #astronomy #shorts #science",
+ "tags": [
+  "cosmic ray flashes",
+  "astronaut eyes",
+  "cosmic rays",
+  "apollo 11",
+  "space radiation",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Astronauts close their eyes to sleep, and see flashes of light. Nobody turned on a lamp.",
+   "visual": {
+    "type": "title",
+    "query": "Aurora Australis From ISS",
+    "wiki": [
+     "Cosmic ray visual phenomena"
+    ],
+    "commons": [
+     "Aurora Australis From ISS"
+    ]
+   }
+  },
+  {
+   "text": "It started with the Apollo astronauts in 1969. In the dark, they saw streaks, stars and flashes, with their eyes shut.",
+   "visual": {
+    "type": "image",
+    "query": "Earth, Moon and Lunar Module, AS11-44-6643",
+    "commons": [
+     "Earth, Moon and Lunar Module, AS11-44-6643"
+    ]
+   },
+   "headline": "Since 1969"
+  },
+  {
+   "text": "The cause: cosmic rays. Tiny particles from exploding stars, moving almost as fast as light.",
+   "visual": {
+    "type": "image",
+    "query": "Crab Nebula",
+    "commons": [
+     "Crab Nebula"
+    ]
+   },
+   "headline": "Particles from deep space"
+  },
+  {
+   "text": "Some of them shoot straight through the astronaut's eye, or brain, and the eye reads it as a flash of light.",
+   "visual": {
+    "type": "card",
+    "big": "Zap",
+    "label": "a particle through your eye"
+   }
+  },
+  {
+   "text": "On Earth, our air and magnetic field block most of them. In space, there's far less protection.",
+   "visual": {
+    "type": "image",
+    "query": "Aurora Australis From ISS",
+    "commons": [
+     "Aurora Australis From ISS"
+    ]
+   },
+   "headline": "Earth protects you"
+  },
+  {
+   "text": "Next stop: Seeing the Beginning. Would this keep you awake at night in space? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "The Earth seen from Apollo 17",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   }
+  }
+ ]
+}

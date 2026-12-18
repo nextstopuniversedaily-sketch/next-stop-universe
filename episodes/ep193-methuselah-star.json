@@ -1,0 +1,87 @@
+{
+ "number": 193,
+ "title": "The Methuselah Star",
+ "subtitle": "Is There a Star Older Than the Universe?",
+ "next_stop": "Wormholes",
+ "yt_title": "Is There a Star Older Than the Universe? 👴 #shorts",
+ "description": "Is There a Star Older Than the Universe?\n\nIn 2013 astronomers measured the star HD 140283 at about 14.5 billion years old, older than the universe. Newer measurements and the uncertainties bring it down to around 12–13 billion years.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#stars #universe #mystery #astronomy #shorts #science",
+ "tags": [
+  "methuselah star",
+  "hd 140283",
+  "oldest star",
+  "age of the universe",
+  "space mystery",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Astronomers once measured a star that seemed older than the universe itself.",
+   "visual": {
+    "type": "title",
+    "query": "Orion Nebula - Hubble 2006 mosaic 18000",
+    "wiki": [
+     "HD 140283"
+    ],
+    "commons": [
+     "Orion Nebula - Hubble 2006 mosaic 18000"
+    ]
+   }
+  },
+  {
+   "text": "It's called HD 140283, nicknamed the Methuselah star, about a hundred and ninety light-years away.",
+   "visual": {
+    "type": "image",
+    "query": "HD 140283",
+    "wiki": [
+     "HD 140283"
+    ]
+   },
+   "headline": "The Methuselah star"
+  },
+  {
+   "text": "In 2013, scientists measured its age: about fourteen and a half billion years.",
+   "visual": {
+    "type": "card",
+    "big": "14.5 billion",
+    "label": "years old?"
+   }
+  },
+  {
+   "text": "But the universe is only thirteen point eight billion years old. A star can't be older than the universe.",
+   "visual": {
+    "type": "card",
+    "big": "13.8 billion",
+    "label": "age of the universe"
+   }
+  },
+  {
+   "text": "The answer: the measurement had a big margin of error. Newer studies put it at around twelve to thirteen billion years. Still one of the oldest stars we know.",
+   "visual": {
+    "type": "image",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   },
+   "headline": "Mystery solved... mostly"
+  },
+  {
+   "text": "Next stop: Wormholes. Did that number scare you for a second? Tell me in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Hubble ultra deep field high rez edit1",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   }
+  }
+ ]
+}

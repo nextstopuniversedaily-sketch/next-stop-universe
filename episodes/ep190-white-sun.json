@@ -1,0 +1,91 @@
+{
+ "number": 190,
+ "title": "The Sun's Real Color",
+ "subtitle": "What Color Is the Sun Really?",
+ "next_stop": "A Pocket Black Hole",
+ "yt_title": "What Color Is the Sun Really? ☀️ #shorts",
+ "description": "What Color Is the Sun Really?\n\nThe Sun looks yellow or orange from the ground, but its light is a mix of every color that adds up to white. Astronauts see a white Sun.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#sun #space #science #astronomy #shorts #science",
+ "tags": [
+  "sun color",
+  "is the sun white",
+  "why is the sun yellow",
+  "sunlight",
+  "astronaut view",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "The Sun isn't yellow. Astronauts see its real color.",
+   "visual": {
+    "type": "title",
+    "query": "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819",
+    "wiki": [
+     "Sun"
+    ],
+    "commons": [
+     "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819"
+    ]
+   }
+  },
+  {
+   "text": "From the ground, the Sun looks yellow, and orange or red at sunset.",
+   "visual": {
+    "type": "image",
+    "query": "View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028",
+    "commons": [
+     "View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028"
+    ]
+   },
+   "headline": "Yellow from Earth"
+  },
+  {
+   "text": "But sunlight is a mix of every color of the rainbow, and together they make white.",
+   "visual": {
+    "type": "image",
+    "query": "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819",
+    "commons": [
+     "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819"
+    ]
+   },
+   "headline": "Every color = white"
+  },
+  {
+   "text": "Our air scatters some of the blue light out of the beam, making the Sun look warmer, and the sky look blue.",
+   "visual": {
+    "type": "image",
+    "query": "Good Morning From the International Space Station",
+    "commons": [
+     "Good Morning From the International Space Station"
+    ]
+   },
+   "headline": "The air changes it"
+  },
+  {
+   "text": "From space, with no air in the way, the Sun is a dazzling white.",
+   "visual": {
+    "type": "card",
+    "big": "White",
+    "label": "the Sun's real color"
+   }
+  },
+  {
+   "text": "Next stop: A Pocket Black Hole. Did you know the Sun is white? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819"
+    ]
+   }
+  }
+ ]
+}

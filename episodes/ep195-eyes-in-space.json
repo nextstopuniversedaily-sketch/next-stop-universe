@@ -1,0 +1,92 @@
+{
+ "number": 195,
+ "title": "Space Eyes",
+ "subtitle": "What Does Space Do to Your Eyes?",
+ "next_stop": "Sagittarius A*",
+ "yt_title": "What Does Space Do to Your Eyes? 👁️ #shorts",
+ "description": "What Does Space Do to Your Eyes?\n\nOn long missions, fluid shifts toward the head and can slightly flatten the back of astronauts' eyeballs, changing their vision. NASA calls it SANS and is still studying it.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#astronaut #space #science #astronomy #shorts #science",
+ "tags": [
+  "astronaut eyes",
+  "sans",
+  "vision in space",
+  "effects of spaceflight",
+  "iss",
+  "astronaut life",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Spend months in space, and your eyeballs can change shape.",
+   "visual": {
+    "type": "title",
+    "query": "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola",
+    "wiki": [
+     "Spaceflight-associated neuro-ocular syndrome"
+    ],
+    "commons": [
+     "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola"
+    ]
+   }
+  },
+  {
+   "text": "On Earth, gravity pulls your body's fluids down toward your feet.",
+   "visual": {
+    "type": "image",
+    "query": "The Earth seen from Apollo 17",
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   },
+   "headline": "Fluids pulled down"
+  },
+  {
+   "text": "In space, they float up toward your head. Astronauts get puffy faces and skinny legs. They call it 'puffy face, bird legs'.",
+   "visual": {
+    "type": "image",
+    "query": "Good Morning From the International Space Station",
+    "commons": [
+     "Good Morning From the International Space Station"
+    ]
+   },
+   "headline": "Puffy face, bird legs"
+  },
+  {
+   "text": "That extra pressure can slightly flatten the back of the eyeball, and change how well astronauts see.",
+   "visual": {
+    "type": "card",
+    "big": "Flattened",
+    "label": "the back of the eye"
+   }
+  },
+  {
+   "text": "Many long-mission astronauts bring special glasses for this. NASA is still studying how to prevent it before trips to Mars.",
+   "visual": {
+    "type": "image",
+    "query": "MarsSunset",
+    "commons": [
+     "MarsSunset"
+    ]
+   },
+   "headline": "A problem for Mars"
+  },
+  {
+   "text": "Next stop: Sagittarius A*. Would you risk your eyesight to go to Mars? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "The Earth seen from Apollo 17",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   }
+  }
+ ]
+}

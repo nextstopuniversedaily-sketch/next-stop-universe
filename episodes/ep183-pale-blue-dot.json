@@ -1,0 +1,91 @@
+{
+ "number": 183,
+ "title": "Pale Blue Dot",
+ "subtitle": "This Tiny Dot Is Everyone You've Ever Known",
+ "next_stop": "KELT-9b",
+ "yt_title": "This Tiny Dot Is Everyone You've Ever Known 🔵 #shorts",
+ "description": "This Tiny Dot Is Everyone You've Ever Known\n\nOn February 14, 1990, Voyager 1 turned around about 6 billion km from home and photographed Earth: less than a single pixel in a sunbeam.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#voyager #earth #space #astronomy #shorts #science",
+ "tags": [
+  "pale blue dot",
+  "voyager 1",
+  "carl sagan",
+  "earth from space",
+  "famous space photos",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Every person you've ever known lived on a dot smaller than one pixel in this photo.",
+   "visual": {
+    "type": "title",
+    "query": "Voyager spacecraft",
+    "wiki": [
+     "Pale Blue Dot"
+    ],
+    "commons": [
+     "Voyager spacecraft"
+    ]
+   }
+  },
+  {
+   "text": "On Valentine's Day, 1990, Voyager 1 was about six billion kilometers from home.",
+   "visual": {
+    "type": "card",
+    "big": "6 billion km",
+    "label": "from Earth"
+   }
+  },
+  {
+   "text": "Before its cameras were switched off for good, NASA turned it around to take one last look back.",
+   "visual": {
+    "type": "image",
+    "query": "Voyager spacecraft",
+    "commons": [
+     "Voyager spacecraft"
+    ]
+   },
+   "headline": "One last look"
+  },
+  {
+   "text": "In that picture, Earth is a tiny speck in a beam of sunlight. Less than a single pixel.",
+   "visual": {
+    "type": "image",
+    "query": "Pale Blue Dot",
+    "wiki": [
+     "Pale Blue Dot"
+    ]
+   },
+   "headline": "Less than one pixel"
+  },
+  {
+   "text": "Every war, every love story, every person in history, all on that dot.",
+   "visual": {
+    "type": "image",
+    "query": "The Earth seen from Apollo 17",
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   },
+   "headline": "Everyone, ever"
+  },
+  {
+   "text": "Next stop: KELT-9b. Does this photo make you feel small, or lucky? Comment below, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "The Earth seen from Apollo 17",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   }
+  }
+ ]
+}

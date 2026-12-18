@@ -1,0 +1,91 @@
+{
+ "number": 188,
+ "title": "Don't Jump",
+ "subtitle": "What Would Happen If You Jumped on a Comet?",
+ "next_stop": "Echo of the Big Bang",
+ "yt_title": "What Would Happen If You Jumped on a Comet? ☄️ #shorts",
+ "description": "What Would Happen If You Jumped on a Comet?\n\nComet 67P's gravity is so weak that a strong jump could send you into space forever. Even the Philae lander bounced about a kilometer high when it touched down in 2014.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#comet #space #whatif #astronomy #shorts #science",
+ "tags": [
+  "comet 67p",
+  "rosetta",
+  "philae lander",
+  "comet gravity",
+  "what if",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "If you stood on a comet and jumped, you might never come back down.",
+   "visual": {
+    "type": "title",
+    "query": "Comet 67P on 19 September 2014 NavCam mosaic",
+    "wiki": [
+     "67P/Churyumov–Gerasimenko"
+    ],
+    "commons": [
+     "Comet 67P on 19 September 2014 NavCam mosaic"
+    ]
+   }
+  },
+  {
+   "text": "Comet 67P is about four kilometers wide. Its gravity is thousands of times weaker than Earth's.",
+   "visual": {
+    "type": "image",
+    "query": "67P/Churyumov–Gerasimenko",
+    "wiki": [
+     "67P/Churyumov–Gerasimenko"
+    ]
+   },
+   "headline": "Almost no gravity"
+  },
+  {
+   "text": "To escape it forever, you'd only need about one meter per second. A good jump.",
+   "visual": {
+    "type": "card",
+    "big": "~1 m/s",
+    "label": "to leave it forever"
+   }
+  },
+  {
+   "text": "In 2014, the Philae lander touched down on it. Its harpoons failed, and it bounced about a kilometer up.",
+   "visual": {
+    "type": "image",
+    "query": "Philae (spacecraft)",
+    "wiki": [
+     "Philae (spacecraft)"
+    ]
+   },
+   "headline": "Philae bounced"
+  },
+  {
+   "text": "It drifted for two hours before landing in a shadowy crack, where it was finally found two years later.",
+   "visual": {
+    "type": "image",
+    "query": "Rosetta (spacecraft)",
+    "wiki": [
+     "Rosetta (spacecraft)"
+    ]
+   },
+   "headline": "Lost in a crack"
+  },
+  {
+   "text": "Next stop: Echo of the Big Bang. Would you risk a jump on a comet? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}

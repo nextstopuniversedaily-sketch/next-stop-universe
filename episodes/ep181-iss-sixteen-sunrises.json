@@ -1,0 +1,88 @@
+{
+ "number": 181,
+ "title": "16 Sunrises",
+ "subtitle": "How Many Sunrises Do Astronauts See in One Day?",
+ "next_stop": "The Highest Jump",
+ "yt_title": "How Many Sunrises Do Astronauts See in One Day? 🌅 #shorts",
+ "description": "How Many Sunrises Do Astronauts See in One Day?\n\nThe space station circles Earth about every 90 minutes at roughly 28,000 km/h, so astronauts see about 16 sunrises and 16 sunsets every day.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#iss #space #sunrise #astronomy #shorts #science",
+ "tags": [
+  "iss speed",
+  "sunrise from space",
+  "international space station",
+  "orbit",
+  "astronaut life",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "You get one sunrise a day. Astronauts get sixteen.",
+   "visual": {
+    "type": "title",
+    "query": "Good Morning From the International Space Station",
+    "wiki": [
+     "International Space Station"
+    ],
+    "commons": [
+     "Good Morning From the International Space Station"
+    ]
+   }
+  },
+  {
+   "text": "The space station flies at about twenty-eight thousand kilometers per hour.",
+   "visual": {
+    "type": "card",
+    "big": "28,000 km/h",
+    "label": "the station's speed"
+   }
+  },
+  {
+   "text": "That's fast enough to go all the way around the Earth in about ninety minutes.",
+   "visual": {
+    "type": "card",
+    "big": "90 min",
+    "label": "one lap of Earth"
+   }
+  },
+  {
+   "text": "So every forty-five minutes or so, the Sun rises. Then it sets again.",
+   "visual": {
+    "type": "image",
+    "query": "Moon over Horizon - ISS - August 30 2026 (55502157806)",
+    "commons": [
+     "Moon over Horizon - ISS - August 30 2026 (55502157806)"
+    ]
+   },
+   "headline": "Sunrise every 45 minutes"
+  },
+  {
+   "text": "To keep their body clocks working, astronauts ignore the Sun and live on London time.",
+   "visual": {
+    "type": "image",
+    "query": "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola",
+    "commons": [
+     "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola"
+    ]
+   },
+   "headline": "Living on UK time"
+  },
+  {
+   "text": "Next stop: The Highest Jump. Would you get tired of sixteen sunrises a day? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "The Earth seen from Apollo 17",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   }
+  }
+ ]
+}

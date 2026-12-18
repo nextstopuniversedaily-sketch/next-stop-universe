@@ -1,0 +1,102 @@
+{
+ "number": 184,
+ "title": "The Loneliest Photo",
+ "subtitle": "The Photo With Every Human in It… Except One",
+ "next_stop": "Proxima b",
+ "yt_title": "The Photo With Every Human in It… Except One 📷 #shorts",
+ "description": "The Photo With Every Human in It… Except One\n\nIn July 1969 Michael Collins photographed the Apollo 11 lunar module with Earth behind it. Armstrong and Aldrin were inside, everyone else was on Earth. Only Collins was outside the frame.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#apollo11 #moon #space #astronomy #shorts #science",
+ "tags": [
+  "michael collins",
+  "apollo 11",
+  "famous space photos",
+  "lunar module",
+  "moon landing",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "This photo shows almost every human being alive in 1969. All except one.",
+   "visual": {
+    "type": "title",
+    "query": "Earth, Moon and Lunar Module, AS11-44-6643",
+    "wiki": [
+     "Apollo 11"
+    ],
+    "commons": [
+     "Earth, Moon and Lunar Module, AS11-44-6643"
+    ]
+   }
+  },
+  {
+   "text": "It was taken by Michael Collins, the Apollo 11 astronaut who stayed in orbit while the others landed on the Moon.",
+   "visual": {
+    "type": "image",
+    "query": "Earth, Moon and Lunar Module, AS11-44-6643",
+    "commons": [
+     "Earth, Moon and Lunar Module, AS11-44-6643"
+    ]
+   },
+   "headline": "Michael Collins"
+  },
+  {
+   "text": "That small craft is the lunar module, with Neil Armstrong and Buzz Aldrin inside, heading home from the Moon.",
+   "visual": {
+    "type": "image",
+    "query": "Apollo 11 Lunar Module Eagle in landing configuration in lunar orbit from the Command and Service Module Columbia",
+    "commons": [
+     "Apollo 11 Lunar Module Eagle in landing configuration in lunar orbit from the Command and Service Module Columbia"
+    ]
+   },
+   "headline": "Armstrong and Aldrin"
+  },
+  {
+   "text": "Behind it, Earth, with everyone else on it.",
+   "visual": {
+    "type": "image",
+    "query": "The Earth seen from Apollo 17",
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   },
+   "headline": "Everyone else"
+  },
+  {
+   "text": "The only person not in the picture is the one holding the camera.",
+   "visual": {
+    "type": "card",
+    "big": "1",
+    "label": "person missing"
+   }
+  },
+  {
+   "text": "And when Collins flew behind the Moon, he lost all contact with Earth. He later said he didn't feel lonely. He felt something close to joy.",
+   "visual": {
+    "type": "image",
+    "query": "Earthset (art002e009288)",
+    "commons": [
+     "Earthset (art002e009288)"
+    ]
+   },
+   "headline": "Alone, behind the Moon"
+  },
+  {
+   "text": "Next stop: Proxima b. Would you feel lonely or amazed behind the Moon? Comment below, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Earth, Moon and Lunar Module, AS11-44-6643",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "Earth, Moon and Lunar Module, AS11-44-6643"
+    ]
+   }
+  }
+ ]
+}

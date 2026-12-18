@@ -1,0 +1,91 @@
+{
+ "number": 192,
+ "title": "Twinkle",
+ "subtitle": "Why Do Stars Twinkle but Planets Don't?",
+ "next_stop": "SN 1006",
+ "yt_title": "Why Do Stars Twinkle but Planets Don't? ⭐ #shorts",
+ "description": "Why Do Stars Twinkle but Planets Don't?\n\nStars are so far away they are single points of light, and moving air bends that light back and forth. Planets are tiny discs, so the wobbles average out.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#stars #nightsky #space #astronomy #shorts #science",
+ "tags": [
+  "why do stars twinkle",
+  "stars vs planets",
+  "night sky",
+  "stargazing",
+  "atmosphere",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Here's an easy way to tell a star from a planet: stars twinkle, planets don't. But why?",
+   "visual": {
+    "type": "title",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "wiki": [
+     "Twinkling"
+    ],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  },
+  {
+   "text": "Stars are so far away that each one is just a single point of light.",
+   "visual": {
+    "type": "image",
+    "query": "Star Trails Above Gemini North (iotw2506a)",
+    "commons": [
+     "Star Trails Above Gemini North (iotw2506a)"
+    ]
+   },
+   "headline": "A single point"
+  },
+  {
+   "text": "Before that light reaches you, it passes through layers of moving air that bend it back and forth. So the star seems to flicker.",
+   "visual": {
+    "type": "image",
+    "query": "Good Morning From the International Space Station",
+    "commons": [
+     "Good Morning From the International Space Station"
+    ]
+   },
+   "headline": "Moving air bends it"
+  },
+  {
+   "text": "Planets are much closer. Their light comes from a tiny disc, not a point, so the wobbles average out.",
+   "visual": {
+    "type": "image",
+    "query": "The Solar System Montage - GPN-2000-000454",
+    "commons": [
+     "The Solar System Montage - GPN-2000-000454"
+    ]
+   },
+   "headline": "Planets are tiny discs"
+  },
+  {
+   "text": "From space, above the air, stars don't twinkle at all.",
+   "visual": {
+    "type": "card",
+    "big": "0",
+    "label": "twinkling in space"
+   }
+  },
+  {
+   "text": "Next stop: SN 1006. Tonight, try it. Find something that doesn't twinkle. Tell me what you found, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}
