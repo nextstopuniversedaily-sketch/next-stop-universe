@@ -1,19 +1,20 @@
-[0;93m2026-12-18 09:01:39.030507321 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 148: Barnard 68
   audio 51.8s
   WIKI File:Barnard_68.jpg (CC BY 4.0)
   segment 1/8 [title] 5.7s
   WIKI File:Barnard_68.jpg (CC BY 4.0)
   segment 2/8 [image] 5.6s
-  ! commons search failed dark nebula stars 'query'
-  NASA 'dark nebula stars' -> PIA10182: Young Stars in Their Baby Blanket of Dust
+  WIKI File:Rosette Nebula Captured with DECam (noirlab2424a).jpg (CC BY 4.0)
   segment 3/8 [image] 8.2s
   segment 4/8 [card] 4.6s
   segment 5/8 [card] 6.5s
+  ! commons search retry 1 for 'Barnard 68 infrared': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 2 for 'Barnard 68 infrared': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 3 for 'Barnard 68 infrared': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
   WIKI File:Barnard 68 (with infrared) - Eso0102b.jpg (CC BY 4.0)
   segment 6/8 [image] 5.9s
   WIKI File:Eagle_nebula_pillars.jpg (Public domain)
   segment 7/8 [image] 6.7s
   WIKI File:ESO-VLT-Laser-phot-33a-07.jpg (CC BY 4.0)
   segment 8/8 [end] 8.6s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep148.mp4 (16.6 MB)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep148.mp4 (17.4 MB)
