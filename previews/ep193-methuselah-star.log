@@ -1,0 +1,15 @@
+[0;93m2026-12-18 09:26:14.624263997 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 193: The Methuselah Star
+  audio 47.9s
+  WIKI File:Oldest_star_in_solar_neighbourhood.jpg (CC BY 4.0)
+  segment 1/6 [title] 5.2s
+  WIKI File:Oldest_star_in_solar_neighbourhood.jpg (CC BY 4.0)
+  segment 2/6 [image] 9.8s
+  segment 3/6 [card] 6.7s
+  segment 4/6 [card] 7.1s
+  ! commons search failed A Dark Sky Full of Light (horalek-vst-milky-way) 'query'
+  ! no usable NASA image for 'A Dark Sky Full of Light (horalek-vst-milky-way)'
+  segment 5/6 [image] 11.0s
+  WIKI File:Hubble ultra deep field high rez edit1.jpg (Public domain)
+  segment 6/6 [end] 8.1s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep193.mp4 (8.2 MB)
