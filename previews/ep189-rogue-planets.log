@@ -1,0 +1,18 @@
+[0;93m2026-12-18 09:22:08.409730037 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 189: Lost in the Dark
+  audio 39.6s
+  ! commons search failed Icy Earth-mass Rogue Planet (SVS14380) 'query'
+  ! no usable NASA image for 'Icy Earth-mass Rogue Planet (SVS14380)'
+  segment 1/6 [title] 6.3s
+  ! commons search failed Icy Earth-mass Rogue Planet (SVS14380) 'query'
+  ! no usable NASA image for 'Icy Earth-mass Rogue Planet (SVS14380)'
+  segment 2/6 [image] 6.1s
+  WIKI File:A Dark Sky Full of Light (horalek-vst-milky-way).jpg (CC BY 4.0)
+  segment 3/6 [image] 6.4s
+  segment 4/6 [card] 7.0s
+  ! commons search failed Icy Earth-mass Rogue Planet (SVS14380) 'query'
+  ! no usable NASA image for 'Icy Earth-mass Rogue Planet (SVS14380)'
+  segment 5/6 [image] 5.0s
+  WIKI File:A Dark Sky Full of Light (horalek-vst-milky-way).jpg (CC BY 4.0)
+  segment 6/6 [end] 8.8s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep189.mp4 (13.2 MB)
