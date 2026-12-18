@@ -1,0 +1,15 @@
+[0;93m2026-12-18 09:13:21.276629664 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 181: 16 Sunrises
+  audio 34.8s
+  WIKI File:The_station_pictured_from_the_SpaceX_Crew_Dragon_5.jpg (Public domain)
+  segment 1/6 [title] 3.9s
+  segment 2/6 [card] 5.1s
+  segment 3/6 [card] 4.8s
+  WIKI File:Moon over Horizon - ISS - August 30 2026 (55502157806).jpg (CC BY 4.0)
+  segment 4/6 [image] 5.1s
+  ! commons search failed ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola 'query'
+  ! no usable NASA image for 'ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola'
+  segment 5/6 [image] 6.0s
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
+  segment 6/6 [end] 9.9s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep181.mp4 (6.9 MB)
