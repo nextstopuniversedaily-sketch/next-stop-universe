@@ -1,18 +1,14 @@
-[0;93m2026-12-18 09:17:42.098337363 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 185: The Wall
   audio 52.4s
   - skip File:PIA22835-VoyagerProgram&Heliosphere-Chart-20181210.png: license ''
   WIKI File:Voyager spacecraft.jpg (Public domain)
   segment 1/6 [title] 6.4s
-  ! commons search failed The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819 'query'
-  ! no usable NASA image for "The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819"
+  WIKI File:The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg (Public domain)
   segment 2/6 [image] 7.8s
-  ! commons search failed A Dark Sky Full of Light (horalek-vst-milky-way) 'query'
-  ! no usable NASA image for 'A Dark Sky Full of Light (horalek-vst-milky-way)'
+  WIKI File:A Dark Sky Full of Light (horalek-vst-milky-way).jpg (CC BY 4.0)
   segment 3/6 [image] 8.9s
   segment 4/6 [card] 8.8s
   segment 5/6 [card] 7.8s
-  ! commons search failed Voyager spacecraft 'query'
-  NASA 'Voyager spacecraft' -> PIA22915: Voyager 2 Spacecraft Instruments
+  WIKI File:Voyager spacecraft.jpg (Public domain)
   segment 6/6 [end] 12.7s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep185.mp4 (7.0 MB)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep185.mp4 (11.9 MB)
