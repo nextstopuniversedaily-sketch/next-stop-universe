@@ -1,29 +1,28 @@
-[0;93m2026-12-18 08:47:50.913848222 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
-/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/site-packages/PIL/Image.py:3593: DecompressionBombWarning: Image size (144000000 pixels) exceeds limit of 89478485 pixels, could be decompression bomb DOS attack.
-  warnings.warn(
 == Episode 72: Sagittarius A*
   audio 72.5s
+  ! commons search retry 1 for 'Milky Way galactic center': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
   WIKI File:Center of the Milky Way Galaxy IV – Composite.jpg (Public domain)
   segment 1/10 [title] 5.6s
-  ! commons search failed Milky Way center Sagittarius 'query'
-  NASA 'Milky Way center Sagittarius' -> PIA17009: Hustle and Bustle at Center of Milky Way
+  ! commons search retry 1 for 'Milky Way center Sagittarius': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  WIKI File:Milky way in Elbrus.jpg (CC BY 4.0)
   segment 2/10 [image] 6.3s
   segment 3/10 [card] 3.9s
-  ! commons search failed Galactic Center infrared Spitzer 'query'
-  NASA 'Galactic Center infrared Spitzer' -> PIA13932: Stars Gather in Downtown Milky Way
+  ! commons search retry 1 for 'Galactic Center infrared Spitzer': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 2 for 'Galactic Center infrared Spitzer': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  WIKI File:Milky Way IR Spitzer.jpg (Public domain)
   segment 4/10 [image] 7.1s
-  ! commons search failed Keck Observatory laser 'query'
-  ! no usable NASA image for 'Keck Observatory laser'
+  ! commons search retry 1 for 'Keck Observatory laser': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  - skip File:Keck laser at night.png: license 'CC BY-SA 2.5'
+  WIKI File:Dueling LGS (Gemini North vs Keck) (gemini-20061010-gemini-mk-0870).jpg (CC BY 4.0)
   segment 5/10 [image] 8.9s
   segment 6/10 [card] 7.4s
-  ! commons search failed Galactic Center stars 'query'
-  NASA 'Galactic Center stars' -> PIA13995: WISE Eyes Evolution of Massive Stars
+  ! commons search retry 1 for 'Galactic Center stars': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  WIKI File:Center of the Milky Way Galaxy IV – Composite.jpg (Public domain)
   segment 7/10 [image] 7.6s
   ! no usable NASA image for 'Sagittarius A*'
   segment 8/10 [image] 9.1s
-  ! commons search failed Milky Way artist illustration NASA 'query'
-  NASA 'Milky Way artist illustration NASA' -> PIA07142: Baby Galaxies in the Adult Universe
+  WIKI File:NASA's Chandra Examines Milky Way at Arms' Length (Illustration Based on Previous Data).jpg (Public domain)
   segment 9/10 [image] 9.1s
   WIKI File:Artist’s impression of the quasar 3C 279.jpg (CC BY 4.0)
   segment 10/10 [end] 7.5s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep072.mp4 (22.9 MB)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep072.mp4 (26.2 MB)
