@@ -947,21 +947,27 @@
     "id": "long-never-survive-proxima-b",
     "kind": "long",
     "publishAt": "2026-12-23T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-survive-proxima-b.jpg"
+    "thumbnail": "previews/thumb-never-survive-proxima-b.jpg",
+    "postId": "15107441-b120-4076-a57b-de48b1da15fb",
+    "postUrl": "https://www.youtube.com/watch?v=6Sdk5n4QNPI"
   },
   {
     "id": "ep044",
     "kind": "episode",
     "publishAt": "2026-12-24T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "45e0edae-3663-43a5-9e5c-0e49012ef940",
+    "postUrl": "https://www.youtube.com/watch?v=X65sO0yK-jE"
   },
   {
     "id": "ep177",
     "kind": "episode",
     "publishAt": "2026-12-24T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "fee285b7-0c52-4074-98ca-6700444b41f5",
+    "postUrl": "https://www.youtube.com/watch?v=o3G0H6u9sv8"
   },
   {
     "id": "ep154",
