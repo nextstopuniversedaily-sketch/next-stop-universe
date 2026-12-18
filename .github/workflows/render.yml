@@ -45,6 +45,13 @@ jobs:
       - name: Install Python packages
         run: pip install -r pipeline/requirements.txt
 
+      - name: Keep downloaded images between runs
+        uses: actions/cache@v4
+        with:
+          path: /tmp/nsu-cache
+          key: images-${{ github.run_id }}
+          restore-keys: images-
+
       - name: Render new or changed episodes (saving each one as it finishes)
         env:
           MIN_EPISODE: "41"   # earlier episodes are already uploaded; do not re-render them
@@ -52,7 +59,7 @@ jobs:
           git config user.name "render-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           for f in $(python pipeline/render.py --all --list); do
-            python pipeline/render.py "$f" 2>&1 | tee "previews/$(basename "$f" .json).log"
+            python pipeline/render_safe.py "$f" 2>&1 | tee "previews/$(basename "$f" .json).log"
             git add videos previews
             git commit -q -m "Render $(basename "$f" .json)" || true
             git pull -q --rebase origin main && git push -q || echo "push failed, will retry"

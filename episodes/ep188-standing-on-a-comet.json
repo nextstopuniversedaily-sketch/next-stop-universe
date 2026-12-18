@@ -25,12 +25,12 @@
    "text": "If you stood on a comet and jumped, you might never come back down.",
    "visual": {
     "type": "title",
-    "query": "Comet 67P on 19 September 2014 NavCam mosaic",
+    "query": "comet Hartley 2",
     "wiki": [
-     "67P/Churyumov–Gerasimenko"
+     "103P/Hartley"
     ],
     "commons": [
-     "Comet 67P on 19 September 2014 NavCam mosaic"
+     "Comet ISON Approaching the Sun (still) (11088251783)"
     ]
    }
   },
@@ -38,9 +38,12 @@
    "text": "Comet 67P is about four kilometers wide. Its gravity is thousands of times weaker than Earth's.",
    "visual": {
     "type": "image",
-    "query": "67P/Churyumov–Gerasimenko",
+    "query": "comet Tempel 1",
     "wiki": [
-     "67P/Churyumov–Gerasimenko"
+     "9P/Tempel"
+    ],
+    "commons": [
+     "Comet Hartley 2 EPOXI"
     ]
    },
    "headline": "Almost no gravity"
@@ -57,9 +60,12 @@
    "text": "In 2014, the Philae lander touched down on it. Its harpoons failed, and it bounced about a kilometer up.",
    "visual": {
     "type": "image",
-    "query": "Philae (spacecraft)",
+    "query": "comet nucleus",
     "wiki": [
-     "Philae (spacecraft)"
+     "Deep Impact (spacecraft)"
+    ],
+    "commons": [
+     "Deep Impact spacecraft impact Tempel 1"
     ]
    },
    "headline": "Philae bounced"
@@ -68,9 +74,12 @@
    "text": "It drifted for two hours before landing in a shadowy crack, where it was finally found two years later.",
    "visual": {
     "type": "image",
-    "query": "Rosetta (spacecraft)",
+    "query": "comet nucleus Wild 2",
     "wiki": [
-     "Rosetta (spacecraft)"
+     "81P/Wild"
+    ],
+    "commons": [
+     "Comet Wild 2 Stardust"
     ]
    },
    "headline": "Lost in a crack"
@@ -79,12 +88,14 @@
    "text": "Next stop: Echo of the Big Bang. Would you risk a jump on a comet? Yes or no in the comments, and follow for the next stop.",
    "visual": {
     "type": "end",
-    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
-    "warm": false,
-    "wiki": [],
+    "query": "Milky Way",
+    "wiki": [
+     "Milky Way"
+    ],
     "commons": [
      "A Dark Sky Full of Light (horalek-vst-milky-way)"
-    ]
+    ],
+    "warm": false
    }
   }
  ]
