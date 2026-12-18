@@ -1,26 +1,34 @@
-[0;93m2026-12-18 08:36:38.893839674 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 66: TRAPPIST-1
   audio 73.6s
-  ! commons search failed TRAPPIST-1 artist impression 'query'
-  ! no usable NASA image for 'TRAPPIST-1 artist impression'
+  ! commons search retry 1 for 'TRAPPIST-1 artist impression': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  WIKI File:TRAPPIST-1b artist impression 2018.png (Public domain)
   segment 1/10 [title] 5.3s
-  ! commons search failed red dwarf star artist impression 'query'
-  ! no usable NASA image for 'red dwarf star artist impression'
+  WIKI File:Artist's impression of an ultra-short-period planet.jpg (CC BY 4.0)
   segment 2/10 [image] 7.7s
   segment 3/10 [card] 6.5s
-  WIKI File:TRAPPIST-1e Const CMYK Print.png (Public domain)
+  ! commons search retry 1 for 'TRAPPIST-1 planets': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 2 for 'TRAPPIST-1 planets': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 3 for 'TRAPPIST-1 planets': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 4 for 'TRAPPIST-1 planets': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 5 for 'TRAPPIST-1 planets': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  NASA 'TRAPPIST-1 planets' -> PIA22098: TRAPPIST-1 Planet Animations
   segment 4/10 [image] 8.8s
-  ! commons search failed TRAPPIST-1 artist impression 'query'
+  ! commons search retry 1 for 'TRAPPIST-1 artist impression': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 2 for 'TRAPPIST-1 artist impression': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 3 for 'TRAPPIST-1 artist impression': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 4 for 'TRAPPIST-1 artist impression': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 5 for 'TRAPPIST-1 artist impression': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
   ! no usable NASA image for 'TRAPPIST-1 artist impression'
   segment 5/10 [image] 5.5s
-  ! commons search failed ocean exoplanet artist impression 'query'
-  ! no usable NASA image for 'ocean exoplanet artist impression'
+  WIKI File:Exoplanet K2-18 b (Illustration).jpg (Public domain)
   segment 6/10 [image] 7.1s
-  WIKI File:James Webb Space Telescope Mirror37.jpg (Public domain)
+  WIKI File:James Webb Space Telescope.jpg (Public domain)
   segment 7/10 [image] 8.3s
+  ! commons search retry 1 for 'Earth-like exoplanet artist impression': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 2 for 'Earth-like exoplanet artist impression': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
   WIKI File:Artist's impression of an ultra-short-period planet.jpg (CC BY 4.0)
   segment 8/10 [image] 8.3s
   segment 9/10 [card] 7.8s
   WIKI File:Artist’s impression of Proxima Centauri b shown hypothetically as an arid rocky super-earth.jpg (CC BY 4.0)
   segment 10/10 [end] 8.2s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep066.mp4 (11.9 MB)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep066.mp4 (9.0 MB)
