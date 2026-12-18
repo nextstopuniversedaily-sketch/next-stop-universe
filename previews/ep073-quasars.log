@@ -1,11 +1,11 @@
-[0;93m2026-12-18 08:49:49.344609782 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 73: Quasars
   audio 73.5s
-  ! commons search failed quasar artist impression ESO 'query'
-  ! no usable NASA image for 'quasar artist impression ESO'
+  ! commons search retry 1 for 'quasar artist impression ESO': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 2 for 'quasar artist impression ESO': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 3 for 'quasar artist impression ESO': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  WIKI File:Artist’s impression of the quasar 3C 279.jpg (CC BY 4.0)
   segment 1/10 [title] 4.7s
-  ! commons search failed radio telescope 1960s 'query'
-  NASA 'radio telescope 1960s' -> PIA21474: Crab Nebula from Five Observatories
+  WIKI File:CSIRO ScienceImage 4350 CSIROs Parkes Radio Telescope with moon in the background.jpg (CC BY 3.0)
   segment 2/10 [image] 9.3s
   WIKI File:Quasar Outflow (Illustration) (2021-026).png (Public domain)
   segment 3/10 [image] 10.6s
@@ -13,20 +13,22 @@
   segment 4/10 [image] 4.8s
   WIKI File:Accretion Disk Binary System.jpg (Public domain)
   segment 5/10 [image] 9.1s
+  ! commons search retry 1 for 'quasar J0529-4351 artist impression': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
   WIKI File:Artist’s impression of the record-breaking quasar J0529-4351 (eso2402a).jpg (CC BY 4.0)
   segment 6/10 [image] 6.9s
   segment 7/10 [card] 4.7s
   segment 8/10 [card] 7.6s
-  ! commons search failed Hubble deep field galaxies 'query'
-  NASA 'Hubble deep field galaxies' -> PIA12110: Hubble Deep Field Image Unveils Myriad Galaxies Back to the Beginning 
+  ! commons search retry 1 for 'Hubble deep field galaxies': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 2 for 'Hubble deep field galaxies': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  WIKI File:Hubble ultra deep field.jpg (Public domain)
   segment 9/10 [image] 7.9s
   - skip File:SurfaceDetector.png: license 'CC BY-SA 3.0'
-  - skip File:The Catskill Mountains; (1906) (14574684267).jpg: license 'No restrictions'
   - skip File:The Catskill Mountains; (1905) (14736412216).jpg: license 'No restrictions'
+  - skip File:The Catskill Mountains; (1906) (14574684267).jpg: license 'No restrictions'
   - skip File:The Catskill Mountains (1903) (14778877483).jpg: license 'No restrictions'
   - skip File:PIA16938-RadiationSources-InterplanetarySpace.jpg: license ''
   - skip File:The Catskill Mountains (1912) (14758529394).jpg: license 'No restrictions'
-  ! commons search failed aurora from ISS 'query'
-  ! no usable NASA image for 'cosmic ray shower illustration'
+  ! commons search retry 1 for 'aurora from ISS': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  WIKI File:Aurora Australis From ISS.JPG (Public domain)
   segment 10/10 [end] 8.0s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep073.mp4 (24.0 MB)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep073.mp4 (17.6 MB)
