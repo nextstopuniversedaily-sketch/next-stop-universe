@@ -1,0 +1,19 @@
+[0;93m2026-12-18 09:25:08.971773263 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 192: Twinkle
+  audio 40.8s
+  ! commons search failed A Dark Sky Full of Light (horalek-vst-milky-way) 'query'
+  ! no usable NASA image for 'A Dark Sky Full of Light (horalek-vst-milky-way)'
+  segment 1/6 [title] 6.4s
+  ! commons search failed Star Trails Above Gemini North (iotw2506a) 'query'
+  ! no usable NASA image for 'Star Trails Above Gemini North (iotw2506a)'
+  segment 2/6 [image] 5.0s
+  WIKI File:Good Morning From the International Space Station.jpg (Public domain)
+  segment 3/6 [image] 8.5s
+  ! commons search failed The Solar System Montage - GPN-2000-000454 'query'
+  ! no usable NASA image for 'The Solar System Montage - GPN-2000-000454'
+  segment 4/6 [image] 7.0s
+  segment 5/6 [card] 3.7s
+  ! commons search failed A Dark Sky Full of Light (horalek-vst-milky-way) 'query'
+  ! no usable NASA image for 'A Dark Sky Full of Light (horalek-vst-milky-way)'
+  segment 6/6 [end] 10.2s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep192.mp4 (12.9 MB)
