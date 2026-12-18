@@ -1,0 +1,14 @@
+[0;93m2026-12-18 09:14:13.474095893 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 182: Sideways to Space
+  audio 42.8s
+  WIKI File:4th_FW_Strike_Eagles_assist_shuttle_launch.jpg (Public domain)
+  segment 1/6 [title] 5.4s
+  segment 2/6 [card] 6.3s
+  WIKI File:The station pictured from the SpaceX Crew Dragon 5.jpg (Public domain)
+  segment 3/6 [image] 7.6s
+  segment 4/6 [card] 8.0s
+  WIKI File:SpaceX Starship ignition during IFT-5.jpg (CC BY 2.0)
+  segment 5/6 [image] 7.0s
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
+  segment 6/6 [end] 8.6s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep182.mp4 (9.2 MB)
