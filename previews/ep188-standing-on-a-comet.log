@@ -1,28 +1,17 @@
-[0;93m2026-12-18 09:21:05.341280458 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 188: Don't Jump
   audio 41.8s
-  - no free lead image for '67P/Churyumov–Gerasimenko'
-  - skip File:Comet 67P on 19 September 2014 NavCam mosaic.jpg: license 'CC BY-SA 3.0 igo'
-  - skip File:Comet 67P on 19 September 2014 NavCam mosaic (cropped).jpg: license 'CC BY-SA 3.0 igo'
-  - skip File:Comet 67P on 19 September 2014 NavCam A.jpg: license 'CC BY-SA 3.0 igo'
-  - skip File:Comet 67P on 19 September 2014 NavCam montage.jpg: license 'CC BY-SA 3.0 igo'
-  - skip File:Comet 67P on 19 September 2014 NavCam B.jpg: license 'CC BY-SA 3.0 igo'
-  - skip File:Comet 67P on 19 September 2014 NavCam C.jpg: license 'CC BY-SA 3.0 igo'
-  - skip File:Comet 67P on 19 September 2014 NavCam D.jpg: license 'CC BY-SA 3.0 igo'
-  - skip File:Comet 67P on 19 September 2014 – NavCam (15102004388).jpg: license 'CC BY-SA 3.0 igo'
-  ! no usable NASA image for 'Comet 67P on 19 September 2014 NavCam mosaic'
+  - no free lead image for '103P/Hartley'
+  WIKI File:Comet ISON Approaching the Sun (still) (11088251783).jpg (Public domain)
   segment 1/6 [title] 4.4s
-  - no free lead image for '67P/Churyumov–Gerasimenko'
-  ! no usable NASA image for '67P/Churyumov–Gerasimenko'
+  - no free lead image for '9P/Tempel'
+  WIKI File:Comet Hartley 2.jpg (Public domain)
   segment 2/6 [image] 8.1s
   segment 3/6 [card] 5.5s
-  - skip File:Philae_lander_(transparent_bg).png: license 'CC BY-SA 2.0'
-  ! no usable NASA image for 'Philae (spacecraft)'
+  WIKI File:Deep_Impact.jpg (Public domain)
   segment 4/6 [image] 8.2s
-  - no free lead image for 'Rosetta (spacecraft)'
-  ! no usable NASA image for 'Rosetta (spacecraft)'
+  - no free lead image for '81P/Wild'
+  WIKI File:Comet 81P-Wild - January 2 2004 - Stardust Navcam (54843801684).png (CC BY 4.0)
   segment 5/6 [image] 6.5s
-  ! commons search failed A Dark Sky Full of Light (horalek-vst-milky-way) 'query'
-  ! no usable NASA image for 'A Dark Sky Full of Light (horalek-vst-milky-way)'
+  WIKI File:ESO-VLT-Laser-phot-33a-07.jpg (CC BY 4.0)
   segment 6/6 [end] 9.0s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep188.mp4 (4.1 MB)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep188.mp4 (8.8 MB)
