@@ -1,18 +1,23 @@
+[0;93m2026-12-18 09:04:32.476511017 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 155: TrES-2b
-  audio 53.7s
+  audio 53.1s
   - skip File:TrES-2b.png: license 'CC BY-SA 4.0'
   WIKI File:Artist’s impression of an ultra-hot Jupiter transiting its star.jpg (CC BY 4.0)
   segment 1/8 [title] 5.8s
   segment 2/8 [card] 6.2s
-  WIKI File:Artist's impression of a free-floating planet (noirlab2131a).jpg (CC BY 4.0)
+  ! commons search failed Artist's impression of a free-floating planet (noirlab2131a).jpg 'query'
+  ! no usable NASA image for "Artist's impression of a free-floating planet (noirlab2131a).jpg"
   segment 3/8 [image] 7.0s
-  WIKI File:Artist Impression of the exoplanet WASP-76b (noirlab2318a).jpg (CC BY 4.0)
+  ! commons search failed Artist Impression of the exoplanet WASP-76b (noirlab2318a).jpg 'query'
+  ! no usable NASA image for 'Artist Impression of the exoplanet WASP-76b (noirlab2318a).jpg'
   segment 4/8 [image] 4.8s
   segment 5/8 [card] 7.0s
-  WIKI File:Artist's concept of exoplanet with comet-like tail (opo1021a).jpg (CC BY 4.0)
+  ! commons search failed Artist's concept of exoplanet with comet-like tail (opo1021a).jpg 'query'
+  ! no usable NASA image for "Artist's concept of exoplanet with comet-like tail (opo1021a).jpg"
   segment 6/8 [image] 5.6s
-  WIKI File:Exotic blue planet HD 189733b (artist’s impression).jpg (CC BY 4.0)
+  ! commons search failed Exotic blue planet HD 189733b (artist’s impression).jpg 'query'
+  ! no usable NASA image for 'Exotic blue planet HD 189733b (artist’s impression).jpg'
   segment 7/8 [image] 7.7s
   WIKI File:ESO-VLT-Laser-phot-33a-07.jpg (CC BY 4.0)
-  segment 8/8 [end] 9.5s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep155.mp4 (12.7 MB)
+  segment 8/8 [end] 9.0s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep155.mp4 (9.6 MB)
