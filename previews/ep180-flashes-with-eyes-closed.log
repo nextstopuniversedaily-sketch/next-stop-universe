@@ -1,0 +1,20 @@
+[0;93m2026-12-18 09:12:09.181397470 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 180: Flashes in the Dark
+  audio 45.7s
+  - no free lead image for 'Cosmic ray visual phenomena'
+  ! commons search failed Aurora Australis From ISS 'query'
+  NASA 'Aurora Australis From ISS' -> iss003e6130: Earth observation of an aurora taken during the Expedition Three missi
+  segment 1/6 [title] 6.1s
+  WIKI File:Earth, Moon and Lunar Module, AS11-44-6643.jpg (Public domain)
+  segment 2/6 [image] 9.6s
+  ! commons search failed Crab Nebula 'query'
+  NASA 'Crab Nebula' -> PIA03606: Most Detailed Image of the Crab Nebula
+  segment 3/6 [image] 7.2s
+  segment 4/6 [card] 6.6s
+  ! commons search failed Aurora Australis From ISS 'query'
+  NASA 'Aurora Australis From ISS' -> iss003e6130: Earth observation of an aurora taken during the Expedition Three missi
+  segment 5/6 [image] 6.9s
+  ! commons search failed The Earth seen from Apollo 17 'query'
+  NASA 'The Earth seen from Apollo 17' -> ast-005-290: Astronaut Donald Slayton in hatchway between Apollo and Soyuz spacecra
+  segment 6/6 [end] 9.4s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep180.mp4 (6.8 MB)
