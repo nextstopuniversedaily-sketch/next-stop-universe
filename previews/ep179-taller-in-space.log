@@ -1,17 +1,13 @@
-[0;93m2026-12-18 09:11:06.424167004 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 179: Taller in Space
   audio 43.9s
   WIKI File:Weightless_hair.jpg (Public domain)
   segment 1/6 [title] 6.2s
-  ! commons search failed View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028 'query'
-  ! no usable NASA image for 'View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028'
+  WIKI File:View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028.jpg (CC BY 4.0)
   segment 2/6 [image] 7.4s
   segment 3/6 [card] 8.4s
-  ! commons search failed Ed White First American Spacewalker - GPN-2000-001180 'query'
-  ! no usable NASA image for 'Ed White First American Spacewalker - GPN-2000-001180'
+  WIKI File:Ed White First American Spacewalker - GPN-2000-001180.jpg (Public domain)
   segment 4/6 [image] 6.9s
   segment 5/6 [card] 5.3s
-  ! commons search failed The Earth seen from Apollo 17 'query'
-  NASA 'The Earth seen from Apollo 17' -> ast-005-290: Astronaut Donald Slayton in hatchway between Apollo and Soyuz spacecra
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
   segment 6/6 [end] 9.6s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep179.mp4 (7.6 MB)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep179.mp4 (10.8 MB)
