@@ -1,18 +1,15 @@
-[0;93m2026-12-18 09:23:10.916561891 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 190: The Sun's Real Color
   audio 33.7s
   - skip File:The_Sun_in_white_light.jpg: license 'CC BY-SA 4.0'
   WIKI File:The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg (Public domain)
   segment 1/6 [title] 3.9s
-  ! commons search failed View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028 'query'
-  ! no usable NASA image for 'View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028'
+  WIKI File:View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028.jpg (CC BY 4.0)
   segment 2/6 [image] 4.6s
   WIKI File:The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg (Public domain)
   segment 3/6 [image] 5.3s
-  ! commons search failed Good Morning From the International Space Station 'query'
-  ! no usable NASA image for 'Good Morning From the International Space Station'
+  WIKI File:Good Morning From the International Space Station.jpg (Public domain)
   segment 4/6 [image] 6.6s
   segment 5/6 [card] 4.4s
   WIKI File:The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg (Public domain)
   segment 6/6 [end] 8.9s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep190.mp4 (8.9 MB)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep190.mp4 (11.1 MB)
