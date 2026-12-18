@@ -1,7 +1,9 @@
+[0;93m2026-12-18 08:55:12.095663481 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 143: KELT-9b
-  audio 46.8s
+  audio 47.2s
   - skip File:Artist's_impression_of_KELT-9b_orbiting_KELT-9.jpg: looks like a chart/blank
-  WIKI File:Artist’s impression of an ultra-hot Jupiter transiting its star.jpg (CC BY 4.0)
+  ! commons search failed Artist’s impression of an ultra-hot Jupiter transiting its star 'query'
+  ! no usable NASA image for 'Artist’s impression of an ultra-hot Jupiter transiting its star'
   segment 1/8 [title] 4.1s
   - skip File:Artist's_impression_of_KELT-9b_orbiting_KELT-9.jpg: looks like a chart/blank
   ! no usable NASA image for 'KELT-9b'
@@ -10,11 +12,14 @@
   segment 4/8 [card] 5.7s
   WIKI File:Artist's impression of an ultra-short-period planet.jpg (CC BY 4.0)
   segment 5/8 [image] 4.8s
-  WIKI File:Artist Impression of the exoplanet WASP-76b (noirlab2318a).jpg (CC BY 4.0)
+  ! commons search failed Artist Impression of the exoplanet WASP-76b 'query'
+  ! no usable NASA image for 'Artist Impression of the exoplanet WASP-76b'
   segment 6/8 [image] 5.4s
-  WIKI File:Artist's concept of exoplanet with comet-like tail (opo1021a).jpg (CC BY 4.0)
+  ! commons search failed Artist's concept of exoplanet with comet-like tail 'query'
+  ! no usable NASA image for "Artist's concept of exoplanet with comet-like tail"
   segment 7/8 [image] 4.2s
   - skip File:The_Sun_in_white_light.jpg: license 'CC BY-SA 4.0'
-  WIKI File:Full disk of the Sun (eso1703e-comparisona).jpg (CC BY 4.0)
-  segment 8/8 [end] 10.3s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep143.mp4 (6.2 MB)
+  ! commons search failed Full disk of the Sun 'query'
+  NASA 'Full disk of the Sun' -> PIA09320: Full Disk Image of the Sun, March 26, 2007
+  segment 8/8 [end] 10.7s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep143.mp4 (5.3 MB)
