@@ -1,8 +1,10 @@
+[0;93m2026-12-18 08:57:42.571585107 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 145: Echo of the Big Bang
-  audio 53.8s
+  audio 54.2s
   WIKI File:Cosmic_Microwave_Background_(CMB).jpeg (CC BY 4.0)
   segment 1/8 [title] 5.3s
-  WIKI File:TV noise.jpg (Public domain)
+  ! commons search failed television static noise 'query'
+  NASA 'television static noise' -> PIA24436: High Energy and Juno's Stellar Reference Unit
   segment 2/8 [image] 4.4s
   segment 3/8 [card] 5.0s
   WIKI File:Cosmic_Microwave_Background_(CMB).jpeg (CC BY 4.0)
@@ -12,5 +14,5 @@
   segment 6/8 [image] 11.5s
   segment 7/8 [card] 5.3s
   WIKI File:Hubble_ultra_deep_field_high_rez_edit1.jpg (Public domain)
-  segment 8/8 [end] 9.4s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep145.mp4 (20.6 MB)
+  segment 8/8 [end] 9.7s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep145.mp4 (20.2 MB)
