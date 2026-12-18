@@ -1,26 +1,30 @@
-[0;93m2026-12-18 08:34:56.233023042 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 65: 51 Pegasi b
   audio 72.9s
   WIKI File:Artist's impression of an ultra-short-period planet.jpg (CC BY 4.0)
   segment 1/10 [title] 6.0s
-  ! commons search failed Sun-like star artist impression 'query'
-  ! no usable NASA image for 'Sun-like star artist impression'
+  WIKI File:Artist's impression of an ultra-short-period planet.jpg (CC BY 4.0)
   segment 2/10 [image] 10.9s
-  ! commons search failed exoplanet orbiting star artist impression 'query'
-  ! no usable NASA image for 'exoplanet orbiting star artist impression'
+  ! commons search retry 1 for 'exoplanet orbiting star artist impression': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  WIKI File:Fomalhaut planet.jpg (Public domain)
   segment 3/10 [image] 6.0s
   segment 4/10 [card] 5.7s
-  ! commons search failed Mercury MESSENGER 'query'
-  NASA 'Mercury MESSENGER' -> PIA10942: MESSENGER Discovers Volcanoes on Mercury
+  WIKI File:MESSENGER first photo of unseen side of mercury.jpg (Public domain)
   segment 5/10 [image] 9.5s
   segment 6/10 [card] 7.1s
   WIKI File:Artist's impression of an ultra-short-period planet.jpg (CC BY 4.0)
   segment 7/10 [image] 6.4s
-  ! commons search failed Observatoire de Haute-Provence 'query'
+  - skip File:L'Observatoire de Haute Provence in Winter.jpg: license 'CC BY-SA 4.0'
+  - skip File:T193 in observations.jpg: license 'CC BY-SA 4.0'
+  - skip File:OHP T193 Pano.jpg: license 'CC BY-SA 4.0'
+  - skip File:Montagne de Lure et Observatoire de Haute-Provence (2).jpg: license 'CC BY-SA 3.0'
+  - skip File:Montagne de Lure et Observatoire de Haute-Provence (3).jpg: license 'CC BY-SA 3.0'
+  - skip File:Montagne de Lure et Observatoire de Haute-Provence.jpg: license 'CC BY-SA 3.0'
+  - skip File:Comet Neowise.jpg: license 'CC BY-SA 4.0'
+  - skip File:L'Observatoire de Haute Provence in Winter (crop).jpg: license 'CC BY-SA 4.0'
+  - skip File:Entry gate for the observatory of Haute Provence.jpg: license 'CC BY-SA 4.0'
   ! no usable NASA image for 'Observatoire de Haute-Provence'
   segment 8/10 [image] 5.0s
   segment 9/10 [card] 7.8s
-  ! commons search failed TRAPPIST-1 artist impression 'query'
-  ! no usable NASA image for 'TRAPPIST-1 artist impression'
+  WIKI File:TRAPPIST-1b artist impression 2018.png (Public domain)
   segment 10/10 [end] 8.5s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep065.mp4 (8.1 MB)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep065.mp4 (7.5 MB)
