@@ -1,4 +1,3 @@
-[0;93m2026-12-18 08:29:13.836887577 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 44: Earthrise
   audio 76.4s
   WIKI File:NASA-Apollo8-Dec24-Earthrise.jpg (Public domain)
@@ -6,19 +5,16 @@
   WIKI File:NASA-Apollo8-Dec24-Earthrise.jpg (Public domain)
   segment 2/10 [image] 9.4s
   segment 3/10 [card] 5.1s
-  ! commons search failed Apollo 8 Moon surface far side 'query'
-  ! no usable NASA image for 'Apollo 8 Moon surface far side'
+  WIKI File:AS08-12-2048 - Apollo 8 - Apollo 8 Mission image, Farside of Moon - NARA - 16668536.jpg (Public domain)
   segment 4/10 [image] 9.8s
   WIKI File:NASA-Apollo8-Dec24-Earthrise.jpg (Public domain)
   segment 5/10 [image] 9.0s
   segment 6/10 [card] 6.2s
-  ! commons search failed Apollo 8 lunar surface 'query'
-  NASA 'Apollo 8 lunar surface' -> as08-14-2383: Apollo 8 Mission image, Earth over the horizon of the moon
+  WIKI File:Apollo 17 Harrison H. Schmitt and Tracy's Rock - AS17-140-21493+AS17-140-21497 2025.jpg (Public domain)
   segment 7/10 [image] 8.7s
-  ! commons search failed Blue Marble Earth Apollo 17 'query'
-  NASA 'Blue Marble Earth Apollo 17' -> GSFC_20171208_Archive_e000496: NASA Releases New High-Resolution Earthrise Image
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
   segment 8/10 [image] 8.4s
   segment 9/10 [card] 5.3s
   WIKI File:A2017U1_5gsmoothWHT_enhanced.jpg (Public domain)
   segment 10/10 [end] 8.6s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep044.mp4 (7.3 MB)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep044.mp4 (12.2 MB)
