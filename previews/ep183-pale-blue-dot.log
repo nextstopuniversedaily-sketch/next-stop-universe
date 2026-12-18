@@ -1,21 +1,16 @@
-[0;93m2026-12-18 09:15:16.714954361 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 183: Pale Blue Dot
   audio 39.5s
   - skip File:Pale_Blue_Dot.png: looks like a chart/blank
-  ! commons search failed Voyager spacecraft 'query'
-  NASA 'Voyager spacecraft' -> PIA22915: Voyager 2 Spacecraft Instruments
+  WIKI File:Voyager spacecraft.jpg (Public domain)
   segment 1/6 [title] 5.6s
   segment 2/6 [card] 7.5s
-  ! commons search failed Voyager spacecraft 'query'
-  NASA 'Voyager spacecraft' -> PIA22915: Voyager 2 Spacecraft Instruments
+  WIKI File:Voyager spacecraft.jpg (Public domain)
   segment 3/6 [image] 6.1s
   - skip File:Pale_Blue_Dot.png: looks like a chart/blank
   NASA 'Pale Blue Dot' -> PIA23645: Pale Blue Dot Revisited
   segment 4/6 [image] 5.9s
-  ! commons search failed The Earth seen from Apollo 17 'query'
-  NASA 'The Earth seen from Apollo 17' -> ast-005-290: Astronaut Donald Slayton in hatchway between Apollo and Soyuz spacecra
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
   segment 5/6 [image] 5.4s
-  ! commons search failed The Earth seen from Apollo 17 'query'
-  NASA 'The Earth seen from Apollo 17' -> ast-005-290: Astronaut Donald Slayton in hatchway between Apollo and Soyuz spacecra
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
   segment 6/6 [end] 9.0s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep183.mp4 (5.5 MB)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep183.mp4 (7.4 MB)
