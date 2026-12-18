@@ -1,15 +1,20 @@
+[0;93m2026-12-18 08:36:38.893839674 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 66: TRAPPIST-1
-  audio 73.5s
-  WIKI File:TRAPPIST-1h artist impression 2018.png (Public domain)
+  audio 73.6s
+  ! commons search failed TRAPPIST-1 artist impression 'query'
+  ! no usable NASA image for 'TRAPPIST-1 artist impression'
   segment 1/10 [title] 5.3s
-  WIKI File:Artist's impression of an ultra-short-period planet.jpg (CC BY 4.0)
+  ! commons search failed red dwarf star artist impression 'query'
+  ! no usable NASA image for 'red dwarf star artist impression'
   segment 2/10 [image] 7.7s
   segment 3/10 [card] 6.5s
   WIKI File:TRAPPIST-1e Const CMYK Print.png (Public domain)
   segment 4/10 [image] 8.8s
-  WIKI File:TRAPPIST-1h artist impression 2018.png (Public domain)
+  ! commons search failed TRAPPIST-1 artist impression 'query'
+  ! no usable NASA image for 'TRAPPIST-1 artist impression'
   segment 5/10 [image] 5.5s
-  WIKI File:Exoplanet K2-18 b (Illustration).jpg (Public domain)
+  ! commons search failed ocean exoplanet artist impression 'query'
+  ! no usable NASA image for 'ocean exoplanet artist impression'
   segment 6/10 [image] 7.1s
   WIKI File:James Webb Space Telescope Mirror37.jpg (Public domain)
   segment 7/10 [image] 8.3s
@@ -17,5 +22,5 @@
   segment 8/10 [image] 8.3s
   segment 9/10 [card] 7.8s
   WIKI File:Artist’s impression of Proxima Centauri b shown hypothetically as an arid rocky super-earth.jpg (CC BY 4.0)
-  segment 10/10 [end] 8.1s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep066.mp4 (11.0 MB)
+  segment 10/10 [end] 8.2s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep066.mp4 (11.9 MB)
