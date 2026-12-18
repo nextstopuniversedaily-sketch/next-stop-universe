@@ -1,22 +1,16 @@
-[0;93m2026-12-18 09:16:23.129363411 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 184: The Loneliest Photo
   audio 48.5s
   WIKI File:A_Man_on_the_Moon,_AS11-40-5903_(cropped).jpg (Public domain)
   segment 1/7 [title] 6.9s
-  ! commons search failed Earth, Moon and Lunar Module, AS11-44-6643 'query'
-  ! no usable NASA image for 'Earth, Moon and Lunar Module, AS11-44-6643'
+  WIKI File:Earth, Moon and Lunar Module, AS11-44-6643.jpg (Public domain)
   segment 2/7 [image] 7.9s
-  ! commons search failed Apollo 11 Lunar Module Eagle in landing configuration in lunar orbit from the Command and Service Module Columbia 'query'
-  ! no usable NASA image for 'Apollo 11 Lunar Module Eagle in landing configuration in lunar orbit from the Command and Service Module Columbia'
+  WIKI File:Apollo 11 Lunar Module Eagle in landing configuration in lunar orbit from the Command and Service Module Columbia.jpg (Public domain)
   segment 3/7 [image] 7.8s
-  ! commons search failed The Earth seen from Apollo 17 'query'
-  NASA 'The Earth seen from Apollo 17' -> ast-005-290: Astronaut Donald Slayton in hatchway between Apollo and Soyuz spacecra
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
   segment 4/7 [image] 3.2s
   segment 5/7 [card] 4.4s
-  ! commons search failed Earthset (art002e009288) 'query'
-  ! no usable NASA image for 'Earthset (art002e009288)'
+  WIKI File:Earthset (art002e009288).jpg (Public domain)
   segment 6/7 [image] 9.5s
-  ! commons search failed Earth, Moon and Lunar Module, AS11-44-6643 'query'
-  ! no usable NASA image for 'Earth, Moon and Lunar Module, AS11-44-6643'
+  WIKI File:Earth, Moon and Lunar Module, AS11-44-6643.jpg (Public domain)
   segment 7/7 [end] 8.8s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep184.mp4 (14.4 MB)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep184.mp4 (9.0 MB)
