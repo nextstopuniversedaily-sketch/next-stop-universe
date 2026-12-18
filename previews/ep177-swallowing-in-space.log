@@ -1,0 +1,17 @@
+[0;93m2026-12-18 09:08:38.640791940 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 177: Swallowing in Space
+  audio 43.2s
+  WIKI File:ISSSpaceFoodOnATray.jpg (Public domain)
+  segment 1/6 [title] 4.8s
+  ! commons search failed Good Morning From the International Space Station 'query'
+  ! no usable NASA image for 'Good Morning From the International Space Station'
+  segment 2/6 [image] 5.4s
+  WIKI File:The station pictured from the SpaceX Crew Dragon 5.jpg (Public domain)
+  segment 3/6 [image] 8.1s
+  segment 4/6 [card] 6.4s
+  ! commons search failed ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola 'query'
+  ! no usable NASA image for 'ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola'
+  segment 5/6 [image] 7.7s
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
+  segment 6/6 [end] 10.8s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep177.mp4 (14.2 MB)
