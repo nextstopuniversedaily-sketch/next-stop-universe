@@ -1,19 +1,24 @@
-[0;93m2026-12-18 08:44:17.307129320 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 70: Time Dilation
   audio 65.6s
-  ! commons search failed hourglass sand time 'query'
-  ! no usable NASA image for 'hourglass sand time'
+  ! commons search retry 1 for 'hourglass sand time': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  WIKI File:Hourglass with sand.jpg (CC BY 2.0)
   segment 1/10 [title] 4.9s
-  ! commons search failed pocket watch 'query'
+  ! commons search retry 1 for 'pocket watch': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 2 for 'pocket watch': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 3 for 'pocket watch': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 4 for 'pocket watch': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 5 for 'pocket watch': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
   ! no usable NASA image for 'pocket watch'
   segment 2/10 [image] 7.2s
-  ! commons search failed ISS over Earth 'query'
-  NASA 'ISS over Earth' -> iss037e017170: View of Moon over Earth limb taken by the Expedition 37 crew.
+  ! commons search retry 1 for 'ISS over Earth': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  WIKI File:ISS-66 Atmospheric plume from 2022 Hunga Tonga eruption - edited.jpg (Public domain)
   segment 3/10 [image] 5.3s
+  ! commons search retry 1 for 'black hole artist impression': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
   WIKI File:Artist’s impression of the black hole inside NGC 300 X-1 (ESO 1004a).jpg (CC BY 4.0)
   segment 4/10 [image] 6.4s
-  ! commons search failed GPS satellite 'query'
-  NASA 'GPS satellite' -> iss050e031340: J-SSOD-6 Deployment
+  ! commons search retry 1 for 'GPS satellite': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 2 for 'GPS satellite': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  WIKI File:GPS satellite constellation.jpg (Public domain)
   segment 5/10 [image] 6.1s
   segment 6/10 [card] 5.9s
   segment 7/10 [card] 7.0s
@@ -21,6 +26,7 @@
   segment 8/10 [image] 9.1s
   WIKI File:Binary Black Hole.jpg (CC BY 4.0)
   segment 9/10 [image] 6.1s
+  ! commons search retry 1 for 'wormhole illustration': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
   WIKI File:Green Wormhole.png (CC0)
   segment 10/10 [end] 7.5s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep070.mp4 (10.7 MB)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep070.mp4 (12.9 MB)
