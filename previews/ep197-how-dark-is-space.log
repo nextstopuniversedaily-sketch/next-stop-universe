@@ -1,0 +1,16 @@
+[0;93m2026-12-18 09:30:27.206970241 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 197: Darkest Dark
+  audio 41.7s
+  WIKI File:Webb's_First_Deep_Field.jpg (Public domain)
+  segment 1/6 [title] 5.2s
+  ! commons search failed A Dark Sky Full of Light (horalek-vst-milky-way) 'query'
+  ! no usable NASA image for 'A Dark Sky Full of Light (horalek-vst-milky-way)'
+  segment 2/6 [image] 5.2s
+  ! commons search failed Hubble ultra deep field high rez edit1 'query'
+  ! no usable NASA image for 'Hubble ultra deep field high rez edit1'
+  segment 3/6 [image] 7.5s
+  segment 4/6 [card] 7.1s
+  segment 5/6 [card] 5.9s
+  WIKI File:Hubble ultra deep field high rez edit1.jpg (Public domain)
+  segment 6/6 [end] 10.7s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep197.mp4 (7.4 MB)
