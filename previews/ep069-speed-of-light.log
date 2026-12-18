@@ -1,39 +1,28 @@
+[0;93m2026-12-18 08:42:13.199378577 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 69: The Speed of Light
-  audio 70.5s
-  - skip File:Dichroitisches Prisma -- 2020 -- 5123.jpg: license 'CC BY-SA 4.0'
-  - skip File:Dispersive Prism Illustration.jpg: license 'CC BY-SA 3.0'
-  - skip File:Prism Refraction.jpg: license 'CC BY-SA 3.0'
-  WIKI File:Beam splitting prisms with blue laser.jpg (CC BY 2.0)
+  audio 70.8s
+  ! commons search failed light beam prism 'query'
+  ! no usable NASA image for 'light beam prism'
   segment 1/10 [title] 5.5s
   segment 2/10 [card] 4.8s
   segment 3/10 [card] 4.8s
   WIKI File:The Sun by the Atmospheric Imaging Assembly of NASA's Solar Dynamics Observatory - 20100819.jpg (Public domain)
   segment 4/10 [image] 5.6s
-  - skip File:Rapanui Rock during sunset, Sumner, Christchurch, New Zealand.jpg: license 'CC BY-SA 4.0'
-  - skip File:Sunset, Kuta, Bali, Indonesia, 20220825 1755 0879.jpg: license 'CC BY-SA 4.0'
-  - skip File:Seascape after sunset denoised.jpg: license 'CC BY-SA 3.0'
-  - skip File:Sunset at Noronhas' beach.jpg: license 'CC BY-SA 3.0'
-  - skip File:Sunset 2007-1.jpg: license 'CC BY-SA 3.0'
-  WIKI File:View of sunset over Eyjafjörður in Svalbarðsstrandarhreppur commune, Iceland, 20240715 2237 1028.jpg (CC BY 4.0)
+  ! commons search failed sunset ocean 'query'
+  NASA 'sunset ocean' -> iss072e188529: The International Space Station soars into an orbital sunset above a c
   segment 5/10 [image] 7.1s
-  WIKI File:Andromeda Galaxy (with h-alpha).jpg (CC BY 2.0)
+  ! commons search failed Andromeda galaxy 'query'
+  NASA 'Andromeda galaxy' -> PIA04921: Andromeda Galaxy
   segment 6/10 [image] 7.5s
-  WIKI File:Hubble ultra deep field.jpg (Public domain)
+  ! commons search failed Hubble Ultra Deep Field 'query'
+  NASA 'Hubble Ultra Deep Field' -> hubble-sees-a-legion-of-galaxies_25608651281_o: Swimming in Sculptor
   segment 7/10 [image] 6.1s
   WIKI File:Albert_Einstein_Head_cleaned.jpg (Public domain)
   segment 8/10 [image] 9.7s
-  WIKI File:Parker Solar Probe.jpg (Public domain)
+  ! commons search failed Parker Solar Probe 'query'
+  NASA 'Parker Solar Probe' -> KSC-20180419-PH_KLS01_0054: Parker Solar Probe Antenna Deployment
   segment 9/10 [image] 11.0s
-  - skip File:Czech-2013-Prague-Astronomical clock face.jpg: license 'CC BY-SA 4.0'
-  - skip File:The Prague Astronomical Clock in Old Town - 8559.jpg: license 'CC BY-SA 3.0'
-  - skip File:2015 Zegar astronomiczny w Pradze 01.jpg: license 'CC BY-SA 4.0'
-  - skip File:Praha Astronomical Clock 02.jpg: license 'CC BY-SA 4.0'
-  - skip File:Praha Astronomical Clock 01.jpg: license 'CC BY-SA 4.0'
-  - skip File:Prague Town Hall Clock 2021 16.jpg: license 'CC BY-SA 4.0'
-  - skip File:Prague September 2016-14.jpg: license 'CC BY-SA 4.0'
-  - skip File:Prague September 2016-13.jpg: license 'CC BY-SA 4.0'
-  - skip File:Prague September 2016-15.jpg: license 'CC BY-SA 4.0'
-  - skip File:Prag, Altstädter Rathaus, Astronomische Uhr -- 2019 -- 6591.jpg: license 'CC BY-SA 4.0'
+  ! commons search failed Prague astronomical clock 'query'
   WIKI File:GPS satellite constellation.jpg (Public domain)
-  segment 10/10 [end] 8.5s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep069.mp4 (19.0 MB)
+  segment 10/10 [end] 8.8s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep069.mp4 (17.5 MB)
