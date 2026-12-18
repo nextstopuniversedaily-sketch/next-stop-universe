@@ -1,0 +1,16 @@
+[0;93m2026-12-18 09:09:50.257932836 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 178: Carried Home
+  audio 49.0s
+  WIKI File:The station pictured from the SpaceX Crew Dragon 5.jpg (Public domain)
+  segment 1/6 [title] 7.3s
+  WIKI File:ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola.jpg (Public domain)
+  segment 2/6 [image] 7.6s
+  segment 3/6 [card] 8.7s
+  WIKI File:Earthset (art002e009288).jpg (Public domain)
+  segment 4/6 [image] 6.2s
+  ! commons search failed Good Morning From the International Space Station 'query'
+  ! no usable NASA image for 'Good Morning From the International Space Station'
+  segment 5/6 [image] 9.1s
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
+  segment 6/6 [end] 10.2s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep178.mp4 (11.1 MB)
