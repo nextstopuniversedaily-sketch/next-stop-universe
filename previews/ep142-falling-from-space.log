@@ -1,21 +1,21 @@
-[0;93m2026-12-18 08:53:50.775515842 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 142: The Highest Jump
   audio 54.7s
   WIKI File:ISS-46_Soyuz_TMA-17M_reentry.jpg (Public domain)
   segment 1/8 [title] 3.3s
   segment 2/8 [card] 9.4s
+  ! commons search retry 1 for 'pressure suit stratosphere': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 2 for 'pressure suit stratosphere': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
   - skip File:RIAN archive 35172 Powers Wears Special Pressure Suit.jpg: license 'CC BY-SA 3.0'
   WIKI File:330-ps-8428-usn-1010431 15986667110 o.jpg (Public domain)
   segment 3/8 [image] 4.8s
   segment 4/8 [card] 6.4s
-  ! commons search failed parachute sky 'query'
-  NASA 'parachute sky' -> PIA19177: SPIDER Readied for Launch
+  ! commons search retry 1 for 'parachute sky': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  WIKI File:NASA's Orion Spacecraft Parachutes Tested at U.S. Army Yuma Proving Ground.jpg (Public domain)
   segment 5/8 [image] 5.5s
   segment 6/8 [card] 6.8s
   WIKI File:ISS043-E-143486_-_View_of_Earth.jpg (Public domain)
   segment 7/8 [image] 9.7s
   - skip File:Meteosat-12-fci-march-equinox-2025-noon.jpg: license 'Attribution'
-  ! commons search failed The Earth seen from Apollo 17 'query'
-  NASA 'The Earth seen from Apollo 17' -> ast-005-290: Astronaut Donald Slayton in hatchway between Apollo and Soyuz spacecra
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
   segment 8/8 [end] 8.7s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep142.mp4 (14.3 MB)
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep142.mp4 (15.6 MB)
