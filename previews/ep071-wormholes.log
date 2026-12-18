@@ -1,5 +1,6 @@
+[0;93m2026-12-18 08:46:06.159593020 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 71: Wormholes
-  audio 67.2s
+  audio 66.2s
   WIKI File:Green Wormhole.png (CC0)
   segment 1/10 [title] 4.1s
   WIKI File:Illustration of a gravitational lensing effect (heic0814f).jpg (Public domain)
@@ -9,23 +10,16 @@
   segment 4/10 [card] 8.5s
   WIKI File:Artist’s impression of the black hole inside NGC 300 X-1 (ESO 1004a).jpg (CC BY 4.0)
   segment 5/10 [image] 5.8s
-  WIKI File:Gravitational lensing in the galaxy cluster Abell 370 (captured by the Hubble Space Telescope).jpg (CC BY 4.0)
+  ! commons search failed gravitational lensing Hubble 'query'
+  NASA 'gravitational lensing Hubble' -> PIA22079: NASA's Hubble Spots Embryonic Galaxy SPT0615-JD
   segment 6/10 [image] 5.9s
-  WIKI File:Looking at the Cat’s Eye Nebula with Hubble (potm2602b).jpg (CC BY 4.0)
+  ! commons search failed Cat's Eye Nebula Hubble 'query'
+  ! no usable NASA image for "Cat's Eye Nebula Hubble"
   segment 7/10 [image] 8.4s
-  - skip File:Czech-2013-Prague-Astronomical clock face.jpg: license 'CC BY-SA 4.0'
-  - skip File:The Prague Astronomical Clock in Old Town - 8559.jpg: license 'CC BY-SA 3.0'
-  - skip File:2015 Zegar astronomiczny w Pradze 01.jpg: license 'CC BY-SA 4.0'
-  - skip File:Praha Astronomical Clock 02.jpg: license 'CC BY-SA 4.0'
-  - skip File:Praha Astronomical Clock 01.jpg: license 'CC BY-SA 4.0'
-  - skip File:Prague Town Hall Clock 2021 16.jpg: license 'CC BY-SA 4.0'
-  - skip File:Prague September 2016-14.jpg: license 'CC BY-SA 4.0'
-  - skip File:Prague September 2016-13.jpg: license 'CC BY-SA 4.0'
-  - skip File:Prague September 2016-15.jpg: license 'CC BY-SA 4.0'
-  - skip File:Prag, Altstädter Rathaus, Astronomische Uhr -- 2019 -- 6591.jpg: license 'CC BY-SA 4.0'
+  ! commons search failed Prague astronomical clock 'query'
   ! no usable NASA image for 'Prague astronomical clock'
   segment 8/10 [image] 6.5s
   segment 9/10 [card] 6.1s
   WIKI File:A view of the Milky Way supermassive black hole Sagittarius A* in polarised light (eso2406a).jpg (CC BY 4.0)
-  segment 10/10 [end] 8.5s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep071.mp4 (9.7 MB)
+  segment 10/10 [end] 7.5s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep071.mp4 (10.0 MB)
