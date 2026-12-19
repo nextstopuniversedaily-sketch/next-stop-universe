@@ -973,20 +973,26 @@
     "id": "ep154",
     "kind": "episode",
     "publishAt": "2026-12-24T19:30:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-12-03"
+    "status": "scheduled",
+    "notBefore": "2026-12-03",
+    "postId": "45ce22a5-915e-4b49-9ef4-a3324859fe57",
+    "postUrl": "https://www.youtube.com/watch?v=0ieZrL-ypIQ"
   },
   {
     "id": "ep178",
     "kind": "episode",
     "publishAt": "2026-12-25T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "75f9a331-df30-48ed-943e-2e5f4da2eacc",
+    "postUrl": "https://www.youtube.com/watch?v=l6pjqfhlcus"
   },
   {
     "id": "ep175",
     "kind": "episode",
     "publishAt": "2026-12-25T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "db15beba-4b77-4ee3-be05-50b94fcf1106",
+    "postUrl": "https://www.youtube.com/watch?v=ybqkI1RiF_A"
   },
   {
     "id": "long-never-hear-from-aliens",
