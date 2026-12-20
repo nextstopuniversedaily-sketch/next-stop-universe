@@ -998,22 +998,28 @@
     "id": "long-never-hear-from-aliens",
     "kind": "long",
     "publishAt": "2026-12-25T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-hear-from-aliens.jpg"
+    "thumbnail": "previews/thumb-never-hear-from-aliens.jpg",
+    "postId": "86fd66a9-4d21-4eec-9d10-b07eaf5e03a6",
+    "postUrl": "https://www.youtube.com/watch?v=T1YKiYg1Igw"
   },
   {
     "id": "ep179",
     "kind": "episode",
     "publishAt": "2026-12-26T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "9cce0242-d95e-42ba-8a8a-235c971ec0cb",
+    "postUrl": "https://www.youtube.com/watch?v=1OPipIf78o8"
   },
   {
     "id": "ep065",
     "kind": "episode",
     "publishAt": "2026-12-26T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "scheduled",
+    "notBefore": "2026-11-27",
+    "postId": "23f16e23-c096-4768-bef9-5966a5c11ffd",
+    "postUrl": "https://www.youtube.com/watch?v=NkgmY7KSQNc"
   },
   {
     "id": "ep180",
