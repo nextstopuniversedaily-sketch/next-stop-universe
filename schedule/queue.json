@@ -1025,19 +1025,25 @@
     "id": "ep180",
     "kind": "episode",
     "publishAt": "2026-12-26T19:30:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "97c1aa66-2bd4-4738-9841-57c8c3261aa9",
+    "postUrl": "https://www.youtube.com/watch?v=eXHLxlBtgkc"
   },
   {
     "id": "ep176",
     "kind": "episode",
     "publishAt": "2026-12-27T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "01f45954-2cb9-4850-9f9c-5420fce942bf",
+    "postUrl": "https://www.youtube.com/watch?v=bWubs7_ZEn0"
   },
   {
     "id": "ep181",
     "kind": "episode",
     "publishAt": "2026-12-27T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "e021c475-a44e-4fd2-b0b8-0654ea965613",
+    "postUrl": "https://www.youtube.com/watch?v=4sE5NFESElM"
   },
   {
     "id": "long-never-survive-leaving-earth",
