@@ -1049,21 +1049,27 @@
     "id": "long-never-survive-leaving-earth",
     "kind": "long",
     "publishAt": "2026-12-27T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-survive-leaving-earth.jpg"
+    "thumbnail": "previews/thumb-never-survive-leaving-earth.jpg",
+    "postId": "591e25d3-4160-4609-90ed-0e8e3297a3b8",
+    "postUrl": "https://www.youtube.com/watch?v=XfxoDy0lHn8"
   },
   {
     "id": "ep142",
     "kind": "episode",
     "publishAt": "2026-12-28T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "a8432229-c385-4a2a-97d0-ec0c621a4caf",
+    "postUrl": "https://www.youtube.com/watch?v=9S5HnJ59dyQ"
   },
   {
     "id": "ep182",
     "kind": "episode",
     "publishAt": "2026-12-28T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "16608a3d-95ed-4884-881e-40721b461b83",
+    "postUrl": "https://www.youtube.com/watch?v=T5rHlZu1z9w"
   },
   {
     "id": "ep066",
