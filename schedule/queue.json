@@ -1075,20 +1075,26 @@
     "id": "ep066",
     "kind": "episode",
     "publishAt": "2026-12-28T19:30:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "scheduled",
+    "notBefore": "2026-11-27",
+    "postId": "7b65ca74-3c92-433a-ac8c-2b9142c8d8e5",
+    "postUrl": "https://www.youtube.com/watch?v=FPo33RpYIhE"
   },
   {
     "id": "ep183",
     "kind": "episode",
     "publishAt": "2026-12-29T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "5c6feb42-91b4-4fd9-b9bb-f15979b4bddc",
+    "postUrl": "https://www.youtube.com/watch?v=PODJQlu7aw8"
   },
   {
     "id": "ep143",
     "kind": "episode",
     "publishAt": "2026-12-29T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "cc3a50ca-9f3e-42b8-bbde-7680e25a6c1a",
+    "postUrl": "https://www.youtube.com/watch?v=21OQNO-C7Z4"
   },
   {
     "id": "long-never-survive-lava-planet",
