@@ -1100,22 +1100,28 @@
     "id": "long-never-survive-lava-planet",
     "kind": "long",
     "publishAt": "2026-12-29T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-survive-lava-planet.jpg"
+    "thumbnail": "previews/thumb-never-survive-lava-planet.jpg",
+    "postId": "c4c28880-8bbf-416e-ab23-159dc80b3724",
+    "postUrl": "https://www.youtube.com/watch?v=0ouhyUWN8YM"
   },
   {
     "id": "ep184",
     "kind": "episode",
     "publishAt": "2026-12-30T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "77d5373a-6223-4797-b0d4-9aafac626279",
+    "postUrl": "https://www.youtube.com/watch?v=HbONeVx1fkA"
   },
   {
     "id": "ep067",
     "kind": "episode",
     "publishAt": "2026-12-30T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "scheduled",
+    "notBefore": "2026-11-27",
+    "postId": "22caf31e-d977-47e7-bd85-0237a0180947",
+    "postUrl": "https://www.youtube.com/watch?v=Lp7z8qrlFwA"
   },
   {
     "id": "ep185",
