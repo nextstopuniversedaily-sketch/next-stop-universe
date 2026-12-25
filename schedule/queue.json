@@ -1127,19 +1127,25 @@
     "id": "ep185",
     "kind": "episode",
     "publishAt": "2026-12-30T19:30:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "9da8a88e-3237-4806-898e-734ce3a1aecb",
+    "postUrl": "https://www.youtube.com/watch?v=GiqM4x5bRRs"
   },
   {
     "id": "ep144",
     "kind": "episode",
     "publishAt": "2026-12-31T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "f3166a95-d0a9-4a5e-8907-f5a646aa2ac7",
+    "postUrl": "https://www.youtube.com/watch?v=nhFq9txB_0Q"
   },
   {
     "id": "ep186",
     "kind": "episode",
     "publishAt": "2026-12-31T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "82f379d8-01c1-4a26-b52f-e9bf212e8cbc",
+    "postUrl": "https://www.youtube.com/watch?v=VIikJcyPv0s"
   },
   {
     "id": "long-never-reach-another-star",
