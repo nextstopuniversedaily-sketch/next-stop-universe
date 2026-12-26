@@ -1151,22 +1151,28 @@
     "id": "long-never-reach-another-star",
     "kind": "long",
     "publishAt": "2026-12-31T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-reach-another-star.jpg"
+    "thumbnail": "previews/thumb-never-reach-another-star.jpg",
+    "postId": "8c30fd0e-1492-499b-9b6d-2bb5f0b7b79a",
+    "postUrl": "https://www.youtube.com/watch?v=eQ6f5o3_TRU"
   },
   {
     "id": "ep052",
     "kind": "episode",
     "publishAt": "2027-01-01T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "84f36122-54b9-4213-887e-67d22cfff1c6",
+    "postUrl": "https://www.youtube.com/watch?v=5bZo4XmXnpc"
   },
   {
     "id": "ep155",
     "kind": "episode",
     "publishAt": "2027-01-01T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-12-03"
+    "status": "scheduled",
+    "notBefore": "2026-12-03",
+    "postId": "27664bc8-cef2-4218-b367-267b3eb84111",
+    "postUrl": "https://www.youtube.com/watch?v=3nH9YC0k1bw"
   },
   {
     "id": "ep187",
