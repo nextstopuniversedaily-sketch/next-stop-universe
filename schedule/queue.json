@@ -1178,20 +1178,26 @@
     "id": "ep187",
     "kind": "episode",
     "publishAt": "2027-01-01T19:30:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "31ebcc91-eea2-412d-bd03-34f3601da3e1",
+    "postUrl": "https://www.youtube.com/watch?v=ZqM_7TkMskY"
   },
   {
     "id": "ep053",
     "kind": "episode",
     "publishAt": "2027-01-02T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "541707a5-0747-4f89-85f9-b7956144b9e5",
+    "postUrl": "https://www.youtube.com/watch?v=iNc5l00uovQ"
   },
   {
     "id": "ep068",
     "kind": "episode",
     "publishAt": "2027-01-02T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "scheduled",
+    "notBefore": "2026-11-27",
+    "postId": "576c6c59-3e25-4986-9e69-a04b1daccf81",
+    "postUrl": "https://www.youtube.com/watch?v=bvFlLx4GpjU"
   },
   {
     "id": "long-never-survive-sun-dying",
