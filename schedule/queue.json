@@ -1203,21 +1203,27 @@
     "id": "long-never-survive-sun-dying",
     "kind": "long",
     "publishAt": "2027-01-02T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-survive-sun-dying.jpg"
+    "thumbnail": "previews/thumb-never-survive-sun-dying.jpg",
+    "postId": "d5217ef8-3033-46a7-a9e1-69f8ec97018b",
+    "postUrl": "https://www.youtube.com/watch?v=I3laAezTHp8"
   },
   {
     "id": "ep188",
     "kind": "episode",
     "publishAt": "2027-01-03T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "6e38157f-2ebb-433d-8d51-1ed59c658939",
+    "postUrl": "https://www.youtube.com/watch?v=BNN8_DfmOYI"
   },
   {
     "id": "ep145",
     "kind": "episode",
     "publishAt": "2027-01-03T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "ac468419-0d7b-4625-95cb-71e4fca24f47",
+    "postUrl": "https://www.youtube.com/watch?v=JVBvtVP-1LY"
   },
   {
     "id": "ep189",
