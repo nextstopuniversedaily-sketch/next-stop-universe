@@ -1229,20 +1229,26 @@
     "id": "ep189",
     "kind": "episode",
     "publishAt": "2027-01-03T19:30:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "f1529067-2a25-4e8b-8687-687322630b57",
+    "postUrl": "https://www.youtube.com/watch?v=fPMYqboQLjE"
   },
   {
     "id": "ep069",
     "kind": "episode",
     "publishAt": "2027-01-04T07:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "scheduled",
+    "notBefore": "2026-11-27",
+    "postId": "3bd34628-2171-48f9-acaa-e2c4c49892e2",
+    "postUrl": "https://www.youtube.com/watch?v=7KTyHuvF2Ew"
   },
   {
     "id": "ep190",
     "kind": "episode",
     "publishAt": "2027-01-04T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "cce4c90d-b03c-403f-9e51-8f18ab08a98a",
+    "postUrl": "https://www.youtube.com/watch?v=dYh9ikHkIFg"
   },
   {
     "id": "long-never-reach-edge-of-universe",
