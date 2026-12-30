@@ -1,0 +1,99 @@
+{
+ "number": 206,
+ "title": "Ghost Circles",
+ "subtitle": "What Are These Giant Circles in Space?",
+ "next_stop": "Sleeping in Space",
+ "yt_title": "What Are These Giant Circles in Space? ⭕ #shorts",
+ "description": "What Are These Giant Circles in Space?\n\nIn 2019 the ASKAP radio telescope in Australia found 'odd radio circles': rings about a million light-years across that are invisible to ordinary telescopes. Nobody is sure what makes them.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#spacemystery #universe #space #astronomy #shorts #science",
+ "tags": [
+  "odd radio circles",
+  "orcs",
+  "askap",
+  "meerkat",
+  "space mystery",
+  "unsolved mysteries",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Astronomers found giant rings in space. Each one is ten times wider than our galaxy, and nobody knows what they are.",
+   "visual": {
+    "type": "title",
+    "query": "Artist’s illustration of galaxy with jets from a supermassive black hole",
+    "wiki": [
+     "Odd radio circle"
+    ],
+    "commons": [
+     "Artist’s illustration of galaxy with jets from a supermassive black hole"
+    ]
+   }
+  },
+  {
+   "text": "In twenty nineteen, a radio telescope in the Australian outback spotted faint, perfect circles in the sky.",
+   "visual": {
+    "type": "image",
+    "query": "Australian Square Kilometre Array Pathfinder",
+    "wiki": [
+     "Australian Square Kilometre Array Pathfinder"
+    ]
+   },
+   "headline": "Found in 2019"
+  },
+  {
+   "text": "Ordinary telescopes see nothing there. The rings only show up in radio waves.",
+   "visual": {
+    "type": "image",
+    "query": "CSIRO ScienceImage 4350 CSIROs Parkes Radio Telescope with moon in the background",
+    "commons": [
+     "CSIRO ScienceImage 4350 CSIROs Parkes Radio Telescope with moon in the background"
+    ]
+   },
+   "headline": "Invisible to your eyes"
+  },
+  {
+   "text": "They're about a million light-years across, and most have a galaxy right in the middle.",
+   "visual": {
+    "type": "card",
+    "big": "1,000,000",
+    "label": "light-years wide"
+   }
+  },
+  {
+   "text": "Scientists call them odd radio circles. Maybe giant shock waves from colliding black holes. Maybe a sudden burst of star birth. Nobody knows yet.",
+   "visual": {
+    "type": "image",
+    "query": "Artist's impression of a black hole and accretion disk (Black-Hole-5K)",
+    "commons": [
+     "Artist's impression of a black hole and accretion disk (Black-Hole-5K)"
+    ]
+   },
+   "headline": "Odd radio circles"
+  },
+  {
+   "text": "Only a handful have ever been found.",
+   "visual": {
+    "type": "card",
+    "big": "Rare",
+    "label": "only a handful known"
+   }
+  },
+  {
+   "text": "Next stop: Sleeping in Space. What do you think made them? Tell me in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Hubble ultra deep field high rez edit1",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   }
+  }
+ ]
+}

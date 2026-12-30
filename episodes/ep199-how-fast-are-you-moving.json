@@ -1,0 +1,97 @@
+{
+ "number": 199,
+ "title": "Full Speed",
+ "subtitle": "How Fast Are You Moving Right Now?",
+ "next_stop": "Why Anything?",
+ "yt_title": "How Fast Are You Moving Right Now? 🚀 #shorts",
+ "description": "How Fast Are You Moving Right Now?\n\nSitting still, you spin with Earth at up to 1,670 km/h, orbit the Sun at about 107,000 km/h, and circle the galaxy at about 800,000 km/h, while the Milky Way itself races through the universe.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#space #earth #mindblown #astronomy #shorts #science",
+ "tags": [
+  "how fast are you moving",
+  "earth speed",
+  "earth orbit",
+  "milky way",
+  "galactic year",
+  "insane space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "You're sitting still, right? Actually, you're moving faster than a bullet. Much faster.",
+   "visual": {
+    "type": "title",
+    "query": "The Earth seen from Apollo 17",
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   }
+  },
+  {
+   "text": "First, Earth spins. At the equator, you're carried around at about one thousand six hundred and seventy kilometers per hour.",
+   "visual": {
+    "type": "card",
+    "big": "1,670 km/h",
+    "label": "Earth's spin"
+   }
+  },
+  {
+   "text": "Second, Earth races around the Sun at about one hundred and seven thousand kilometers per hour.",
+   "visual": {
+    "type": "card",
+    "big": "107,000 km/h",
+    "label": "around the Sun"
+   }
+  },
+  {
+   "text": "Third, the Sun drags all of us around the Milky Way at roughly eight hundred thousand kilometers per hour. One lap takes about two hundred and thirty million years.",
+   "visual": {
+    "type": "image",
+    "query": "Center of the Milky Way Galaxy IV – Composite",
+    "commons": [
+     "Center of the Milky Way Galaxy IV – Composite"
+    ]
+   },
+   "headline": "Around the galaxy"
+  },
+  {
+   "text": "And the whole galaxy is rushing through the universe at more than two million kilometers per hour.",
+   "visual": {
+    "type": "image",
+    "query": "Laniakea Supercluster (Cropped)",
+    "commons": [
+     "Laniakea Supercluster (Cropped)"
+    ]
+   },
+   "headline": "Through the universe"
+  },
+  {
+   "text": "You don't feel any of it, because everything around you moves with you, smoothly, at the same speed.",
+   "visual": {
+    "type": "image",
+    "query": "ISS043-E-143486 - View of Earth",
+    "commons": [
+     "ISS043-E-143486 - View of Earth"
+    ]
+   },
+   "headline": "So why can't you feel it?"
+  },
+  {
+   "text": "Next stop: Why Anything?. Did you feel dizzy just now? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}

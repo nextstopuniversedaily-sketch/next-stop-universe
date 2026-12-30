@@ -1,0 +1,100 @@
+{
+ "number": 205,
+ "title": "Jupiter the Star",
+ "subtitle": "What If Jupiter Became a Star?",
+ "next_stop": "Ghost Circles",
+ "yt_title": "What If Jupiter Became a Star? ⭐ #shorts",
+ "description": "What If Jupiter Became a Star?\n\nJupiter would need about 80 times more mass to start fusing hydrogen as a small red dwarf; about 13 times its mass makes a brown dwarf. Our solar system would have two suns.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#jupiter #whatif #space #astronomy #shorts #science",
+ "tags": [
+  "jupiter star",
+  "failed star",
+  "red dwarf",
+  "brown dwarf",
+  "what if",
+  "jupiter",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "What if Jupiter switched on, and we had two suns in the sky?",
+   "visual": {
+    "type": "title",
+    "query": "Jupiter OPAL 2024",
+    "commons": [
+     "Jupiter OPAL 2024"
+    ]
+   }
+  },
+  {
+   "text": "Jupiter is made of the same stuff as the Sun: mostly hydrogen and helium.",
+   "visual": {
+    "type": "image",
+    "query": "Jupiter and the Great Red Spot - Juno Perijove 7",
+    "commons": [
+     "Jupiter and the Great Red Spot - Juno Perijove 7"
+    ]
+   },
+   "headline": "Made like a star"
+  },
+  {
+   "text": "It's already huge. It has more than twice the mass of all the other planets combined.",
+   "visual": {
+    "type": "image",
+    "query": "Portrait of Jupiter from Cassini",
+    "commons": [
+     "Portrait of Jupiter from Cassini"
+    ]
+   },
+   "headline": "A giant already"
+  },
+  {
+   "text": "But to become a real star, it would need about eighty times more mass. Only then would its core get hot enough to fuse hydrogen.",
+   "visual": {
+    "type": "card",
+    "big": "80x",
+    "label": "more mass needed"
+   }
+  },
+  {
+   "text": "At about thirteen times its mass, it would become a brown dwarf. Something between a planet and a star, glowing faintly.",
+   "visual": {
+    "type": "image",
+    "query": "Brown dwarf",
+    "wiki": [
+     "Brown dwarf"
+    ]
+   },
+   "headline": "A brown dwarf"
+  },
+  {
+   "text": "Even then, it would be a tiny red star, far dimmer than the Sun. But from Earth, it would outshine every other star at night.",
+   "visual": {
+    "type": "image",
+    "query": "Red dwarf",
+    "wiki": [
+     "Red dwarf"
+    ]
+   },
+   "headline": "A second sun"
+  },
+  {
+   "text": "Next stop: Ghost Circles. Would you want two suns? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Jupiter OPAL 2024",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "Jupiter OPAL 2024"
+    ]
+   }
+  }
+ ]
+}

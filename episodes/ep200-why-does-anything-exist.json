@@ -1,0 +1,100 @@
+{
+ "number": 200,
+ "title": "Why Anything?",
+ "subtitle": "Why Does Anything Exist at All?",
+ "next_stop": "Round Heart",
+ "yt_title": "Why Does Anything Exist at All? ❓ #shorts",
+ "description": "Why Does Anything Exist at All?\n\nThe Big Bang should have made equal amounts of matter and antimatter, which destroy each other. About one particle in a billion survived, and nobody knows why. Everything you see is the leftover.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#universe #antimatter #mindblown #astronomy #shorts #science",
+ "tags": [
+  "why does anything exist",
+  "antimatter",
+  "matter antimatter asymmetry",
+  "big bang",
+  "cern",
+  "mind blowing space",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "By the rules of physics, you shouldn't exist. Nothing should.",
+   "visual": {
+    "type": "title",
+    "query": "Orion Nebula - Hubble 2006 mosaic 18000",
+    "commons": [
+     "Orion Nebula - Hubble 2006 mosaic 18000"
+    ]
+   }
+  },
+  {
+   "text": "The Big Bang should have made two things in exactly equal amounts: matter, and its mirror twin, antimatter.",
+   "visual": {
+    "type": "image",
+    "query": "Cosmic Microwave Background (CMB)",
+    "commons": [
+     "Cosmic Microwave Background (CMB)"
+    ]
+   },
+   "headline": "Matter and antimatter"
+  },
+  {
+   "text": "When matter meets antimatter, both vanish in a flash of energy. So the whole universe should have wiped itself out.",
+   "visual": {
+    "type": "image",
+    "query": "Leptonic event in Gargamelle bubble chamber",
+    "commons": [
+     "Leptonic event in Gargamelle bubble chamber"
+    ]
+   },
+   "headline": "They destroy each other"
+  },
+  {
+   "text": "But it didn't. For every billion particles that were destroyed, about one particle of matter survived.",
+   "visual": {
+    "type": "card",
+    "big": "1 in a billion",
+    "label": "survived"
+   }
+  },
+  {
+   "text": "Every star, every planet, and every atom in you is made from those leftovers.",
+   "visual": {
+    "type": "image",
+    "query": "Hubble ultra deep field high rez edit1",
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   },
+   "headline": "You are the leftovers"
+  },
+  {
+   "text": "Why matter won is still one of the biggest unsolved mysteries in physics. Scientists at CERN are still hunting for the answer.",
+   "visual": {
+    "type": "image",
+    "query": "CERN Collider, France-Switzerland (ASTER)",
+    "commons": [
+     "CERN Collider, France-Switzerland (ASTER)"
+    ]
+   },
+   "headline": "Still unsolved"
+  },
+  {
+   "text": "Next stop: Round Heart. Does it feel lucky, or strange, that anything exists? Tell me in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,97 @@
+{
+ "number": 198,
+ "title": "Message to the Stars",
+ "subtitle": "We Sent Aliens a Message in 1974. What Did It Say?",
+ "next_stop": "Full Speed",
+ "yt_title": "We Sent Aliens a Message in 1974. What Did It Say? 📡 #shorts",
+ "description": "We Sent Aliens a Message in 1974. What Did It Say?\n\nOn November 16, 1974, the Arecibo telescope beamed 1,679 bits toward the star cluster M13: numbers, DNA, a human figure and our solar system. It will arrive in about 25,000 years.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#aliens #seti #space #astronomy #shorts #science",
+ "tags": [
+  "arecibo message",
+  "message to aliens",
+  "m13",
+  "seti",
+  "first contact",
+  "aliens",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "In 1974, we sent a message to aliens. It's still flying through space right now.",
+   "visual": {
+    "type": "title",
+    "query": "Heart of M13 Hercules Globular Cluster",
+    "commons": [
+     "Heart of M13 Hercules Globular Cluster"
+    ]
+   }
+  },
+  {
+   "text": "It was beamed from the giant Arecibo radio telescope in Puerto Rico, on November sixteenth, nineteen seventy-four.",
+   "visual": {
+    "type": "image",
+    "query": "Arecibo Observatory Aerial View",
+    "commons": [
+     "Arecibo Observatory Aerial View"
+    ]
+   },
+   "headline": "Arecibo, 1974"
+  },
+  {
+   "text": "The whole message was just one thousand six hundred and seventy-nine ones and zeros. It took less than three minutes to send.",
+   "visual": {
+    "type": "card",
+    "big": "1,679",
+    "label": "ones and zeros"
+   }
+  },
+  {
+   "text": "Arranged in a grid, they draw a picture: numbers, the chemistry of DNA, a little human, our solar system, and the telescope itself.",
+   "visual": {
+    "type": "image",
+    "query": "Arecibo message",
+    "wiki": [
+     "Arecibo message"
+    ]
+   },
+   "headline": "A picture of us"
+  },
+  {
+   "text": "It was aimed at M13, a cluster of hundreds of thousands of stars.",
+   "visual": {
+    "type": "image",
+    "query": "Heart of M13 Hercules Globular Cluster",
+    "commons": [
+     "Heart of M13 Hercules Globular Cluster"
+    ]
+   },
+   "headline": "Target: M13"
+  },
+  {
+   "text": "It will get there in about twenty-five thousand years. Any reply would take another twenty-five thousand to come back.",
+   "visual": {
+    "type": "card",
+    "big": "25,000",
+    "label": "years to arrive"
+   }
+  },
+  {
+   "text": "Next stop: Full Speed. Should we have sent it? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "The Earth seen from Apollo 17",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   }
+  }
+ ]
+}

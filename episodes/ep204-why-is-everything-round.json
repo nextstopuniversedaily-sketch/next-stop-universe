@@ -1,0 +1,99 @@
+{
+ "number": 204,
+ "title": "Why So Round?",
+ "subtitle": "Why Is Everything in Space Round?",
+ "next_stop": "Jupiter the Star",
+ "yt_title": "Why Is Everything in Space Round? 🪐 #shorts",
+ "description": "Why Is Everything in Space Round?\n\nAnything big enough is pulled into a ball by its own gravity. Small asteroids stay lumpy; Saturn's fast spin squashes it about 10% wider at the equator.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#planets #gravity #space #astronomy #shorts #science",
+ "tags": [
+  "why are planets round",
+  "hydrostatic equilibrium",
+  "gravity",
+  "mimas",
+  "saturn",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Planets, stars, moons. Why is almost everything big in space a perfect ball?",
+   "visual": {
+    "type": "title",
+    "query": "Saturn global view from Cassini, rings open Better Colour",
+    "commons": [
+     "Saturn global view from Cassini, rings open Better Colour"
+    ]
+   }
+  },
+  {
+   "text": "It's gravity. Every bit of a planet pulls on every other bit, toward the middle.",
+   "visual": {
+    "type": "image",
+    "query": "The Earth seen from Apollo 17",
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   },
+   "headline": "Gravity pulls inward"
+  },
+  {
+   "text": "A ball is the shape where every part is as close to the center as it can get. So gravity squeezes big things round.",
+   "visual": {
+    "type": "image",
+    "query": "Jupiter and the Great Red Spot - Juno Perijove 7",
+    "commons": [
+     "Jupiter and the Great Red Spot - Juno Perijove 7"
+    ]
+   },
+   "headline": "The only shape that fits"
+  },
+  {
+   "text": "Small things don't have enough gravity to win. That's why little asteroids look like potatoes.",
+   "visual": {
+    "type": "image",
+    "query": "Bennu mosaic OSIRIS-REx (square)",
+    "commons": [
+     "Bennu mosaic OSIRIS-REx (square)"
+    ]
+   },
+   "headline": "Too small to be round"
+  },
+  {
+   "text": "The magic size is a few hundred kilometers. Saturn's moon Mimas, about four hundred kilometers wide, is one of the smallest round worlds.",
+   "visual": {
+    "type": "image",
+    "query": "Mimas (moon)",
+    "wiki": [
+     "Mimas (moon)"
+    ]
+   },
+   "headline": "Just big enough"
+  },
+  {
+   "text": "And spinning squashes them. Saturn spins so fast, it's about ten percent wider at its middle than from top to bottom.",
+   "visual": {
+    "type": "card",
+    "big": "10%",
+    "label": "wider at the middle"
+   }
+  },
+  {
+   "text": "Next stop: Jupiter the Star. Did you ever notice Saturn isn't perfectly round? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Saturn global view from Cassini, rings open Better Colour",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "Saturn global view from Cassini, rings open Better Colour"
+    ]
+   }
+  }
+ ]
+}

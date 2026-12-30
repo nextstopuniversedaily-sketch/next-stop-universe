@@ -1,0 +1,99 @@
+{
+ "number": 207,
+ "title": "Sleeping in Space",
+ "subtitle": "How Do Astronauts Sleep in Space?",
+ "next_stop": "Count Them All",
+ "yt_title": "How Do Astronauts Sleep in Space? 😴 #shorts",
+ "description": "How Do Astronauts Sleep in Space?\n\nOn the space station astronauts sleep in sleeping bags fixed to the wall of a tiny cabin. With 16 sunrises a day they use eye masks, and fans stop exhaled carbon dioxide gathering around their heads.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#astronaut #iss #space #astronomy #shorts #science",
+ "tags": [
+  "sleeping in space",
+  "astronaut sleep",
+  "iss",
+  "astronaut life",
+  "carbon dioxide",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "In space there's no up, no down, and no bed. So how do you sleep?",
+   "visual": {
+    "type": "title",
+    "query": "Aurora Australis From ISS",
+    "commons": [
+     "Aurora Australis From ISS"
+    ]
+   }
+  },
+  {
+   "text": "Astronauts zip themselves into sleeping bags, tied to the wall of a cabin about the size of a phone booth.",
+   "visual": {
+    "type": "image",
+    "query": "Temporary Sleep Station",
+    "commons": [
+     "Temporary Sleep Station"
+    ]
+   },
+   "headline": "Bags on the wall"
+  },
+  {
+   "text": "Without straps, you'd drift around in your sleep and bump into things.",
+   "visual": {
+    "type": "image",
+    "query": "Good Morning From the International Space Station",
+    "commons": [
+     "Good Morning From the International Space Station"
+    ]
+   },
+   "headline": "No straps, no rest"
+  },
+  {
+   "text": "And there's a hidden danger. With no gravity, the air you breathe out doesn't rise away. It can form a bubble of carbon dioxide around your head. So fans keep the air moving.",
+   "visual": {
+    "type": "image",
+    "query": "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola",
+    "commons": [
+     "ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola"
+    ]
+   },
+   "headline": "A bubble of your own breath"
+  },
+  {
+   "text": "The station sees about sixteen sunrises a day, so astronauts wear eye masks to fool their bodies into night.",
+   "visual": {
+    "type": "card",
+    "big": "16",
+    "label": "sunrises a day"
+   }
+  },
+  {
+   "text": "Some even wake up with their arms floating in front of them, like a sleepwalker.",
+   "visual": {
+    "type": "image",
+    "query": "The station pictured from the SpaceX Crew Dragon 5",
+    "commons": [
+     "The station pictured from the SpaceX Crew Dragon 5"
+    ]
+   },
+   "headline": "Floating arms"
+  },
+  {
+   "text": "Next stop: Count Them All. Could you sleep strapped to a wall? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "The Earth seen from Apollo 17",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,99 @@
+{
+ "number": 209,
+ "title": "Why Spin?",
+ "subtitle": "Why Does Everything in Space Spin?",
+ "next_stop": "Ring of Fire",
+ "yt_title": "Why Does Everything in Space Spin? 🌀 #shorts",
+ "description": "Why Does Everything in Space Spin?\n\nPlanets, stars and galaxies form from collapsing clouds, and as a cloud shrinks it spins faster, like a skater pulling in their arms. A pulsar called PSR J1748-2446ad spins 716 times a second.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#space #physics #mindblown #astronomy #shorts #science",
+ "tags": [
+  "why does everything spin",
+  "angular momentum",
+  "pulsar",
+  "protoplanetary disk",
+  "venus",
+  "space facts",
+  "space",
+  "universe",
+  "astronomy",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Earth spins. The Sun spins. Galaxies spin. But why does everything in space spin?",
+   "visual": {
+    "type": "title",
+    "query": "Artist's impression of a black hole and accretion disk (Black-Hole-5K)",
+    "commons": [
+     "Artist's impression of a black hole and accretion disk (Black-Hole-5K)"
+    ]
+   }
+  },
+  {
+   "text": "Every star and planet was born from a giant cloud of gas and dust, and those clouds always swirl a little.",
+   "visual": {
+    "type": "image",
+    "query": "Orion Nebula - Hubble 2006 mosaic 18000",
+    "commons": [
+     "Orion Nebula - Hubble 2006 mosaic 18000"
+    ]
+   },
+   "headline": "Born spinning"
+  },
+  {
+   "text": "As gravity pulls a cloud smaller, the swirl speeds up, like a skater pulling in their arms. It flattens into a spinning disk, and planets form inside it.",
+   "visual": {
+    "type": "image",
+    "query": "HD 163296 protoplanetary disk by ALMA (16CB25B)",
+    "commons": [
+     "HD 163296 protoplanetary disk by ALMA (16CB25B)"
+    ]
+   },
+   "headline": "The skater trick"
+  },
+  {
+   "text": "And in space, almost nothing slows it down. So it keeps spinning for billions of years.",
+   "visual": {
+    "type": "image",
+    "query": "Saturn global view from Cassini, rings open Better Colour",
+    "commons": [
+     "Saturn global view from Cassini, rings open Better Colour"
+    ]
+   },
+   "headline": "Nothing to stop it"
+  },
+  {
+   "text": "Squeeze a star down to the size of a city, and you get a pulsar. The fastest known spins seven hundred and sixteen times a second.",
+   "visual": {
+    "type": "card",
+    "big": "716",
+    "label": "spins per second"
+   }
+  },
+  {
+   "text": "And Venus spins backward, so slowly that its day lasts longer than its year.",
+   "visual": {
+    "type": "image",
+    "query": "Venus",
+    "wiki": [
+     "Venus"
+    ]
+   },
+   "headline": "Venus spins backward"
+  },
+  {
+   "text": "Next stop: Ring of Fire. Would you ride a planet that spins backward? Yes or no in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "PIA21085 - Pulsar Artist's Concept",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "PIA21085 - Pulsar Artist's Concept"
+    ]
+   }
+  }
+ ]
+}

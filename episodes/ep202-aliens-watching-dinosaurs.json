@@ -1,0 +1,100 @@
+{
+ "number": 202,
+ "title": "Dinosaur TV",
+ "subtitle": "Could Aliens Be Watching Dinosaurs Right Now?",
+ "next_stop": "The Biggest Thing",
+ "yt_title": "Could Aliens Be Watching Dinosaurs Right Now? 🦖 #shorts",
+ "description": "Could Aliens Be Watching Dinosaurs Right Now?\n\nLight from Earth takes time to travel. To someone about 66 million light-years away with a powerful enough telescope, Earth would look as it did on the day the dinosaurs' asteroid hit.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#aliens #dinosaurs #space #astronomy #shorts #science",
+ "tags": [
+  "aliens watching earth",
+  "speed of light",
+  "dinosaurs",
+  "chicxulub",
+  "looking back in time",
+  "aliens",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "Somewhere out there, aliens could be watching dinosaurs on Earth, live.",
+   "visual": {
+    "type": "title",
+    "query": "Andromeda Galaxy (with h-alpha)",
+    "commons": [
+     "Andromeda Galaxy (with h-alpha)"
+    ]
+   }
+  },
+  {
+   "text": "Light takes time to travel. So the farther away you are, the older the Earth you see.",
+   "visual": {
+    "type": "image",
+    "query": "The Earth seen from Apollo 17",
+    "commons": [
+     "The Earth seen from Apollo 17"
+    ]
+   },
+   "headline": "Old light"
+  },
+  {
+   "text": "From about four and a half thousand light-years away, you'd see people building the pyramids of Egypt.",
+   "visual": {
+    "type": "image",
+    "query": "Giza pyramid complex",
+    "wiki": [
+     "Giza pyramid complex"
+    ]
+   },
+   "headline": "Pyramids under construction"
+  },
+  {
+   "text": "Go farther, and you'd see dinosaurs walking across the land.",
+   "visual": {
+    "type": "image",
+    "query": "Tyrannosaurus Rex (Zhengzhou)",
+    "commons": [
+     "Tyrannosaurus Rex (Zhengzhou)"
+    ]
+   },
+   "headline": "Dinosaurs"
+  },
+  {
+   "text": "And from about sixty-six million light-years away, you'd see the giant asteroid hit, right now.",
+   "visual": {
+    "type": "card",
+    "big": "66 million",
+    "label": "light-years away"
+   }
+  },
+  {
+   "text": "You'd need a telescope far bigger than anything we can build. But the light is out there, flying away from us, carrying our whole history.",
+   "visual": {
+    "type": "image",
+    "query": "Chicxulub impact - artist impression",
+    "commons": [
+     "Chicxulub impact - artist impression"
+    ]
+   },
+   "headline": "Our history, flying away"
+  },
+  {
+   "text": "Next stop: The Biggest Thing. What moment in history would you want to watch? Tell me in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Earth's City Lights by DMSP, 1994-1995 (large)",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "Earth's City Lights by DMSP, 1994-1995 (large)"
+    ]
+   }
+  }
+ ]
+}

@@ -1,0 +1,94 @@
+{
+ "number": 208,
+ "title": "Count Them All",
+ "subtitle": "How Long Would It Take to Count Every Star in Our Galaxy?",
+ "next_stop": "Why Spin?",
+ "yt_title": "How Long Would It Take to Count Every Star in Our Galaxy? ✨ #shorts",
+ "description": "How Long Would It Take to Count Every Star in Our Galaxy?\n\nThe Milky Way holds roughly 100 to 400 billion stars. Counting one per second without a break would take about 3,000 to 12,700 years.\n\nFollow for daily trips through the universe. 🚀\n\nImages: NASA, ESA, ESO and Wikimedia Commons (free licenses, credited in the video file's notes)\nNarration: AI voice\n\n#milkyway #stars #mindblown #astronomy #shorts #science",
+ "tags": [
+  "how many stars",
+  "milky way stars",
+  "count the stars",
+  "scale of the universe",
+  "insane space facts",
+  "milky way",
+  "space",
+  "universe",
+  "astronomy",
+  "space facts",
+  "science shorts",
+  "space mystery",
+  "astronomy for beginners",
+  "next stop universe"
+ ],
+ "segments": [
+  {
+   "text": "If you counted one star every second, nonstop, how long until you counted the whole Milky Way?",
+   "visual": {
+    "type": "title",
+    "query": "A Dark Sky Full of Light (horalek-vst-milky-way)",
+    "commons": [
+     "A Dark Sky Full of Light (horalek-vst-milky-way)"
+    ]
+   }
+  },
+  {
+   "text": "Our galaxy holds somewhere between one hundred and four hundred billion stars.",
+   "visual": {
+    "type": "card",
+    "big": "100-400 billion",
+    "label": "stars"
+   }
+  },
+  {
+   "text": "Counting one per second, with no sleep and no breaks, one hundred billion takes about three thousand two hundred years.",
+   "visual": {
+    "type": "card",
+    "big": "3,200 years",
+    "label": "for 100 billion"
+   }
+  },
+  {
+   "text": "If there are four hundred billion, it's almost thirteen thousand years. Longer than all of recorded history.",
+   "visual": {
+    "type": "card",
+    "big": "12,700 years",
+    "label": "for 400 billion"
+   }
+  },
+  {
+   "text": "Most of them you'll never see. Dust hides much of the galaxy, and your eyes can only pick out a few thousand stars on a dark night.",
+   "visual": {
+    "type": "image",
+    "query": "Milky Way IR Spitzer",
+    "commons": [
+     "Milky Way IR Spitzer"
+    ]
+   },
+   "headline": "Hidden by dust"
+  },
+  {
+   "text": "And the Milky Way is just one galaxy among hundreds of billions.",
+   "visual": {
+    "type": "image",
+    "query": "Hubble ultra deep field high rez edit1",
+    "commons": [
+     "Hubble ultra deep field high rez edit1"
+    ]
+   },
+   "headline": "One of many"
+  },
+  {
+   "text": "Next stop: Why Spin?. How far do you think you'd get? Tell me in the comments, and follow for the next stop.",
+   "visual": {
+    "type": "end",
+    "query": "Omega Centauri by ESO",
+    "warm": false,
+    "wiki": [],
+    "commons": [
+     "Omega Centauri by ESO"
+    ]
+   }
+  }
+ ]
+}
