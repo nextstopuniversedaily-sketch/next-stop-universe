@@ -1254,21 +1254,28 @@
     "id": "long-never-reach-edge-of-universe",
     "kind": "long",
     "publishAt": "2027-01-04T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-reach-edge-of-universe.jpg"
+    "thumbnail": "previews/thumb-never-reach-edge-of-universe.jpg",
+    "postId": "d70d067e-e596-4f1d-bb5f-4d70c6634756",
+    "postUrl": "https://www.youtube.com/watch?v=n1-2sZajJpY",
+    "thumbnailImageId": "80def317-f518-4112-9da2-eb2be51563fe"
   },
   {
     "id": "ep146",
     "kind": "episode",
     "publishAt": "2027-01-05T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "a24fdb63-df2b-4579-b3ef-11ad3171af3c",
+    "postUrl": "https://www.youtube.com/watch?v=5H2Opa7S2I0"
   },
   {
     "id": "ep191",
     "kind": "episode",
     "publishAt": "2027-01-05T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "4f5e739c-9827-4d60-9f55-48b403bee64e",
+    "postUrl": "https://www.youtube.com/watch?v=W02jhf0-2PU"
   },
   {
     "id": "ep070",
