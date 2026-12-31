@@ -1,0 +1,18 @@
+[0;93m2026-12-31 00:08:29.722011532 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 202: Dinosaur TV
+  audio 46.3s
+  WIKI File:Andromeda Galaxy (with h-alpha).jpg (CC BY 2.0)
+  segment 1/7 [title] 5.0s
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
+  segment 2/7 [image] 5.5s
+  - skip File:Pyramids_of_the_Giza_Necropolis.jpg: license 'CC BY-SA 4.0'
+  ! no usable NASA image for 'Giza pyramid complex'
+  segment 3/7 [image] 6.4s
+  WIKI File:Tyrannosaurus Rex (Zhengzhou).jpg (CC0)
+  segment 4/7 [image] 4.3s
+  segment 5/7 [card] 6.9s
+  WIKI File:Chicxulub impact - artist impression.jpg (Public domain)
+  segment 6/7 [image] 9.2s
+  WIKI File:Earth's City Lights by DMSP, 1994-1995 (large).jpg (Public domain)
+  segment 7/7 [end] 8.9s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep202.mp4 (13.0 MB)
