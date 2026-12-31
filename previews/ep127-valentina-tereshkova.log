@@ -1,9 +1,11 @@
+[0;93m2026-12-30 23:55:58.258400840 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
 == Episode 127: Valentina Tereshkova
-  audio 71.5s
+  audio 72.0s
   WIKI File:Valentina_Tereshkova_(2024-02-29)_crop.jpg (CC BY 4.0)
   segment 1/10 [title] 5.7s
   - skip File:RIAN archive 612748 Valentina Tereshkova.jpg: license 'CC BY-SA 3.0'
   - skip File:Valentina Tereshkova in Moscow 06-2015 img1.jpg: license 'CC BY-SA 3.0'
+  - skip File:Signature Valentina Tereshkova.jpg: looks like a chart/blank
   WIKI File:Valentina Tereshkova (2017-03-06).jpg (CC BY 4.0)
   segment 2/10 [image] 6.3s
   - skip File:Kacper Drobik Skydiving.jpg: license 'CC BY-SA 4.0'
@@ -14,19 +16,24 @@
   segment 3/10 [image] 5.9s
   segment 4/10 [card] 5.0s
   segment 5/10 [card] 7.8s
-  - skip File:RIAN archive 612748 Valentina Tereshkova.jpg: license 'CC BY-SA 3.0'
-  - skip File:Vostok 6 patch.jpg: looks like a chart/blank
-  WIKI File:Vostok-6 meeting.jpg (CC BY 4.0)
+  ! commons search retry 1 for 'Vostok 6': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 2 for 'Vostok 6': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 3 for 'Vostok 6': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 4 for 'Vostok 6': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 5 for 'Vostok 6': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! no usable NASA image for 'Vostok 6'
   segment 6/10 [image] 3.4s
   segment 7/10 [card] 11.3s
+  ! commons search retry 1 for 'Earth from orbit horizon': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 2 for 'Earth from orbit horizon': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
   WIKI File:North America from low orbiting satellite Suomi NPP.jpg (Public domain)
   segment 8/10 [image] 6.6s
-  ! commons search retry 1 for 'women astronauts International Space Station': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
-  ! commons search retry 2 for 'women astronauts International Space Station': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
   - skip File:Indian origin NASA Astronaut, Ms. Sunita Williams delivering the lecture on ‘Expedition – 33 International Space Station Mission Challenges and Success’ at the Science City, Kolkata on April 02, 2013.jpg: license 'GODL-India'
   WIKI File:Spaso House Reception for International Space Station Partners (NHQ201603240016).jpg (Public domain)
   segment 9/10 [image] 11.5s
   ! commons search retry 1 for 'Laika dog': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 2 for 'Laika dog': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
+  ! commons search retry 3 for 'Laika dog': {'code': 'cirrussearch-too-busy-error', 'info': 'Search is currently too busy. Please try again later.', '*': 'See https://commons.wikimedia.org/w/api.php for A
   WIKI File:Posta Romana - 1959 - Laika 120 B.jpg (Public domain)
-  segment 10/10 [end] 8.0s
-  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep127.mp4 (13.1 MB)
+  segment 10/10 [end] 8.6s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep127.mp4 (12.6 MB)
