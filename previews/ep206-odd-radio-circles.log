@@ -1,0 +1,17 @@
+[0;93m2026-12-31 00:13:44.328205332 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 206: Ghost Circles
+  audio 49.0s
+  - skip File:ORC_J2103-6200_2022.jpg: license 'CC BY-SA 4.0'
+  WIKI File:Artist’s illustration of galaxy with jets from a supermassive black hole.jpg (CC BY 4.0)
+  segment 1/7 [title] 8.4s
+  WIKI File:CSIRO_ScienceImage_2161_Close_up_of_a_radio_astronomy_telescope_with_several_more_in_the_background.jpg (CC BY 3.0)
+  segment 2/7 [image] 7.7s
+  WIKI File:CSIRO ScienceImage 4350 CSIROs Parkes Radio Telescope with moon in the background.jpg (CC BY 3.0)
+  segment 3/7 [image] 5.7s
+  segment 4/7 [card] 5.5s
+  WIKI File:Artist's impression of a black hole and accretion disk (Black-Hole-5K).jpg (CC BY 4.0)
+  segment 5/7 [image] 11.1s
+  segment 6/7 [card] 2.7s
+  WIKI File:Hubble ultra deep field high rez edit1.jpg (Public domain)
+  segment 7/7 [end] 7.8s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep206.mp4 (11.7 MB)
