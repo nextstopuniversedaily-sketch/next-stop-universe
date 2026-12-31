@@ -1,0 +1,17 @@
+[0;93m2026-12-31 00:11:02.443246361 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 204: Why So Round?
+  audio 53.7s
+  WIKI File:Saturn global view from Cassini, rings open Better Colour.jpg (Public domain)
+  segment 1/7 [title] 5.7s
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
+  segment 2/7 [image] 5.2s
+  WIKI File:Jupiter and the Great Red Spot - Juno Perijove 7.png (Public domain)
+  segment 3/7 [image] 7.9s
+  WIKI File:Bennu mosaic OSIRIS-REx (square).png (Public domain)
+  segment 4/7 [image] 6.3s
+  WIKI File:Mimas_Masked.jpg (Public domain)
+  segment 5/7 [image] 10.2s
+  segment 6/7 [card] 8.3s
+  WIKI File:Saturn global view from Cassini, rings open Better Colour.jpg (Public domain)
+  segment 7/7 [end] 10.0s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep204.mp4 (11.7 MB)
