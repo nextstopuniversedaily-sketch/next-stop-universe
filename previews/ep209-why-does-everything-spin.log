@@ -1,0 +1,17 @@
+[0;93m2026-12-31 00:17:32.033511943 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 209: Why Spin?
+  audio 54.7s
+  WIKI File:Artist's impression of a black hole and accretion disk (Black-Hole-5K).jpg (CC BY 4.0)
+  segment 1/7 [title] 6.1s
+  WIKI File:Orion Nebula - Hubble 2006 mosaic 18000.jpg (Public domain)
+  segment 2/7 [image] 7.7s
+  WIKI File:HD 163296 protoplanetary disk by ALMA (16CB25B).jpg (CC BY 4.0)
+  segment 3/7 [image] 11.0s
+  WIKI File:Saturn global view from Cassini, rings open Better Colour.jpg (Public domain)
+  segment 4/7 [image] 6.2s
+  segment 5/7 [card] 9.1s
+  WIKI File:Venus_Mariner_10_true_color.png (Public domain)
+  segment 6/7 [image] 5.4s
+  WIKI File:PIA21085 - Pulsar Artist's Concept.jpg (Public domain)
+  segment 7/7 [end] 9.2s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep209.mp4 (5.5 MB)
