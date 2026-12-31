@@ -1281,20 +1281,26 @@
     "id": "ep070",
     "kind": "episode",
     "publishAt": "2027-01-05T19:30:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "scheduled",
+    "notBefore": "2026-11-27",
+    "postId": "7db0000b-702a-47de-8cb8-913a5e0aa296",
+    "postUrl": "https://www.youtube.com/watch?v=kStpa1LaZhM"
   },
   {
     "id": "ep192",
     "kind": "episode",
     "publishAt": "2027-01-06T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "78683ea7-6602-479f-b526-d636990dfcbf",
+    "postUrl": "https://www.youtube.com/watch?v=SICuUdJfAco"
   },
   {
     "id": "ep147",
     "kind": "episode",
     "publishAt": "2027-01-06T13:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "26856038-5335-47a6-a350-b9cb41751859",
+    "postUrl": "https://www.youtube.com/watch?v=lPuXPlvo074"
   },
   {
     "id": "long-never-travel-back-in-time",
