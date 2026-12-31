@@ -1,0 +1,17 @@
+[0;93m2026-12-31 00:14:59.642133517 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+== Episode 207: Sleeping in Space
+  audio 49.8s
+  WIKI File:Aurora Australis From ISS.JPG (Public domain)
+  segment 1/7 [title] 4.9s
+  WIKI File:Temporary Sleep Station.jpg (Public domain)
+  segment 2/7 [image] 7.2s
+  WIKI File:Good Morning From the International Space Station.jpg (Public domain)
+  segment 3/7 [image] 4.4s
+  WIKI File:ISS-68 NASA astronaut Frank Rubio peers through a window in the cupola.jpg (Public domain)
+  segment 4/7 [image] 12.5s
+  segment 5/7 [card] 7.5s
+  WIKI File:The station pictured from the SpaceX Crew Dragon 5.jpg (Public domain)
+  segment 6/7 [image] 5.0s
+  WIKI File:The Earth seen from Apollo 17.jpg (Public domain)
+  segment 7/7 [end] 8.3s
+  -> /home/runner/work/next-stop-universe/next-stop-universe/videos/ep207.mp4 (13.3 MB)
