@@ -1306,22 +1306,28 @@
     "id": "long-never-travel-back-in-time",
     "kind": "long",
     "publishAt": "2027-01-06T18:00:00-06:00",
-    "status": "pending",
+    "status": "scheduled",
     "series": "Why You'd Never",
-    "thumbnail": "previews/thumb-never-travel-back-in-time.jpg"
+    "thumbnail": "previews/thumb-never-travel-back-in-time.jpg",
+    "postId": "2e929e6e-c5f5-4c82-84cb-a65e589863a7",
+    "postUrl": "https://www.youtube.com/watch?v=5uA4yWKOdfE"
   },
   {
     "id": "ep193",
     "kind": "episode",
     "publishAt": "2027-01-07T07:00:00-06:00",
-    "status": "pending"
+    "status": "scheduled",
+    "postId": "a5537bbd-63e1-42f2-b538-7ac8918ceabe",
+    "postUrl": "https://www.youtube.com/watch?v=Nr9BDryT8Tw"
   },
   {
     "id": "ep071",
     "kind": "episode",
     "publishAt": "2027-01-07T13:00:00-06:00",
-    "status": "pending",
-    "notBefore": "2026-11-27"
+    "status": "scheduled",
+    "notBefore": "2026-11-27",
+    "postId": "5ed3a563-bb88-4187-a149-d1ec28a692f1",
+    "postUrl": "https://www.youtube.com/watch?v=dCR9F2KkFBg"
   },
   {
     "id": "ep194",
